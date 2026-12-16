@@ -1,0 +1,116 @@
+{
+  "checked_on": "2026-12-01",
+  "included_records": 7650,
+  "with_doi": 7372,
+  "matched": 7329,
+  "coverage_of_doi_records": 0.9942,
+  "same_publication_year": 0.9019,
+  "citation_spearman": 0.9719,
+  "scopus_citations_total": 143045,
+  "openalex_citations_total": 181904,
+  "median_ratio_openalex_to_scopus": 1.1428571428571428,
+  "top_topics": [
+    [
+      "Cutaneous Melanoma Detection and Management",
+      4574
+    ],
+    [
+      "Medical Image Segmentation Techniques",
+      782
+    ],
+    [
+      "AI in cancer detection",
+      259
+    ],
+    [
+      "Advanced Neural Network Applications",
+      232
+    ],
+    [
+      "Domain Adaptation and Few-Shot Learning",
+      107
+    ],
+    [
+      "Artificial Intelligence in Healthcare",
+      98
+    ],
+    [
+      "Explainable Artificial Intelligence (XAI)",
+      90
+    ],
+    [
+      "Poxvirus research and outbreaks",
+      83
+    ],
+    [
+      "Privacy-Preserving Technologies in Data",
+      69
+    ],
+    [
+      "Image Retrieval and Classification Techniques",
+      50
+    ],
+    [
+      "Acne and Rosacea Treatments and Effects",
+      47
+    ],
+    [
+      "Adversarial Robustness in Machine Learning",
+      43
+    ],
+    [
+      "Artificial Intelligence in Healthcare and Education",
+      40
+    ],
+    [
+      "Generative Adversarial Networks and Image Synthesis",
+      33
+    ],
+    [
+      "Smart Agriculture and AI",
+      26
+    ]
+  ],
+  "top_subfields": [
+    [
+      "Oncology",
+      4583
+    ],
+    [
+      "Computer Vision and Pattern Recognition",
+      1225
+    ],
+    [
+      "Artificial Intelligence",
+      685
+    ],
+    [
+      "Dermatology",
+      127
+    ],
+    [
+      "Health Information Management",
+      103
+    ],
+    [
+      "Radiology, Nuclear Medicine and Imaging",
+      86
+    ],
+    [
+      "Virology",
+      83
+    ],
+    [
+      "Biomedical Engineering",
+      59
+    ],
+    [
+      "Health Informatics",
+      44
+    ],
+    [
+      "Molecular Biology",
+      38
+    ]
+  ]
+}

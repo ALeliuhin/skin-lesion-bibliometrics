@@ -1,0 +1,38 @@
+skin cancer
+skin lesion
+skin disease
+dermatology
+cancer
+skin
+melanoma
+skin lesion classification
+skin cancer detection
+skin cancer classification
+melanoma detection
+melanoma classification
+skin disease classification
+skin disease detection
+skin lesion detection
+skin cancer diagnosis
+melanoma diagnosis
+skin lesion analysis
+skin cancer prediction
+classification
+image classification
+detection
+diagnosis
+benign
+malignant
+medical imaging
+medical image analysis
+medical image classification
+feature extraction
+deep learning
+machine learning
+artificial intelligence
+neural network
+neural networks
+accuracy
+performance
+image processing
+computer vision

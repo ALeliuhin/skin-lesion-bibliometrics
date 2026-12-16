@@ -1,0 +1,21 @@
+name,group,label,slice,color,id,sum,freq
+computer-aided diagnosis,2017-2019,computer-aided diagnosis--2017-2019,1,#F781BF80,0,0.09978308026030369,46
+convolutional neural network,2017-2019,convolutional neural network--2017-2019,1,#E41A1C80,1,0.31670281995661603,172
+dermoscopy,2017-2019,dermoscopy--2017-2019,1,#377EB880,2,0.279826464208243,245
+segmentation,2017-2019,segmentation--2017-2019,1,#66C2A580,3,0.18004338394793926,143
+support vector machine,2017-2019,support vector machine--2017-2019,1,#4DAF4A80,4,0.10412147505422993,101
+u-net,2017-2019,u-net--2017-2019,1,#FC8D6280,5,0.019522776572668113,9
+convolutional neural network,2020-2022,convolutional neural network--2020-2022,2,#E41A1C80,6,0.5082070707070707,883
+dermoscopy,2020-2022,dermoscopy--2020-2022,2,#377EB880,7,0.19633838383838384,432
+explainable artificial intelligence,2020-2022,explainable artificial intelligence--2020-2022,2,#984EA380,8,0.01893939393939394,30
+generative adversarial network,2020-2022,generative adversarial network--2020-2022,2,#FF7F0080,9,0.013888888888888888,22
+image segmentation,2020-2022,image segmentation--2020-2022,2,#A6562880,10,0.19381313131313133,327
+support vector machine,2020-2022,support vector machine--2020-2022,2,#4DAF4A80,11,0.061237373737373736,97
+lesion segmentation,2020-2022,lesion segmentation--2020-2022,2,#8DA0CB80,12,0.007575757575757576,19
+convolutional neural network,2023-2025,convolutional neural network--2023-2025,3,#E41A1C80,13,0.474366529169122,3096
+data augmentation,2023-2025,data augmentation--2023-2025,3,#FF7F0080,14,0.04596346493812611,392
+dermoscopy,2023-2025,dermoscopy--2023-2025,3,#377EB880,15,0.18326458456098998,564
+vision transformer,2023-2025,vision transformer--2023-2025,3,#984EA380,16,0.03653506187389511,538
+yolo,2023-2025,yolo--2023-2025,3,#E78AC380,17,0.021803182086034177,152
+image segmentation,2023-2025,image segmentation--2023-2025,3,#A6562880,18,0.18090748379493224,1087
+support vector machine,2023-2025,support vector machine--2023-2025,3,#4DAF4A80,19,0.057159693576900414,183

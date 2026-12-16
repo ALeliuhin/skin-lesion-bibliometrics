@@ -1,0 +1,43 @@
+# query-defining domain terms (present by construction of the corpus)
+skin cancer
+skin lesion
+skin disease
+dermatology
+cancer
+skin
+melanoma
+# domain + task compounds that restate the query
+skin lesion classification
+skin cancer detection
+skin cancer classification
+melanoma detection
+melanoma classification
+skin disease classification
+skin disease detection
+skin lesion detection
+skin cancer diagnosis
+melanoma diagnosis
+skin lesion analysis
+skin cancer prediction
+# generic task and outcome words linked to almost every other keyword
+classification
+image classification
+detection
+diagnosis
+benign
+malignant
+medical imaging
+medical image analysis
+medical image classification
+feature extraction
+# umbrella method terms that link to nearly every keyword and hide sub-themes
+deep learning
+machine learning
+artificial intelligence
+neural network
+neural networks
+# evaluation words without topical content
+accuracy
+performance
+image processing
+computer vision

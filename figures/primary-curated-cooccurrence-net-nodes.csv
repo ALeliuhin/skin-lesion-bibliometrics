@@ -1,0 +1,61 @@
+name,cluster,strength
+convolutional neural network,convolutional neural network,2303
+dermoscopy,dermoscopy,820
+transfer learning,convolutional neural network,870
+image segmentation,image segmentation,425
+segmentation,segmentation,348
+skin lesion segmentation,image segmentation,293
+resnet,convolutional neural network,633
+attention mechanism,image segmentation,333
+data augmentation,image segmentation,363
+support vector machine,support vector machine,303
+vgg,convolutional neural network,507
+explainable artificial intelligence,convolutional neural network,263
+computer-aided diagnosis,dermoscopy,261
+vision transformer,convolutional neural network,277
+u-net,image segmentation,288
+efficientnet,convolutional neural network,310
+mobilenet,convolutional neural network,296
+transformer,image segmentation,215
+densenet,convolutional neural network,316
+generative adversarial network,image segmentation,144
+isic dataset,image segmentation,205
+ham10000,ham10000,221
+ensemble learning,convolutional neural network,178
+deep neural network,image segmentation,105
+inception,convolutional neural network,241
+monkeypox,segmentation,128
+yolo,convolutional neural network,63
+random forest,support vector machine,122
+federated learning,ham10000,59
+feature fusion,dermoscopy,95
+medical image,image segmentation,69
+grad-cam,convolutional neural network,117
+healthcare,ham10000,46
+preprocessing,segmentation,86
+artificial neural network,segmentation,48
+psoriasis,support vector machine,66
+semantic segmentation,image segmentation,80
+feature selection,dermoscopy,35
+lesion segmentation,dermoscopy,46
+medical image processing,image segmentation,61
+alexnet,convolutional neural network,83
+glcm,support vector machine,53
+semi-supervised learning,image segmentation,30
+mobile application,segmentation,38
+image analysis,segmentation,32
+early detection,segmentation,45
+multiclass classification,convolutional neural network,65
+swin transformer,convolutional neural network,50
+melanoma skin cancer,segmentation,43
+class imbalance,ham10000,55
+automated diagnosis,segmentation,62
+lesion,segmentation,45
+xception,convolutional neural network,105
+image preprocessing,segmentation,49
+optimisation,segmentation,26
+fine-tuning,convolutional neural network,74
+hair removal,image segmentation,44
+dataset,segmentation,41
+knn,support vector machine,62
+precision,segmentation,37

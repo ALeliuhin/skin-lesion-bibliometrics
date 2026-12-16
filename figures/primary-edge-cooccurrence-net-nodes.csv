@@ -1,0 +1,51 @@
+name,cluster,strength
+convolutional neural network,convolutional neural network,513
+transfer learning,convolutional neural network,278
+mobilenet,convolutional neural network,297
+dermoscopy,dermoscopy,117
+image segmentation,dermoscopy,94
+federated learning,federated learning,61
+resnet,convolutional neural network,175
+skin lesion segmentation,dermoscopy,71
+attention mechanism,dermoscopy,79
+vgg,convolutional neural network,138
+efficientnet,convolutional neural network,91
+explainable artificial intelligence,explainable artificial intelligence,75
+vision transformer,explainable artificial intelligence,63
+mobile application,explainable artificial intelligence,32
+data augmentation,data augmentation,60
+computer-aided diagnosis,explainable artificial intelligence,57
+knowledge distillation,explainable artificial intelligence,25
+monkeypox,convolutional neural network,54
+densenet,convolutional neural network,92
+u-net,dermoscopy,55
+segmentation,dermoscopy,23
+edge computing,explainable artificial intelligence,21
+lightweight model,dermoscopy,26
+support vector machine,convolutional neural network,31
+yolo,convolutional neural network,20
+feature fusion,dermoscopy,25
+transformer,dermoscopy,27
+ensemble learning,explainable artificial intelligence,27
+inception,convolutional neural network,80
+deep neural network,explainable artificial intelligence,17
+ham10000,explainable artificial intelligence,30
+isic dataset,data augmentation,22
+grad-cam,explainable artificial intelligence,27
+generative adversarial network,data augmentation,19
+lightweight network,dermoscopy,23
+medical image,dermoscopy,19
+raspberry pi,federated learning,23
+healthcare,federated learning,9
+psoriasis,convolutional neural network,19
+xception,convolutional neural network,54
+lightweight,dermoscopy,20
+class imbalance,data augmentation,16
+medical image processing,data augmentation,8
+mhealth,telemedicine,3
+teledermatology,explainable artificial intelligence,13
+random forest,convolutional neural network,16
+telemedicine,telemedicine,8
+internet of things,federated learning,7
+squeezenet,convolutional neural network,11
+alexnet,explainable artificial intelligence,19

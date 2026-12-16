@@ -1,0 +1,21 @@
+item,freq,year_q1,year_med,year_q3
+thresholding,23,2018,2019,2022
+texture feature,15,2018,2019,2022
+abcd rule,30,2019,2020,2022
+melanoma recognition,18,2019,2020,2022
+texture,18,2017,2020,2022
+clustering,24,2018,2021,2023
+pattern recognition,23,2018,2021,2024
+pigmented skin lesion,20,2019,2021,2023
+segmentation,390,2020,2022,2024
+support vector machine,250,2020,2022,2024
+artificial neural network,61,2019,2022,2023
+dermoscopy,701,2020,2023,2024
+image segmentation,484,2021,2023,2025
+skin lesion segmentation,317,2022,2023,2025
+convolutional neural network,2080,2022,2024,2025
+transfer learning,559,2022,2024,2025
+resnet,305,2023,2024,2025
+explainable artificial intelligence,215,2023,2025,2025
+vision transformer,198,2024,2025,2025
+efficientnet,179,2024,2025,2025

@@ -1,0 +1,11 @@
+{
+  "corpus": "primary-curated",
+  "method": "key = first-author surname + publication year + first six title words; most frequent spelling per key",
+  "unique_reference_strings_before": 167721,
+  "unique_reference_strings_after": 103771,
+  "parsed_share": 0.893,
+  "keys_with_variants": 17189,
+  "ham10000_citing_documents_raw": 1560,
+  "ham10000_citing_documents_after": 1547,
+  "rejected_alternative": "bibliometrix 5.5 applyReferenceMatching (Jaro-Winkler 0.9): HAM10000-citing documents 1560 -> 28 and unrelated references attached to documents"
+}

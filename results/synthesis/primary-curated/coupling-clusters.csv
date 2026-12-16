@@ -1,0 +1,25 @@
+group,freq,centrality,impact,label_cluster,color,label,items,rcentrality,rimpact
+1,164,0.20182934214479073,4.50202290467361,1,#E41A1C80,"deep learning - conf 29.7%
+skin lesion segmentation - conf 96.2%
+segmentation - conf 83.3%","wu h, 2022, med. image anal. 22.83
+yuan y, 2017, ieee trans. med. imaging 18.2
+hasan mk, 2023, comput. biol. med. 16.18
+xie y, 2020, ieee trans. med. imaging 13.58
+mirikharaji z, 2023, med. image anal. 12.8
+reis hc, 2022, med. biol. eng. comput. 11.13
+balaha hm, 2023, neural comput. appl. 10.38
+wei l, 2020, ieee access 10.14
+he x, 2022, med. image anal. 9.16
+qiu s, 2023, comput. biol. med. 8.93",2,1
+2,336,0.19910710681028074,5.182949676390732,2,#377EB880,"deep learning - conf 70.3%
+skin cancer - conf 76%
+skin lesion classification - conf 90.2%","tembhurne jv, 2023, multimed. tools appl. 21.73
+maqsood s, 2023, neural networks 16.42
+adegun a, 2021, artif. intell. rev. 15.97
+gajera hk, 2023, biomed. signal process. control. 15.94
+kaur r, 2022, sensors 13.95
+kassem ma, 2020, ieee access 13.58
+farea e, 2024, eng. sci. technol. int. j. 12.9
+pacheco agc, 2021, ieee j. biomed. health informatics 12.46
+alsahafi ys, 2023, j. big data 12.31
+mahbod a, 2019, icassp ieee int. conf. acoust. speech signal process. - proc. 11.99",1,2

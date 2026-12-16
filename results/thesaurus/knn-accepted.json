@@ -1,0 +1,2489 @@
+{
+ "plural_spelling": [
+  [
+   "efficientnet",
+   [
+    "efficientnet",
+    "efficientnets"
+   ]
+  ],
+  [
+   "skin lession",
+   [
+    "skin lession",
+    "skin lessions"
+   ]
+  ],
+  [
+   "stylegan",
+   [
+    "stylegan",
+    "stylegans"
+   ]
+  ],
+  [
+   "skin lesion segmentation",
+   [
+    "skin lesion segmentation",
+    "skin lesions segmentation"
+   ]
+  ],
+  [
+   "glcm feature",
+   [
+    "glcm feature",
+    "glcm features"
+   ]
+  ],
+  [
+   "colour space",
+   [
+    "colour space",
+    "color spaces",
+    "colour spaces"
+   ]
+  ],
+  [
+   "artificial neural network (ann)",
+   [
+    "artificial neural network (ann)",
+    "artificial neural networks (ann)",
+    "artificial neural networks (anns)"
+   ]
+  ],
+  [
+   "residual unit",
+   [
+    "residual unit",
+    "residual units"
+   ]
+  ],
+  [
+   "hyperspectral images",
+   [
+    "hyperspectral images",
+    "hyperspectral image"
+   ]
+  ],
+  [
+   "artificial neural network",
+   [
+    "artificial neural network",
+    "artificial neural networks"
+   ]
+  ],
+  [
+   "recurrent neural network (rnn)",
+   [
+    "recurrent neural network (rnn)",
+    "recurrent neural networks (rnn)",
+    "recurrent neural networks (rnns)"
+   ]
+  ],
+  [
+   "skin disorder",
+   [
+    "skin disorder",
+    "skin disorders"
+   ]
+  ],
+  [
+   "state space model",
+   [
+    "state space model",
+    "state space models",
+    "states space models"
+   ]
+  ],
+  [
+   "swin transformer",
+   [
+    "swin transformer",
+    "swin transformers"
+   ]
+  ],
+  [
+   "color feature",
+   [
+    "color feature",
+    "color features",
+    "colour features"
+   ]
+  ],
+  [
+   "personalized recommendation",
+   [
+    "personalized recommendation",
+    "personalized recommendations"
+   ]
+  ],
+  [
+   "residual block",
+   [
+    "residual block",
+    "residual blocks",
+    "residuals blocks"
+   ]
+  ],
+  [
+   "brain tumor",
+   [
+    "brain tumor",
+    "brain tumors",
+    "brain tumour"
+   ]
+  ],
+  [
+   "deep neural network",
+   [
+    "deep neural network",
+    "deep neural networks"
+   ]
+  ],
+  [
+   "image segmentation",
+   [
+    "image segmentation",
+    "image segmentations",
+    "images segmentation"
+   ]
+  ],
+  [
+   "prototype",
+   [
+    "prototype",
+    "prototypes"
+   ]
+  ],
+  [
+   "optimizer",
+   [
+    "optimizer",
+    "optimizers"
+   ]
+  ],
+  [
+   "color space",
+   [
+    "color space",
+    "colour space"
+   ]
+  ],
+  [
+   "decision tree",
+   [
+    "decision tree",
+    "decision trees"
+   ]
+  ],
+  [
+   "hair disease",
+   [
+    "hair disease",
+    "hair diseases"
+   ]
+  ],
+  [
+   "fully convolutional neural network",
+   [
+    "fully convolutional neural network",
+    "fully convolutional neural networks"
+   ]
+  ],
+  [
+   "imbalanced dataset",
+   [
+    "imbalanced dataset",
+    "imbalanced datasets"
+   ]
+  ],
+  [
+   "nail disease classification",
+   [
+    "nail disease classification",
+    "nail diseases classification"
+   ]
+  ],
+  [
+   "feature optimization",
+   [
+    "feature optimization",
+    "features optimization"
+   ]
+  ],
+  [
+   "dermoscopic structure",
+   [
+    "dermoscopic structure",
+    "dermoscopic structures"
+   ]
+  ],
+  [
+   "feature pyramid network",
+   [
+    "feature pyramid network",
+    "feature pyramids network"
+   ]
+  ],
+  [
+   "disease",
+   [
+    "disease",
+    "diseases"
+   ]
+  ],
+  [
+   "benign tumor",
+   [
+    "benign tumor",
+    "benign tumors"
+   ]
+  ],
+  [
+   "skin tone",
+   [
+    "skin tone",
+    "skin tones"
+   ]
+  ],
+  [
+   "multi-scale feature",
+   [
+    "multi-scale feature",
+    "multi-scale features"
+   ]
+  ],
+  [
+   "dermatological image",
+   [
+    "dermatological image",
+    "dermatological images"
+   ]
+  ],
+  [
+   "image classification",
+   [
+    "image classification",
+    "images classification"
+   ]
+  ],
+  [
+   "lesion",
+   [
+    "lesion",
+    "lesions"
+   ]
+  ],
+  [
+   "clustering method",
+   [
+    "clustering method",
+    "clustering methods"
+   ]
+  ],
+  [
+   "generative modeling",
+   [
+    "generative modeling",
+    "generative modelling"
+   ]
+  ],
+  [
+   "recommendation system",
+   [
+    "recommendation system",
+    "recommendation systems"
+   ]
+  ],
+  [
+   "multi-class skin lesion classification",
+   [
+    "multi-class skin lesion classification",
+    "multi-class skin lesions classification"
+   ]
+  ],
+  [
+   "skin disease prediction",
+   [
+    "skin disease prediction",
+    "skin diseases prediction"
+   ]
+  ],
+  [
+   "generalisation",
+   [
+    "generalisation",
+    "generalization"
+   ]
+  ],
+  [
+   "pretrained convolutional neural networks",
+   [
+    "pretrained convolutional neural networks",
+    "pretrained convolutional neural network"
+   ]
+  ],
+  [
+   "dermoscopy picture",
+   [
+    "dermoscopy picture",
+    "dermoscopy pictures"
+   ]
+  ],
+  [
+   "sparse representation",
+   [
+    "sparse representation",
+    "sparse representations"
+   ]
+  ],
+  [
+   "algorithm",
+   [
+    "algorithm",
+    "algorithms"
+   ]
+  ],
+  [
+   "symptom-based diagnosis",
+   [
+    "symptom-based diagnosis",
+    "symptoms-based diagnosis"
+   ]
+  ],
+  [
+   "fully connected layer",
+   [
+    "fully connected layer",
+    "fully connected layers"
+   ]
+  ],
+  [
+   "adversarial network",
+   [
+    "adversarial network",
+    "adversarial networks"
+   ]
+  ],
+  [
+   "bayesian network",
+   [
+    "bayesian network",
+    "bayesian networks"
+   ]
+  ],
+  [
+   "pretrained network",
+   [
+    "pretrained network",
+    "pretrained networks"
+   ]
+  ],
+  [
+   "squeeze-and-excitation network",
+   [
+    "squeeze-and-excitation network",
+    "squeeze-and-excitation networks"
+   ]
+  ],
+  [
+   "treatment",
+   [
+    "treatment",
+    "treatments"
+   ]
+  ],
+  [
+   "dermatological disease",
+   [
+    "dermatological disease",
+    "dermatological diseases"
+   ]
+  ],
+  [
+   "domain shift",
+   [
+    "domain shift",
+    "domain shifts"
+   ]
+  ],
+  [
+   "graphic processing unit",
+   [
+    "graphic processing unit",
+    "graphic processing units"
+   ]
+  ],
+  [
+   "deep residual network",
+   [
+    "deep residual network",
+    "deep residual networks"
+   ]
+  ],
+  [
+   "lightweight cnn",
+   [
+    "lightweight cnn",
+    "lightweight cnns"
+   ]
+  ],
+  [
+   "ensemble network",
+   [
+    "ensemble network",
+    "ensemble networks"
+   ]
+  ],
+  [
+   "diverse dataset",
+   [
+    "diverse dataset",
+    "diverse datasets"
+   ]
+  ],
+  [
+   "non-melanoma skin cancer",
+   [
+    "non-melanoma skin cancer",
+    "non-melanoma skin cancers"
+   ]
+  ],
+  [
+   "pigmented lesion",
+   [
+    "pigmented lesion",
+    "pigmented lesions"
+   ]
+  ],
+  [
+   "large language model",
+   [
+    "large language model",
+    "large language models"
+   ]
+  ],
+  [
+   "skin aging",
+   [
+    "skin aging",
+    "skin ageing"
+   ]
+  ],
+  [
+   "artifact removal",
+   [
+    "artifact removal",
+    "artifacts removal"
+   ]
+  ],
+  [
+   "malignant tumor",
+   [
+    "malignant tumor",
+    "malignant tumors"
+   ]
+  ],
+  [
+   "border",
+   [
+    "border",
+    "borders"
+   ]
+  ],
+  [
+   "deep generative model",
+   [
+    "deep generative model",
+    "deep generative models"
+   ]
+  ],
+  [
+   "probabilistic neural network",
+   [
+    "probabilistic neural network",
+    "probabilistic neural networks"
+   ]
+  ],
+  [
+   "skin cancer image",
+   [
+    "skin cancer image",
+    "skin cancer images"
+   ]
+  ],
+  [
+   "skin condition classification",
+   [
+    "skin condition classification",
+    "skin conditions classification"
+   ]
+  ],
+  [
+   "fine-grained feature",
+   [
+    "fine-grained feature",
+    "fine-grained features"
+   ]
+  ],
+  [
+   "computer-aided design",
+   [
+    "computer-aided design",
+    "computer-aided designs"
+   ]
+  ],
+  [
+   "genetic algorithm (ga)",
+   [
+    "genetic algorithm (ga)",
+    "genetic algorithms (ga)"
+   ]
+  ],
+  [
+   "asymmetric convolution",
+   [
+    "asymmetric convolution",
+    "asymmetric convolutions"
+   ]
+  ],
+  [
+   "inflammatory skin disease",
+   [
+    "inflammatory skin disease",
+    "inflammatory skin diseases"
+   ]
+  ],
+  [
+   "color artefacts",
+   [
+    "color artefacts",
+    "color artifacts"
+   ]
+  ],
+  [
+   "foundational model",
+   [
+    "foundational model",
+    "foundational models"
+   ]
+  ],
+  [
+   "mobile system",
+   [
+    "mobile system",
+    "mobile systems"
+   ]
+  ],
+  [
+   "malignant lesion",
+   [
+    "malignant lesion",
+    "malignant lesions"
+   ]
+  ],
+  [
+   "disease diagnosis",
+   [
+    "disease diagnosis",
+    "diseases diagnosis"
+   ]
+  ],
+  [
+   "deep learning algorithm",
+   [
+    "deep learning algorithm",
+    "deep learning algorithms"
+   ]
+  ],
+  [
+   "isic dataset",
+   [
+    "isic dataset",
+    "isic datasets"
+   ]
+  ],
+  [
+   "cell\u2013cell communication",
+   [
+    "cell\u2013cell communication",
+    "cell\u2013cell communications"
+   ]
+  ],
+  [
+   "median filter",
+   [
+    "median filter",
+    "median filters"
+   ]
+  ],
+  [
+   "diagnostic system",
+   [
+    "diagnostic system",
+    "diagnostic systems"
+   ]
+  ],
+  [
+   "densenet",
+   [
+    "densenet",
+    "densenets"
+   ]
+  ],
+  [
+   "prediction",
+   [
+    "prediction",
+    "predictions"
+   ]
+  ],
+  [
+   "wound image",
+   [
+    "wound image",
+    "wound images"
+   ]
+  ],
+  [
+   "feature enhancement",
+   [
+    "feature enhancement",
+    "feature enhancements"
+   ]
+  ],
+  [
+   "ensemble model",
+   [
+    "ensemble model",
+    "ensemble models"
+   ]
+  ],
+  [
+   "brain tumor classification",
+   [
+    "brain tumor classification",
+    "brain tumour classification"
+   ]
+  ],
+  [
+   "skin condition",
+   [
+    "skin condition",
+    "skin conditions"
+   ]
+  ],
+  [
+   "saliency map",
+   [
+    "saliency map",
+    "saliency maps"
+   ]
+  ],
+  [
+   "facial skin image",
+   [
+    "facial skin image",
+    "facial skin images"
+   ]
+  ],
+  [
+   "activation function",
+   [
+    "activation function",
+    "activation functions"
+   ]
+  ],
+  [
+   "vascular lesion",
+   [
+    "vascular lesion",
+    "vascular lesions"
+   ]
+  ],
+  [
+   "squamous cell carcinoma (scc)",
+   [
+    "squamous cell carcinoma (scc)",
+    "squamous cell carcinomas (scc)"
+   ]
+  ],
+  [
+   "histogram of oriented gradient",
+   [
+    "histogram of oriented gradient",
+    "histogram of oriented gradients"
+   ]
+  ],
+  [
+   "encoder-decoder architecture",
+   [
+    "encoder-decoder architecture",
+    "encoder-decoder architectures"
+   ]
+  ],
+  [
+   "hybrid deep learning model",
+   [
+    "hybrid deep learning model",
+    "hybrid deep learning models"
+   ]
+  ],
+  [
+   "cluster",
+   [
+    "cluster",
+    "clusters"
+   ]
+  ],
+  [
+   "graph neural network",
+   [
+    "graph neural network",
+    "graph neural networks"
+   ]
+  ],
+  [
+   "aesthetic evaluation",
+   [
+    "aesthetic evaluation",
+    "aesthetics evaluation"
+   ]
+  ],
+  [
+   "gaussian mixture model",
+   [
+    "gaussian mixture model",
+    "gaussian mixture models"
+   ]
+  ],
+  [
+   "belief function",
+   [
+    "belief function",
+    "belief functions"
+   ]
+  ],
+  [
+   "deep learning architecture",
+   [
+    "deep learning architecture",
+    "deep learning architectures"
+   ]
+  ],
+  [
+   "ensemble modeling",
+   [
+    "ensemble modeling",
+    "ensemble modelling"
+   ]
+  ],
+  [
+   "website",
+   [
+    "website",
+    "websites"
+   ]
+  ],
+  [
+   "noisy label",
+   [
+    "noisy label",
+    "noisy labels"
+   ]
+  ],
+  [
+   "skin cancer dataset",
+   [
+    "skin cancer dataset",
+    "skin cancer datasets"
+   ]
+  ],
+  [
+   "graph neural networks(gnn)",
+   [
+    "graph neural networks(gnn)",
+    "graph neural network (gnn)"
+   ]
+  ],
+  [
+   "cosmetic",
+   [
+    "cosmetic",
+    "cosmetics"
+   ]
+  ],
+  [
+   "clinical application",
+   [
+    "clinical application",
+    "clinical applications"
+   ]
+  ],
+  [
+   "dermatoscopic image analysis",
+   [
+    "dermatoscopic image analysis",
+    "dermatoscopic images analysis"
+   ]
+  ],
+  [
+   "wearable",
+   [
+    "wearable",
+    "wearables"
+   ]
+  ],
+  [
+   "harris hawk optimization (hho)",
+   [
+    "harris hawk optimization (hho)",
+    "harris hawks optimization (hho)"
+   ]
+  ],
+  [
+   "feature fusion",
+   [
+    "feature fusion",
+    "features fusion"
+   ]
+  ],
+  [
+   "geometric feature",
+   [
+    "geometric feature",
+    "geometric features"
+   ]
+  ],
+  [
+   "deep learning convolutional neural network",
+   [
+    "deep learning convolutional neural network",
+    "deep learning convolutional neural networks"
+   ]
+  ],
+  [
+   "object detector",
+   [
+    "object detector",
+    "object detectors"
+   ]
+  ],
+  [
+   "quantum neural network",
+   [
+    "quantum neural network",
+    "quantum neural networks"
+   ]
+  ],
+  [
+   "benign lesion",
+   [
+    "benign lesion",
+    "benign lesions"
+   ]
+  ],
+  [
+   "feature selection",
+   [
+    "feature selection",
+    "features selection"
+   ]
+  ],
+  [
+   "disentangled representation",
+   [
+    "disentangled representation",
+    "disentangled representations"
+   ]
+  ],
+  [
+   "bag of features",
+   [
+    "bag of features",
+    "bag of feature"
+   ]
+  ],
+  [
+   "skin disease segmentation",
+   [
+    "skin disease segmentation",
+    "skin diseases segmentation"
+   ]
+  ],
+  [
+   "marine predator algorithm",
+   [
+    "marine predator algorithm",
+    "marine predators algorithm"
+   ]
+  ],
+  [
+   "dense block",
+   [
+    "dense block",
+    "dense blocks"
+   ]
+  ],
+  [
+   "explanation",
+   [
+    "explanation",
+    "explanations"
+   ]
+  ],
+  [
+   "feature extraction",
+   [
+    "feature extraction",
+    "features extraction"
+   ]
+  ],
+  [
+   "internet of thing (iot)",
+   [
+    "internet of thing (iot)",
+    "internet of things (iot)"
+   ]
+  ],
+  [
+   "morphological operation",
+   [
+    "morphological operation",
+    "morphological operations"
+   ]
+  ],
+  [
+   "acne scar",
+   [
+    "acne scar",
+    "acne scars"
+   ]
+  ],
+  [
+   "conditional gan",
+   [
+    "conditional gan",
+    "conditional gans"
+   ]
+  ],
+  [
+   "residual connection",
+   [
+    "residual connection",
+    "residual connections"
+   ]
+  ],
+  [
+   "diabetic foot ulcer",
+   [
+    "diabetic foot ulcer",
+    "diabetic foot ulcers"
+   ]
+  ],
+  [
+   "optimization algorithm",
+   [
+    "optimization algorithm",
+    "optimization algorithms"
+   ]
+  ],
+  [
+   "gabor feature",
+   [
+    "gabor feature",
+    "gabor features"
+   ]
+  ],
+  [
+   "energy-based models (ebm)",
+   [
+    "energy-based models (ebm)",
+    "energy-based models (ebms)"
+   ]
+  ],
+  [
+   "hybrid feature selection",
+   [
+    "hybrid feature selection",
+    "hybrid features selection"
+   ]
+  ],
+  [
+   "dermatologist",
+   [
+    "dermatologist",
+    "dermatologists"
+   ]
+  ],
+  [
+   "lightweight model",
+   [
+    "lightweight model",
+    "lightweight models"
+   ]
+  ],
+  [
+   "melanoma skin lesion",
+   [
+    "melanoma skin lesion",
+    "melanoma skin lesions"
+   ]
+  ],
+  [
+   "segmentation of skin lesion",
+   [
+    "segmentation of skin lesion",
+    "segmentation of skin lesions"
+   ]
+  ],
+  [
+   "dermatological lesion",
+   [
+    "dermatological lesion",
+    "dermatological lesions"
+   ]
+  ],
+  [
+   "hybrid system",
+   [
+    "hybrid system",
+    "hybrid systems"
+   ]
+  ],
+  [
+   "fisher vector",
+   [
+    "fisher vector",
+    "fisher vectors"
+   ]
+  ],
+  [
+   "fusion model",
+   [
+    "fusion model",
+    "fusion models"
+   ]
+  ],
+  [
+   "skin disease diagnosis",
+   [
+    "skin disease diagnosis",
+    "skin diseases diagnosis"
+   ]
+  ],
+  [
+   "quaternion",
+   [
+    "quaternion",
+    "quaternions"
+   ]
+  ],
+  [
+   "biomarker",
+   [
+    "biomarker",
+    "biomarkers"
+   ]
+  ],
+  [
+   "bacterial infection",
+   [
+    "bacterial infection",
+    "bacterial infections"
+   ]
+  ],
+  [
+   "expert system",
+   [
+    "expert system",
+    "expert systems"
+   ]
+  ],
+  [
+   "diffusion model",
+   [
+    "diffusion model",
+    "diffusion models"
+   ]
+  ],
+  [
+   "texture feature",
+   [
+    "texture feature",
+    "texture features"
+   ]
+  ],
+  [
+   "fully convolutional network",
+   [
+    "fully convolutional network",
+    "fully convolutional networks"
+   ]
+  ],
+  [
+   "random forest",
+   [
+    "random forest",
+    "random forests"
+   ]
+  ],
+  [
+   "convoluted neural network",
+   [
+    "convoluted neural network",
+    "convoluted neural networks"
+   ]
+  ],
+  [
+   "dermatological disorder",
+   [
+    "dermatological disorder",
+    "dermatological disorders"
+   ]
+  ],
+  [
+   "feature detection",
+   [
+    "feature detection",
+    "features detection"
+   ]
+  ],
+  [
+   "partial differential equation",
+   [
+    "partial differential equation",
+    "partial differential equations"
+   ]
+  ],
+  [
+   "transfer learning model",
+   [
+    "transfer learning model",
+    "transfer learning models"
+   ]
+  ],
+  [
+   "resnet",
+   [
+    "resnet",
+    "resnets"
+   ]
+  ],
+  [
+   "skin image",
+   [
+    "skin image",
+    "skin images"
+   ]
+  ],
+  [
+   "clinical decision support system",
+   [
+    "clinical decision support system",
+    "clinical decision support systems"
+   ]
+  ],
+  [
+   "hyperparameter",
+   [
+    "hyperparameter",
+    "hyperparameters"
+   ]
+  ],
+  [
+   "pigmented skin lesion",
+   [
+    "pigmented skin lesion",
+    "pigmented skin lesions"
+   ]
+  ],
+  [
+   "evolutionary algorithm",
+   [
+    "evolutionary algorithm",
+    "evolutionary algorithms"
+   ]
+  ],
+  [
+   "neuron",
+   [
+    "neuron",
+    "neurons"
+   ]
+  ],
+  [
+   "residual network (resnet)",
+   [
+    "residual network (resnet)",
+    "residual networks (resnet)"
+   ]
+  ],
+  [
+   "smartphone",
+   [
+    "smartphone",
+    "smartphones"
+   ]
+  ],
+  [
+   "mixture model",
+   [
+    "mixture model",
+    "mixture models"
+   ]
+  ],
+  [
+   "type of melanoma",
+   [
+    "type of melanoma",
+    "types of melanoma"
+   ]
+  ],
+  [
+   "small dataset",
+   [
+    "small dataset",
+    "small datasets"
+   ]
+  ],
+  [
+   "recurrent neural network",
+   [
+    "recurrent neural network",
+    "recurrent neural networks"
+   ]
+  ],
+  [
+   "hybrid method",
+   [
+    "hybrid method",
+    "hybrid methods"
+   ]
+  ],
+  [
+   "human skin image",
+   [
+    "human skin image",
+    "human skin images"
+   ]
+  ],
+  [
+   "skin neoplasm",
+   [
+    "skin neoplasm",
+    "skin neoplasms"
+   ]
+  ],
+  [
+   "global context modeling",
+   [
+    "global context modeling",
+    "global context modelling"
+   ]
+  ],
+  [
+   "feature classification",
+   [
+    "feature classification",
+    "features classification"
+   ]
+  ],
+  [
+   "color image processing",
+   [
+    "color image processing",
+    "colour image processing"
+   ]
+  ],
+  [
+   "digital image",
+   [
+    "digital image",
+    "digital images"
+   ]
+  ],
+  [
+   "skin cancer lesion",
+   [
+    "skin cancer lesion",
+    "skin cancer lesions"
+   ]
+  ],
+  [
+   "image generation",
+   [
+    "image generation",
+    "images generation"
+   ]
+  ],
+  [
+   "superpixel",
+   [
+    "superpixel",
+    "superpixels"
+   ]
+  ],
+  [
+   "ensemble",
+   [
+    "ensemble",
+    "ensembles"
+   ]
+  ],
+  [
+   "lightweight neural network",
+   [
+    "lightweight neural network",
+    "lightweight neural networks"
+   ]
+  ],
+  [
+   "image classifier",
+   [
+    "image classifier",
+    "image classifiers"
+   ]
+  ],
+  [
+   "hybrid architecture",
+   [
+    "hybrid architecture",
+    "hybrid architectures"
+   ]
+  ],
+  [
+   "textural feature",
+   [
+    "textural feature",
+    "textural features"
+   ]
+  ],
+  [
+   "dual encoder",
+   [
+    "dual encoder",
+    "dual encoders"
+   ]
+  ],
+  [
+   "k-mean algorithm",
+   [
+    "k-mean algorithm",
+    "k-means algorithm"
+   ]
+  ],
+  [
+   "malignant skin lesion",
+   [
+    "malignant skin lesion",
+    "malignant skin lesions"
+   ]
+  ],
+  [
+   "benign mole",
+   [
+    "benign mole",
+    "benign moles"
+   ]
+  ],
+  [
+   "lesion boundary",
+   [
+    "lesion boundary",
+    "lesions boundary"
+   ]
+  ],
+  [
+   "visual explanation",
+   [
+    "visual explanation",
+    "visual explanations"
+   ]
+  ],
+  [
+   "medical device",
+   [
+    "medical device",
+    "medical devices"
+   ]
+  ],
+  [
+   "foundation model",
+   [
+    "foundation model",
+    "foundation models"
+   ]
+  ],
+  [
+   "gabor filter",
+   [
+    "gabor filter",
+    "gabor filters"
+   ]
+  ],
+  [
+   "neural network",
+   [
+    "neural network",
+    "neural networks"
+   ]
+  ],
+  [
+   "skin lesion classification",
+   [
+    "skin lesion classification",
+    "skin lesions classification"
+   ]
+  ],
+  [
+   "network",
+   [
+    "network",
+    "networks"
+   ]
+  ],
+  [
+   "glcm feature extraction",
+   [
+    "glcm feature extraction",
+    "glcm features extraction"
+   ]
+  ],
+  [
+   "adam optimizer",
+   [
+    "adam optimizer",
+    "adam optimizers"
+   ]
+  ],
+  [
+   "skin cancer disease",
+   [
+    "skin cancer disease",
+    "skin cancer diseases"
+   ]
+  ],
+  [
+   "skin disease identification",
+   [
+    "skin disease identification",
+    "skin diseases identification"
+   ]
+  ],
+  [
+   "chronic wound",
+   [
+    "chronic wound",
+    "chronic wounds"
+   ]
+  ],
+  [
+   "rash stage",
+   [
+    "rash stage",
+    "rash stages"
+   ]
+  ],
+  [
+   "diagnostic tool",
+   [
+    "diagnostic tool",
+    "diagnostic tools"
+   ]
+  ],
+  [
+   "visual transformer",
+   [
+    "visual transformer",
+    "visual transformers"
+   ]
+  ],
+  [
+   "feature extraction and selection",
+   [
+    "feature extraction and selection",
+    "features extraction and selection"
+   ]
+  ],
+  [
+   "disease classification",
+   [
+    "disease classification",
+    "diseases classification"
+   ]
+  ],
+  [
+   "deep ensemble",
+   [
+    "deep ensemble",
+    "deep ensembles"
+   ]
+  ],
+  [
+   "extreme learning machine",
+   [
+    "extreme learning machine",
+    "extreme learning machines"
+   ]
+  ],
+  [
+   "correlation",
+   [
+    "correlation",
+    "correlations"
+   ]
+  ],
+  [
+   "performance metric",
+   [
+    "performance metric",
+    "performance metrics"
+   ]
+  ],
+  [
+   "latent diffusion model",
+   [
+    "latent diffusion model",
+    "latent diffusion models"
+   ]
+  ],
+  [
+   "biomedical image",
+   [
+    "biomedical image",
+    "biomedical images"
+   ]
+  ],
+  [
+   "genetic algorithm",
+   [
+    "genetic algorithm",
+    "genetic algorithms"
+   ]
+  ],
+  [
+   "histogram",
+   [
+    "histogram",
+    "histograms"
+   ]
+  ],
+  [
+   "mobile device",
+   [
+    "mobile device",
+    "mobile devices"
+   ]
+  ],
+  [
+   "vision language models",
+   [
+    "vision language models",
+    "vision language model"
+   ]
+  ],
+  [
+   "adversarial attack",
+   [
+    "adversarial attack",
+    "adversarial attacks"
+   ]
+  ],
+  [
+   "optimisation",
+   [
+    "optimisation",
+    "optimization"
+   ]
+  ],
+  [
+   "classification system",
+   [
+    "classification system",
+    "classification systems"
+   ]
+  ],
+  [
+   "decision support systems",
+   [
+    "decision support systems",
+    "decision support system"
+   ]
+  ],
+  [
+   "ensemble method",
+   [
+    "ensemble method",
+    "ensemble methods"
+   ]
+  ],
+  [
+   "classification of skin lesion",
+   [
+    "classification of skin lesion",
+    "classification of skin lesions"
+   ]
+  ],
+  [
+   "eczema disease",
+   [
+    "eczema disease",
+    "eczema diseases"
+   ]
+  ],
+  [
+   "dense convolutional network",
+   [
+    "dense convolutional network",
+    "dense convolutional networks"
+   ]
+  ],
+  [
+   "kolmogorov-arnold network",
+   [
+    "kolmogorov-arnold network",
+    "kolmogorov-arnold networks"
+   ]
+  ],
+  [
+   "chest x-ray",
+   [
+    "chest x-ray",
+    "chest x-rays"
+   ]
+  ],
+  [
+   "streak",
+   [
+    "streak",
+    "streaks"
+   ]
+  ],
+  [
+   "receptive field",
+   [
+    "receptive field",
+    "receptive fields"
+   ]
+  ],
+  [
+   "deep feature",
+   [
+    "deep feature",
+    "deep features"
+   ]
+  ],
+  [
+   "nail disease",
+   [
+    "nail disease",
+    "nail diseases"
+   ]
+  ],
+  [
+   "histopathology image",
+   [
+    "histopathology image",
+    "histopathology images"
+   ]
+  ],
+  [
+   "embedded system",
+   [
+    "embedded system",
+    "embedded systems"
+   ]
+  ],
+  [
+   "class activation map",
+   [
+    "class activation map",
+    "class activation maps"
+   ]
+  ],
+  [
+   "residual neural network",
+   [
+    "residual neural network",
+    "residual neural networks"
+   ]
+  ],
+  [
+   "capsule network",
+   [
+    "capsule network",
+    "capsule networks"
+   ]
+  ],
+  [
+   "review",
+   [
+    "review",
+    "reviews"
+   ]
+  ],
+  [
+   "skin infection",
+   [
+    "skin infection",
+    "skin infections"
+   ]
+  ],
+  [
+   "pretrained models",
+   [
+    "pretrained models",
+    "pretrained model"
+   ]
+  ],
+  [
+   "single cell",
+   [
+    "single cell",
+    "single cells"
+   ]
+  ],
+  [
+   "regression model",
+   [
+    "regression model",
+    "regression models"
+   ]
+  ],
+  [
+   "computed tomography scan",
+   [
+    "computed tomography scan",
+    "computed tomography scans"
+   ]
+  ],
+  [
+   "skip connection",
+   [
+    "skip connection",
+    "skip connections"
+   ]
+  ],
+  [
+   "diagnostic",
+   [
+    "diagnostic",
+    "diagnostics"
+   ]
+  ],
+  [
+   "bioinformatics",
+   [
+    "bioinformatics",
+    "bioinformatic"
+   ]
+  ],
+  [
+   "handcrafted feature",
+   [
+    "handcrafted feature",
+    "handcrafted features"
+   ]
+  ],
+  [
+   "color correction",
+   [
+    "color correction",
+    "colour correction"
+   ]
+  ],
+  [
+   "selective kernel",
+   [
+    "selective kernel",
+    "selective kernels"
+   ]
+  ],
+  [
+   "siamese network",
+   [
+    "siamese network",
+    "siamese networks"
+   ]
+  ],
+  [
+   "deep model",
+   [
+    "deep model",
+    "deep models"
+   ]
+  ],
+  [
+   "application",
+   [
+    "application",
+    "applications"
+   ]
+  ],
+  [
+   "gated recurrent unit",
+   [
+    "gated recurrent unit",
+    "gated recurrent units"
+   ]
+  ],
+  [
+   "depthwise separable convolution",
+   [
+    "depthwise separable convolution",
+    "depthwise separable convolutions"
+   ]
+  ],
+  [
+   "electronic health record",
+   [
+    "electronic health record",
+    "electronic health records"
+   ]
+  ],
+  [
+   "lightweight network",
+   [
+    "lightweight network",
+    "lightweight networks"
+   ]
+  ],
+  [
+   "principal curvature",
+   [
+    "principal curvature",
+    "principal curvatures"
+   ]
+  ],
+  [
+   "health care system",
+   [
+    "health care system",
+    "health care systems"
+   ]
+  ],
+  [
+   "skin lesion detection",
+   [
+    "skin lesion detection",
+    "skin lesions detection"
+   ]
+  ],
+  [
+   "histopathological image",
+   [
+    "histopathological image",
+    "histopathological images"
+   ]
+  ],
+  [
+   "melanocyte",
+   [
+    "melanocyte",
+    "melanocytes"
+   ]
+  ],
+  [
+   "early detection",
+   [
+    "early detection",
+    "early detections"
+   ]
+  ],
+  [
+   "biomedical application",
+   [
+    "biomedical application",
+    "biomedical applications"
+   ]
+  ],
+  [
+   "convolutional layer",
+   [
+    "convolutional layer",
+    "convolutional layers"
+   ]
+  ],
+  [
+   "level set",
+   [
+    "level set",
+    "level sets"
+   ]
+  ],
+  [
+   "spatial interaction",
+   [
+    "spatial interaction",
+    "spatial interactions"
+   ]
+  ],
+  [
+   "image quality assessment",
+   [
+    "image quality assessment",
+    "image quality assessments"
+   ]
+  ],
+  [
+   "intelligent system",
+   [
+    "intelligent system",
+    "intelligent systems"
+   ]
+  ],
+  [
+   "ensemble classifier",
+   [
+    "ensemble classifier",
+    "ensemble classifiers"
+   ]
+  ],
+  [
+   "dermoscopy skin image",
+   [
+    "dermoscopy skin image",
+    "dermoscopy skin images"
+   ]
+  ],
+  [
+   "segmentation technique",
+   [
+    "segmentation technique",
+    "segmentation techniques"
+   ]
+  ],
+  [
+   "cancer",
+   [
+    "cancer",
+    "cancers"
+   ]
+  ],
+  [
+   "cnn architecture",
+   [
+    "cnn architecture",
+    "cnn architectures"
+   ]
+  ],
+  [
+   "lesion localisation",
+   [
+    "lesion localisation",
+    "lesion localization"
+   ]
+  ],
+  [
+   "inception module",
+   [
+    "inception module",
+    "inception modules"
+   ]
+  ],
+  [
+   "dnn-deep neural network",
+   [
+    "dnn-deep neural network",
+    "dnn-deep neural networks"
+   ]
+  ],
+  [
+   "dermatological disease classification",
+   [
+    "dermatological disease classification",
+    "dermatological diseases classification"
+   ]
+  ],
+  [
+   "skin tumor",
+   [
+    "skin tumor",
+    "skin tumors"
+   ]
+  ],
+  [
+   "conformal prediction",
+   [
+    "conformal prediction",
+    "conformal predictions"
+   ]
+  ],
+  [
+   "attention gate",
+   [
+    "attention gate",
+    "attention gates"
+   ]
+  ],
+  [
+   "predictive modeling",
+   [
+    "predictive modeling",
+    "predictive modelling"
+   ]
+  ],
+  [
+   "uncertainty map",
+   [
+    "uncertainty map",
+    "uncertainty maps"
+   ]
+  ],
+  [
+   "abcd rule",
+   [
+    "abcd rule",
+    "abcd rules"
+   ]
+  ],
+  [
+   "deeplabv3+",
+   [
+    "deeplabv3+",
+    "deeplabv3"
+   ]
+  ],
+  [
+   "architecture",
+   [
+    "architecture",
+    "architectures"
+   ]
+  ],
+  [
+   "cnn model",
+   [
+    "cnn model",
+    "cnn models"
+   ]
+  ],
+  [
+   "blister",
+   [
+    "blister",
+    "blisters"
+   ]
+  ],
+  [
+   "pattern recognition",
+   [
+    "pattern recognition",
+    "patterns recognition"
+   ]
+  ],
+  [
+   "atopic dermatitis disease",
+   [
+    "atopic dermatitis disease",
+    "atopic dermatitis diseases"
+   ]
+  ],
+  [
+   "medical image",
+   [
+    "medical image",
+    "medical images"
+   ]
+  ],
+  [
+   "active contour",
+   [
+    "active contour",
+    "active contours"
+   ]
+  ],
+  [
+   "local binary pattern",
+   [
+    "local binary pattern",
+    "local binary patterns"
+   ]
+  ],
+  [
+   "feature",
+   [
+    "feature",
+    "features"
+   ]
+  ],
+  [
+   "ligand\u2013receptor interaction",
+   [
+    "ligand\u2013receptor interaction",
+    "ligand\u2013receptor interactions"
+   ]
+  ],
+  [
+   "melanocytic lesion",
+   [
+    "melanocytic lesion",
+    "melanocytic lesions"
+   ]
+  ],
+  [
+   "hair artifact removal",
+   [
+    "hair artifact removal",
+    "hair artifacts removal"
+   ]
+  ],
+  [
+   "acne lesion",
+   [
+    "acne lesion",
+    "acne lesions"
+   ]
+  ],
+  [
+   "lightweight architecture",
+   [
+    "lightweight architecture",
+    "lightweight architectures"
+   ]
+  ],
+  [
+   "ct scan",
+   [
+    "ct scan",
+    "ct scans"
+   ]
+  ],
+  [
+   "chatbot",
+   [
+    "chatbot",
+    "chatbots"
+   ]
+  ],
+  [
+   "hybrid models",
+   [
+    "hybrid models",
+    "hybrid model"
+   ]
+  ],
+  [
+   "learning algorithm",
+   [
+    "learning algorithm",
+    "learning algorithms"
+   ]
+  ],
+  [
+   "metaheuristic algorithm",
+   [
+    "metaheuristic algorithm",
+    "metaheuristic algorithms"
+   ]
+  ],
+  [
+   "fungal infection",
+   [
+    "fungal infection",
+    "fungal infections"
+   ]
+  ],
+  [
+   "fractal",
+   [
+    "fractal",
+    "fractals"
+   ]
+  ],
+  [
+   "fully convolutional networks (fcn)",
+   [
+    "fully convolutional networks (fcn)",
+    "fully convolutional networks (fcns)"
+   ]
+  ],
+  [
+   "graph convolutional network",
+   [
+    "graph convolutional network",
+    "graph convolutional networks"
+   ]
+  ],
+  [
+   "hidden layer",
+   [
+    "hidden layer",
+    "hidden layers"
+   ]
+  ],
+  [
+   "classifier",
+   [
+    "classifier",
+    "classifiers"
+   ]
+  ],
+  [
+   "skin disease dataset",
+   [
+    "skin disease dataset",
+    "skin disease datasets"
+   ]
+  ],
+  [
+   "conditional random field",
+   [
+    "conditional random field",
+    "conditional random fields"
+   ]
+  ],
+  [
+   "skin disease classification",
+   [
+    "skin disease classification",
+    "skin diseases classification"
+   ]
+  ],
+  [
+   "skin disease detection",
+   [
+    "skin disease detection",
+    "skin diseases detection"
+   ]
+  ],
+  [
+   "local feature",
+   [
+    "local feature",
+    "local features"
+   ]
+  ],
+  [
+   "sensor",
+   [
+    "sensor",
+    "sensors"
+   ]
+  ],
+  [
+   "resnet model",
+   [
+    "resnet model",
+    "resnet models"
+   ]
+  ],
+  [
+   "clinical image",
+   [
+    "clinical image",
+    "clinical images"
+   ]
+  ],
+  [
+   "tumor segmentation",
+   [
+    "tumor segmentation",
+    "tumour segmentation"
+   ]
+  ],
+  [
+   "pigment network",
+   [
+    "pigment network",
+    "pigment networks"
+   ]
+  ],
+  [
+   "datasets",
+   [
+    "datasets",
+    "dataset"
+   ]
+  ],
+  [
+   "autoencoder",
+   [
+    "autoencoder",
+    "autoencoders"
+   ]
+  ],
+  [
+   "generative model",
+   [
+    "generative model",
+    "generative models"
+   ]
+  ],
+  [
+   "hyperparameter tuning",
+   [
+    "hyperparameter tuning",
+    "hyperparameters tuning"
+   ]
+  ],
+  [
+   "fuzzy c means",
+   [
+    "fuzzy c means",
+    "fuzzy c mean"
+   ]
+  ],
+  [
+   "erythemato-squamous disease",
+   [
+    "erythemato-squamous disease",
+    "erythemato-squamous diseases"
+   ]
+  ],
+  [
+   "residual network",
+   [
+    "residual network",
+    "residual networks"
+   ]
+  ],
+  [
+   "u-shaped network",
+   [
+    "u-shaped network",
+    "u-shaped networks"
+   ]
+  ],
+  [
+   "multimodal neural network",
+   [
+    "multimodal neural network",
+    "multimodal neural networks"
+   ]
+  ],
+  [
+   "channel attention mechanism",
+   [
+    "channel attention mechanism",
+    "channel attention mechanisms"
+   ]
+  ],
+  [
+   "skin lesion dataset",
+   [
+    "skin lesion dataset",
+    "skin lesion datasets"
+   ]
+  ],
+  [
+   "adversarial perturbation",
+   [
+    "adversarial perturbation",
+    "adversarial perturbations"
+   ]
+  ],
+  [
+   "sequence modeling",
+   [
+    "sequence modeling",
+    "sequence modelling"
+   ]
+  ],
+  [
+   "dermatological condition",
+   [
+    "dermatological condition",
+    "dermatological conditions"
+   ]
+  ],
+  [
+   "metaheuristic",
+   [
+    "metaheuristic",
+    "metaheuristics"
+   ]
+  ],
+  [
+   "optimization technique",
+   [
+    "optimization technique",
+    "optimization techniques"
+   ]
+  ],
+  [
+   "wavelet",
+   [
+    "wavelet",
+    "wavelets"
+   ]
+  ],
+  [
+   "self-attention mechanism",
+   [
+    "self-attention mechanism",
+    "self-attention mechanisms"
+   ]
+  ],
+  [
+   "siamese neural network",
+   [
+    "siamese neural network",
+    "siamese neural networks"
+   ]
+  ],
+  [
+   "region proposal network",
+   [
+    "region proposal network",
+    "region proposal networks"
+   ]
+  ],
+  [
+   "mobile health application",
+   [
+    "mobile health application",
+    "mobile health applications"
+   ]
+  ],
+  [
+   "deep feature extraction",
+   [
+    "deep feature extraction",
+    "deep features extraction"
+   ]
+  ],
+  [
+   "skin cancer detection",
+   [
+    "skin cancer detection",
+    "skin cancers detection"
+   ]
+  ],
+  [
+   "backbone",
+   [
+    "backbone",
+    "backbones"
+   ]
+  ]
+ ],
+ "typos": {
+  "skin leasion": "skin lesion",
+  "skin lession": "skin lesion",
+  "skin lessions": "skin lesion",
+  "kin lesion segmentation": "skin lesion segmentation",
+  "skin legion segmentation": "skin lesion segmentation",
+  "eficientnet": "efficientnet",
+  "swn transformer": "swin transformer",
+  "deep leaning": "deep learning",
+  "deep leraning": "deep learning",
+  "machine leaning": "machine learning",
+  "melonoma detection": "melanoma detection",
+  "convolutional neutral network": "convolutional neural network",
+  "deep nural network": "deep neural network",
+  "artifical neural network": "artificial neural network",
+  "decesion tree": "decision tree",
+  "kin disorders": "skin disorder",
+  "stochastic gradient decent": "stochastic gradient descent",
+  "particle swam optimization": "particle swarm optimization",
+  "haralic": "haralick",
+  "full convolutional neural network": "fully convolutional neural network",
+  "states space models": "state space model",
+  "residuals blocks": "residual block",
+  "malanoma": "melanoma",
+  "images segmentation": "image segmentation",
+  "images classification": "image classification"
+ }
+}

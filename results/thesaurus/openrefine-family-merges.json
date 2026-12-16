@@ -1,0 +1,596 @@
+[
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["ai", "artificial intelligent", "ai (artificial intelligence)"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "artificial intelligence"
+      }
+    ],
+    "description": "Curated family merge -> artificial intelligence"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["attention", "attention mechanisms", "self-attention", "attention module", "attention modules", "attention mechanism (am)"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "attention mechanism"
+      }
+    ],
+    "description": "Curated family merge -> attention mechanism"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["computer aided diagnosis", "cad", "computer-aided diagnosis (cad)", "cad system", "computer aided diagnosis (cad)", "cad systems", "computer-aided diagnosis (cadx)"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "computer-aided diagnosis"
+      }
+    ],
+    "description": "Curated family merge -> computer-aided diagnosis"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["cnn", "convolutional neural networks", "convolutional neural network (cnn)", "convolution neural network", "convolutional neural networks (cnns)", "convolutional neural networks (cnn)", "deep convolutional neural network", "cnns", "convolution neural networks", "dcnn", "convolution neural network (cnn)", "deep convolutional neural networks", "convolutional networks", "deep convolution neural network", "convolutional neural networks(cnn)", "deep cnn", "convolutional neural network(cnn)", "deep convolutional neural network (dcnn)", "convolution neural networks (cnn)", "cnn (convolutional neural network)", "convolutional network", "convnet", "convolutional neural net (cnn)", "convolutional neural nets", "convolutional neural network (cnns)", "dcnns", "deep convolutional networks", "(cnn) convolutional neural network", "cnn (convolution neural networks)", "cnn (convolutional neural networks)", "convnets", "convolution neural net", "convolution neural networks (cnns)", "convolution neural networks(cnns)", "convolutional neural networks (convnets)", "deep cnns", "deep convolution neural network (dcnn)", "deep convolution neural networks", "deep convolutional network", "deep convolutional neural network (deepcnn)", "deep convolutional neural networks (dcnns)"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "convolutional neural network"
+      }
+    ],
+    "description": "Curated family merge -> convolutional neural network"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["augmentation", "image augmentation"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "data augmentation"
+      }
+    ],
+    "description": "Curated family merge -> data augmentation"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["deep learning models", "dl", "deep learning techniques", "deep-learning", "deep learning model", "deep learning (dl) models"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "deep learning"
+      }
+    ],
+    "description": "Curated family merge -> deep learning"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["densenet121", "densenet201", "densenet-121", "densenet169", "densenet-201", "densenet-169", "densenet(dn)"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "densenet"
+      }
+    ],
+    "description": "Curated family merge -> densenet"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["dermoscopic images", "dermoscopy images", "dermoscopic image", "dermoscopy image", "dermatoscopic images", "dermoscopic", "dermatoscopy", "dermoscopic imaging", "dermatoscopic image", "dermatoscopy image"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "dermoscopy"
+      }
+    ],
+    "description": "Curated family merge -> dermoscopy"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["edge ai", "edge devices", "edge intelligence"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "edge computing"
+      }
+    ],
+    "description": "Curated family merge -> edge computing"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["efficientnetb0", "efficientnetb3", "efficientnetb4", "efficientnet-b0", "efficientnetb7", "efficient net", "efficientnetb1", "efficientnet-b4", "efficientnet-b7", "efficientnetv2", "efficientnet-b3", "efficientnetb2", "efficientnetb5", "efficientnetv2b0", "efficient netv2", "efficientnet-b1", "efficientnet-b2", "efficientnetb6", "efficientnetv2-b2", "efficientnetv2b3"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "efficientnet"
+      }
+    ],
+    "description": "Curated family merge -> efficientnet"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["explainable ai", "interpretability", "xai", "explainable ai (xai)", "explainability"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "explainable artificial intelligence"
+      }
+    ],
+    "description": "Curated family merge -> explainable artificial intelligence"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["generative adversarial networks", "gan", "gans", "generative adversarial networks (gans)", "generative adversarial networks (gan)", "generative adversarial network (gan)", "generative adversarial network(gan)"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "generative adversarial network"
+      }
+    ],
+    "description": "Curated family merge -> generative adversarial network"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["grad-cam++", "gradient-weighted class activation mapping", "gradient-weighted class activation mapping (grad-cam)", "gradcam"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "grad-cam"
+      }
+    ],
+    "description": "Curated family merge -> grad-cam"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["ham10000 dataset", "ham 10000", "ham 10000 dataset"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "ham10000"
+      }
+    ],
+    "description": "Curated family merge -> ham10000"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["medical image segmentation", "medical image segmentation (mis)"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "image segmentation"
+      }
+    ],
+    "description": "Curated family merge -> image segmentation"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["inceptionv3", "inception v3", "inceptionresnetv2", "inception-resnet-v2", "inception-resnet", "inception v4", "inception-resnetv2", "inceptionresnet-v2", "inceptionv3(iv3)"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "inception"
+      }
+    ],
+    "description": "Curated family merge -> inception"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["iot"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "internet of things"
+      }
+    ],
+    "description": "Curated family merge -> internet of things"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["isic", "isic 2019", "isic 2018", "isic 2019 dataset", "isic 2017", "isic challenge", "isic archive", "isic2018", "isic (international skin imaging collaboration)", "isic 2020", "isic 2024 dataset", "isic 2018 dataset", "isic 2020 dataset", "isic2016", "isic (international skin imaging collaboration)2017 dataset", "isic 2016", "isic 2017 dataset", "isic 2020 challenge", "isic 2020 challenge dataset", "isic 2024", "isic2000", "isic2017", "isic2017 dataset", "isic2019", "isic2019 dataset", "isic2024"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "isic dataset"
+      }
+    ],
+    "description": "Curated family merge -> isic dataset"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["ml", "machine learning algorithms", "machine-learning", "machine learning algorithm"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "machine learning"
+      }
+    ],
+    "description": "Curated family merge -> machine learning"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["malignant melanoma", "cutaneous melanoma", "melanomas"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "melanoma"
+      }
+    ],
+    "description": "Curated family merge -> melanoma"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["mobile applications", "mobile app", "mobile apps", "smartphone applications", "android application", "smartphone app", "smartphone application"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "mobile application"
+      }
+    ],
+    "description": "Curated family merge -> mobile application"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["mobilenetv2", "mobilenet v2", "mobilenetv3", "mobilenetv3large", "mobile net", "mobilenet v3", "mobilenetv3-large", "mobile net v2", "mobilenetv3small"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "mobilenet"
+      }
+    ],
+    "description": "Curated family merge -> mobilenet"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["resnet50", "resnet-50", "resnet-18", "resnet101", "resnet18", "resnet152", "resnet-152", "resnet (residual networks)", "resnet-121", "resnet-52", "resnet34"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "resnet"
+      }
+    ],
+    "description": "Curated family merge -> resnet"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["skin cancers", "skin cancer (sc)"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "skin cancer"
+      }
+    ],
+    "description": "Curated family merge -> skin cancer"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["skin diseases"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "skin disease"
+      }
+    ],
+    "description": "Curated family merge -> skin disease"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["skin lesions", "skin lesion (sl)", "skin lesions (sl)"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "skin lesion"
+      }
+    ],
+    "description": "Curated family merge -> skin lesion"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["svm", "support vector machine (svm)", "support vector machines", "support vector machines (svm)", "support vector machines (svms)", "svms", "support vector machine(svm)", "svm(support vector machine)"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "support vector machine"
+      }
+    ],
+    "description": "Curated family merge -> support vector machine"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["transfer-learning"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "transfer learning"
+      }
+    ],
+    "description": "Curated family merge -> transfer learning"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["transformers", "transformer models", "transformer model", "transformer network", "transformer networks", "transformer networks (vit)", "transformers (vit)"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "transformer"
+      }
+    ],
+    "description": "Curated family merge -> transformer"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["unet", "u net"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "u-net"
+      }
+    ],
+    "description": "Curated family merge -> u-net"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["vgg16", "vgg19", "vgg-16", "vgg-19", "vggnet"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "vgg"
+      }
+    ],
+    "description": "Curated family merge -> vgg"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["vision transformers", "vision transformer (vit)", "vit", "vision transformers (vits)", "vision transformers (vit)", "vits", "vision transformer(vit)"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "vision transformer"
+      }
+    ],
+    "description": "Curated family merge -> vision transformer"
+  },
+  {
+    "op": "core/mass-edit",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "keyword",
+    "expression": "value",
+    "edits": [
+      {
+        "from": ["yolov8", "yolov11", "yolov5", "yolov7", "yolov3", "yolo v8", "yolov12", "yolov9", "yolov4", "yolov10", "yolov8n", "yolo8", "yolov1o", "yolov2", "yolov5s"],
+        "fromBlank": false,
+        "fromError": false,
+        "to": "yolo"
+      }
+    ],
+    "description": "Curated family merge -> yolo"
+  }
+]

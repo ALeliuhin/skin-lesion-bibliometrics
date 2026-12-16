@@ -1,0 +1,18 @@
+{
+  "country_collaboration": [
+    {
+      "network": "countries",
+      "plot_nodes": 30,
+      "normalize": "association",
+      "cluster": "walktrap",
+      "counting": "all-author full counting"
+    }
+  ],
+  "institution_collaboration": [
+    {
+      "network": "universities",
+      "plot_nodes": 40,
+      "normalize": "association"
+    }
+  ]
+}

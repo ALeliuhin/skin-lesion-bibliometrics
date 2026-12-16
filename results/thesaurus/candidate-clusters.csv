@@ -1,0 +1,1831 @@
+cluster_key,method,canonical,variant,variant_frequency,cluster_total
+K:deep learning,fingerprint key collision,deep learning,deep learning,2359,2397
+K:deep learning,fingerprint key collision,deep learning,deep learning (dl),29,2397
+K:deep learning,fingerprint key collision,deep learning,deep learning(dl),5,2397
+K:deep learning,fingerprint key collision,deep learning,deep learning (d.l),2,2397
+K:deep learning,fingerprint key collision,deep learning,deep learning (dp),2,2397
+F:convolutional neural network,curated family table,convolutional neural network,cnn,594,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolutional neural network,510,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolutional neural networks,428,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolutional neural network (cnn),109,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolution neural network,90,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolutional neural networks (cnns),62,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolutional neural networks (cnn),54,2076
+F:convolutional neural network,curated family table,convolutional neural network,deep convolutional neural network,37,2076
+F:convolutional neural network,curated family table,convolutional neural network,cnns,30,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolution neural networks,30,2076
+F:convolutional neural network,curated family table,convolutional neural network,dcnn,20,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolution neural network (cnn),18,2076
+F:convolutional neural network,curated family table,convolutional neural network,deep convolutional neural networks,18,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolutional networks,9,2076
+F:convolutional neural network,curated family table,convolutional neural network,deep convolution neural network,8,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolutional neural networks(cnn),7,2076
+F:convolutional neural network,curated family table,convolutional neural network,deep cnn,6,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolutional neural network(cnn),5,2076
+F:convolutional neural network,curated family table,convolutional neural network,deep convolutional neural network (dcnn),5,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolution neural networks (cnn),4,2076
+F:convolutional neural network,curated family table,convolutional neural network,cnn (convolutional neural network),3,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolutional network,3,2076
+F:convolutional neural network,curated family table,convolutional neural network,convnet,2,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolutional neural net (cnn),2,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolutional neural nets,2,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolutional neural network (cnns),2,2076
+F:convolutional neural network,curated family table,convolutional neural network,dcnns,2,2076
+F:convolutional neural network,curated family table,convolutional neural network,deep convolutional networks,2,2076
+F:convolutional neural network,curated family table,convolutional neural network,(cnn) convolutional neural network,1,2076
+F:convolutional neural network,curated family table,convolutional neural network,cnn (convolution neural networks),1,2076
+F:convolutional neural network,curated family table,convolutional neural network,cnn (convolutional neural networks),1,2076
+F:convolutional neural network,curated family table,convolutional neural network,convnets,1,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolution neural net,1,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolution neural networks (cnns),1,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolution neural networks(cnns),1,2076
+F:convolutional neural network,curated family table,convolutional neural network,convolutional neural networks (convnets),1,2076
+F:convolutional neural network,curated family table,convolutional neural network,deep cnns,1,2076
+F:convolutional neural network,curated family table,convolutional neural network,deep convolution neural network (dcnn),1,2076
+F:convolutional neural network,curated family table,convolutional neural network,deep convolution neural networks,1,2076
+F:convolutional neural network,curated family table,convolutional neural network,deep convolutional network,1,2076
+F:convolutional neural network,curated family table,convolutional neural network,deep convolutional neural network (deepcnn),1,2076
+F:convolutional neural network,curated family table,convolutional neural network,deep convolutional neural networks (dcnns),1,2076
+F:skin cancer,curated family table,skin cancer,skin cancer,1378,1389
+F:skin cancer,curated family table,skin cancer,skin cancers,8,1389
+F:skin cancer,curated family table,skin cancer,skin cancer (sc),3,1389
+K:melanoma,fingerprint key collision,melanoma,melanoma,906,908
+K:melanoma,fingerprint key collision,melanoma,melanoma (malignant),1,908
+K:melanoma,fingerprint key collision,melanoma,melanoma (skin cancer),1,908
+K:learning machine,fingerprint key collision,machine learning,machine learning,680,710
+K:learning machine,fingerprint key collision,machine learning,machine learning (ml),24,710
+K:learning machine,fingerprint key collision,machine learning,machine learning(ml),3,710
+K:learning machine,fingerprint key collision,machine learning,machine learning (m.l),1,710
+K:learning machine,fingerprint key collision,machine learning,machine learning (mi),1,710
+K:learning machine,fingerprint key collision,machine learning,machine learning),1,710
+F:dermoscopy,curated family table,dermoscopy,dermoscopy,247,701
+F:dermoscopy,curated family table,dermoscopy,dermoscopic images,201,701
+F:dermoscopy,curated family table,dermoscopy,dermoscopy images,72,701
+F:dermoscopy,curated family table,dermoscopy,dermoscopic image,48,701
+F:dermoscopy,curated family table,dermoscopy,dermoscopy image,46,701
+F:dermoscopy,curated family table,dermoscopy,dermatoscopic images,33,701
+F:dermoscopy,curated family table,dermoscopy,dermoscopic,22,701
+F:dermoscopy,curated family table,dermoscopy,dermatoscopy,19,701
+F:dermoscopy,curated family table,dermoscopy,dermoscopic imaging,9,701
+F:dermoscopy,curated family table,dermoscopy,dermatoscopic image,3,701
+F:dermoscopy,curated family table,dermoscopy,dermatoscopy image,1,701
+F:skin lesion,curated family table,skin lesion,skin lesion,404,619
+F:skin lesion,curated family table,skin lesion,skin lesions,213,619
+F:skin lesion,curated family table,skin lesion,skin lesion (sl),1,619
+F:skin lesion,curated family table,skin lesion,skin lesions (sl),1,619
+K:learning transfer,fingerprint key collision,transfer learning,transfer learning,547,556
+K:learning transfer,fingerprint key collision,transfer learning,transfer learning (tl),6,556
+K:learning transfer,fingerprint key collision,transfer learning,transfer learning(tl),2,556
+K:learning transfer,fingerprint key collision,transfer learning,transfer learning (d.l),1,556
+F:image segmentation,curated family table,image segmentation,medical image segmentation,252,479
+F:image segmentation,curated family table,image segmentation,image segmentation,226,479
+F:image segmentation,curated family table,image segmentation,medical image segmentation (mis),1,479
+F:skin disease,curated family table,skin disease,skin disease,235,380
+F:skin disease,curated family table,skin disease,skin diseases,145,380
+K:image processing,fingerprint key collision,image processing,image processing,332,333
+K:image processing,fingerprint key collision,image processing,image-processing,1,333
+K:lesion segmentation skin,fingerprint key collision,skin lesion segmentation,skin lesion segmentation,309,314
+K:lesion segmentation skin,fingerprint key collision,skin lesion segmentation,skin lesions segmentation,4,314
+K:lesion segmentation skin,fingerprint key collision,skin lesion segmentation,skin-lesion segmentation,1,314
+K:artificial intelligence,fingerprint key collision,artificial intelligence,artificial intelligence,277,301
+K:artificial intelligence,fingerprint key collision,artificial intelligence,artificial intelligence (ai),23,301
+K:artificial intelligence,fingerprint key collision,artificial intelligence,artificial intelligence.,1,301
+K:classification image,fingerprint key collision,image classification,image classification,299,300
+K:classification image,fingerprint key collision,image classification,images classification,1,300
+K:classification lesion skin,fingerprint key collision,skin lesion classification,skin lesion classification,284,299
+K:classification lesion skin,fingerprint key collision,skin lesion classification,skin lesions classification,13,299
+K:classification lesion skin,fingerprint key collision,skin lesion classification,skin lesions classifications,1,299
+K:classification lesion skin,fingerprint key collision,skin lesion classification,skin-lesion classification,1,299
+F:resnet,curated family table,resnet,resnet50,134,288
+F:resnet,curated family table,resnet,resnet,97,288
+F:resnet,curated family table,resnet,resnet-50,28,288
+F:resnet,curated family table,resnet,resnet-18,7,288
+F:resnet,curated family table,resnet,resnet101,7,288
+F:resnet,curated family table,resnet,resnet18,5,288
+F:resnet,curated family table,resnet,resnet152,4,288
+F:resnet,curated family table,resnet,resnet-152,2,288
+F:resnet,curated family table,resnet,resnet (residual networks),1,288
+F:resnet,curated family table,resnet,resnet-121,1,288
+F:resnet,curated family table,resnet,resnet-52,1,288
+F:resnet,curated family table,resnet,resnet34,1,288
+F:attention mechanism,curated family table,attention mechanism,attention mechanism,142,253
+F:attention mechanism,curated family table,attention mechanism,attention,51,253
+F:attention mechanism,curated family table,attention mechanism,attention mechanisms,30,253
+F:attention mechanism,curated family table,attention mechanism,self-attention,17,253
+F:attention mechanism,curated family table,attention mechanism,attention module,8,253
+F:attention mechanism,curated family table,attention mechanism,attention modules,4,253
+F:attention mechanism,curated family table,attention mechanism,attention mechanism (am),1,253
+K:extraction feature,fingerprint key collision,feature extraction,feature extraction,240,250
+K:extraction feature,fingerprint key collision,feature extraction,features extraction,8,250
+K:extraction feature,fingerprint key collision,feature extraction,feature extraction (fe),1,250
+K:extraction feature,fingerprint key collision,feature extraction,feature extraction.,1,250
+F:data augmentation,curated family table,data augmentation,data augmentation,195,249
+F:data augmentation,curated family table,data augmentation,augmentation,30,249
+F:data augmentation,curated family table,data augmentation,image augmentation,24,249
+F:support vector machine,curated family table,support vector machine,svm,108,248
+F:support vector machine,curated family table,support vector machine,support vector machine,86,248
+F:support vector machine,curated family table,support vector machine,support vector machine (svm),25,248
+F:support vector machine,curated family table,support vector machine,support vector machines,17,248
+F:support vector machine,curated family table,support vector machine,support vector machines (svm),4,248
+F:support vector machine,curated family table,support vector machine,support vector machines (svms),3,248
+F:support vector machine,curated family table,support vector machine,svms,3,248
+F:support vector machine,curated family table,support vector machine,support vector machine(svm),1,248
+F:support vector machine,curated family table,support vector machine,svm(support vector machine),1,248
+K:cancer detection skin,fingerprint key collision,skin cancer detection,skin cancer detection,236,239
+K:cancer detection skin,fingerprint key collision,skin cancer detection,skin cancer detection.,1,239
+K:cancer detection skin,fingerprint key collision,skin cancer detection,skin cancers detection,1,239
+K:cancer detection skin,fingerprint key collision,skin cancer detection,skin-cancer detection,1,239
+F:vgg,curated family table,vgg,vgg16,118,224
+F:vgg,curated family table,vgg,vgg19,51,224
+F:vgg,curated family table,vgg,vgg-16,24,224
+F:vgg,curated family table,vgg,vgg,18,224
+F:vgg,curated family table,vgg,vgg-19,12,224
+F:vgg,curated family table,vgg,vggnet,1,224
+F:computer-aided diagnosis,curated family table,computer-aided diagnosis,computer-aided diagnosis,111,207
+F:computer-aided diagnosis,curated family table,computer-aided diagnosis,computer aided diagnosis,46,207
+F:computer-aided diagnosis,curated family table,computer-aided diagnosis,cad,22,207
+F:computer-aided diagnosis,curated family table,computer-aided diagnosis,computer-aided diagnosis (cad),13,207
+F:computer-aided diagnosis,curated family table,computer-aided diagnosis,cad system,8,207
+F:computer-aided diagnosis,curated family table,computer-aided diagnosis,computer aided diagnosis (cad),4,207
+F:computer-aided diagnosis,curated family table,computer-aided diagnosis,cad systems,2,207
+F:computer-aided diagnosis,curated family table,computer-aided diagnosis,computer-aided diagnosis (cadx),1,207
+F:vision transformer,curated family table,vision transformer,vision transformer,108,199
+F:vision transformer,curated family table,vision transformer,vision transformers,43,199
+F:vision transformer,curated family table,vision transformer,vision transformer (vit),25,199
+F:vision transformer,curated family table,vision transformer,vit,11,199
+F:vision transformer,curated family table,vision transformer,vision transformers (vits),6,199
+F:vision transformer,curated family table,vision transformer,vision transformers (vit),3,199
+F:vision transformer,curated family table,vision transformer,vits,2,199
+F:vision transformer,curated family table,vision transformer,vision transformer(vit),1,199
+F:u-net,curated family table,u-net,u-net,138,181
+F:u-net,curated family table,u-net,unet,41,181
+F:u-net,curated family table,u-net,u net,2,181
+F:efficientnet,curated family table,efficientnet,efficientnet,87,176
+F:efficientnet,curated family table,efficientnet,efficientnetb0,21,176
+F:efficientnet,curated family table,efficientnet,efficientnetb3,13,176
+F:efficientnet,curated family table,efficientnet,efficientnetb4,8,176
+F:efficientnet,curated family table,efficientnet,efficientnet-b0,7,176
+F:efficientnet,curated family table,efficientnet,efficientnetb7,7,176
+F:efficientnet,curated family table,efficientnet,efficient net,6,176
+F:efficientnet,curated family table,efficientnet,efficientnetb1,4,176
+F:efficientnet,curated family table,efficientnet,efficientnet-b4,3,176
+F:efficientnet,curated family table,efficientnet,efficientnet-b7,3,176
+F:efficientnet,curated family table,efficientnet,efficientnetv2,3,176
+F:efficientnet,curated family table,efficientnet,efficientnet-b3,2,176
+F:efficientnet,curated family table,efficientnet,efficientnetb2,2,176
+F:efficientnet,curated family table,efficientnet,efficientnetb5,2,176
+F:efficientnet,curated family table,efficientnet,efficientnetv2b0,2,176
+F:efficientnet,curated family table,efficientnet,efficient netv2,1,176
+F:efficientnet,curated family table,efficientnet,efficientnet-b1,1,176
+F:efficientnet,curated family table,efficientnet,efficientnet-b2,1,176
+F:efficientnet,curated family table,efficientnet,efficientnetb6,1,176
+F:efficientnet,curated family table,efficientnet,efficientnetv2-b2,1,176
+F:efficientnet,curated family table,efficientnet,efficientnetv2b3,1,176
+F:explainable artificial intelligence,curated family table,explainable artificial intelligence,explainable ai,97,174
+F:explainable artificial intelligence,curated family table,explainable artificial intelligence,interpretability,26,174
+F:explainable artificial intelligence,curated family table,explainable artificial intelligence,xai,21,174
+F:explainable artificial intelligence,curated family table,explainable artificial intelligence,explainable ai (xai),17,174
+F:explainable artificial intelligence,curated family table,explainable artificial intelligence,explainability,13,174
+K:network neural,fingerprint key collision,neural network,neural network,82,161
+K:network neural,fingerprint key collision,neural network,neural networks,74,161
+K:network neural,fingerprint key collision,neural network,neural network (cnn),1,161
+K:network neural,fingerprint key collision,neural network,neural network (nn),1,161
+K:network neural,fingerprint key collision,neural network,neural network(nn),1,161
+K:network neural,fingerprint key collision,neural network,neural networks (nn),1,161
+K:network neural,fingerprint key collision,neural network,neural networks (nns),1,161
+F:mobilenet,curated family table,mobilenet,mobilenet,70,157
+F:mobilenet,curated family table,mobilenet,mobilenetv2,67,157
+F:mobilenet,curated family table,mobilenet,mobilenet v2,5,157
+F:mobilenet,curated family table,mobilenet,mobilenetv3,4,157
+F:mobilenet,curated family table,mobilenet,mobilenetv3large,3,157
+F:mobilenet,curated family table,mobilenet,mobile net,2,157
+F:mobilenet,curated family table,mobilenet,mobilenet v3,2,157
+F:mobilenet,curated family table,mobilenet,mobilenetv3-large,2,157
+F:mobilenet,curated family table,mobilenet,mobile net v2,1,157
+F:mobilenet,curated family table,mobilenet,mobilenetv3small,1,157
+F:transformer,curated family table,transformer,transformer,106,151
+F:transformer,curated family table,transformer,transformers,34,151
+F:transformer,curated family table,transformer,transformer models,4,151
+F:transformer,curated family table,transformer,transformer model,2,151
+F:transformer,curated family table,transformer,transformer network,2,151
+F:transformer,curated family table,transformer,transformer networks,1,151
+F:transformer,curated family table,transformer,transformer networks (vit),1,151
+F:transformer,curated family table,transformer,transformers (vit),1,151
+F:densenet,curated family table,densenet,densenet,60,144
+F:densenet,curated family table,densenet,densenet121,42,144
+F:densenet,curated family table,densenet,densenet201,22,144
+F:densenet,curated family table,densenet,densenet-121,7,144
+F:densenet,curated family table,densenet,densenet169,5,144
+F:densenet,curated family table,densenet,densenet-201,4,144
+F:densenet,curated family table,densenet,densenet-169,3,144
+F:densenet,curated family table,densenet,densenet(dn),1,144
+F:generative adversarial network,curated family table,generative adversarial network,generative adversarial networks,50,138
+F:generative adversarial network,curated family table,generative adversarial network,gan,29,138
+F:generative adversarial network,curated family table,generative adversarial network,generative adversarial network,28,138
+F:generative adversarial network,curated family table,generative adversarial network,gans,12,138
+F:generative adversarial network,curated family table,generative adversarial network,generative adversarial networks (gans),7,138
+F:generative adversarial network,curated family table,generative adversarial network,generative adversarial networks (gan),6,138
+F:generative adversarial network,curated family table,generative adversarial network,generative adversarial network (gan),5,138
+F:generative adversarial network,curated family table,generative adversarial network,generative adversarial network(gan),1,138
+K:computer vision,fingerprint key collision,computer vision,computer vision,132,133
+K:computer vision,fingerprint key collision,computer vision,computer vision.,1,133
+F:isic dataset,curated family table,isic dataset,isic,35,130
+F:isic dataset,curated family table,isic dataset,isic dataset,25,130
+F:isic dataset,curated family table,isic dataset,isic 2019,11,130
+F:isic dataset,curated family table,isic dataset,isic 2018,7,130
+F:isic dataset,curated family table,isic dataset,isic 2019 dataset,7,130
+F:isic dataset,curated family table,isic dataset,isic 2017,5,130
+F:isic dataset,curated family table,isic dataset,isic challenge,5,130
+F:isic dataset,curated family table,isic dataset,isic archive,4,130
+F:isic dataset,curated family table,isic dataset,isic2018,4,130
+F:isic dataset,curated family table,isic dataset,isic (international skin imaging collaboration),3,130
+F:isic dataset,curated family table,isic dataset,isic 2020,3,130
+F:isic dataset,curated family table,isic dataset,isic 2024 dataset,3,130
+F:isic dataset,curated family table,isic dataset,isic 2018 dataset,2,130
+F:isic dataset,curated family table,isic dataset,isic 2020 dataset,2,130
+F:isic dataset,curated family table,isic dataset,isic2016,2,130
+F:isic dataset,curated family table,isic dataset,isic (international skin imaging collaboration)2017 dataset,1,130
+F:isic dataset,curated family table,isic dataset,isic 2016,1,130
+F:isic dataset,curated family table,isic dataset,isic 2017 dataset,1,130
+F:isic dataset,curated family table,isic dataset,isic 2020 challenge,1,130
+F:isic dataset,curated family table,isic dataset,isic 2020 challenge dataset,1,130
+F:isic dataset,curated family table,isic dataset,isic 2024,1,130
+F:isic dataset,curated family table,isic dataset,isic2000,1,130
+F:isic dataset,curated family table,isic dataset,isic2017,1,130
+F:isic dataset,curated family table,isic dataset,isic2017 dataset,1,130
+F:isic dataset,curated family table,isic dataset,isic2019,1,130
+F:isic dataset,curated family table,isic dataset,isic2019 dataset,1,130
+F:isic dataset,curated family table,isic dataset,isic2024,1,130
+K:classification disease skin,fingerprint key collision,skin disease classification,skin disease classification,120,127
+K:classification disease skin,fingerprint key collision,skin disease classification,skin diseases classification,6,127
+K:classification disease skin,fingerprint key collision,skin disease classification,skin-disease classification,1,127
+K:ensemble learning,fingerprint key collision,ensemble learning,ensemble learning,124,126
+F:ham10000,curated family table,ham10000,ham10000,79,126
+F:ham10000,curated family table,ham10000,ham10000 dataset,41,126
+F:ham10000,curated family table,ham10000,ham 10000,5,126
+K:ensemble learning,fingerprint key collision,ensemble learning,ensemble learning (el),1,126
+K:ensemble learning,fingerprint key collision,ensemble learning,ensemble-learning,1,126
+F:ham10000,curated family table,ham10000,ham 10000 dataset,1,126
+K:deep network neural,fingerprint key collision,deep neural networks,deep neural networks,57,116
+K:deep network neural,fingerprint key collision,deep neural networks,deep neural network,54,116
+K:deep network neural,fingerprint key collision,deep neural networks,deep neural network (dnn),5,116
+F:inception,curated family table,inception,inceptionv3,51,105
+F:inception,curated family table,inception,inception v3,20,105
+F:inception,curated family table,inception,inception,18,105
+F:inception,curated family table,inception,inceptionresnetv2,6,105
+F:inception,curated family table,inception,inception-resnet-v2,4,105
+F:inception,curated family table,inception,inception-resnet,2,105
+F:inception,curated family table,inception,inception v4,1,105
+F:inception,curated family table,inception,inception-resnetv2,1,105
+F:inception,curated family table,inception,inceptionresnet-v2,1,105
+F:inception,curated family table,inception,inceptionv3(iv3),1,105
+F:yolo,curated family table,yolo,yolo,26,103
+F:yolo,curated family table,yolo,yolov8,25,103
+F:yolo,curated family table,yolo,yolov11,10,103
+F:yolo,curated family table,yolo,yolov5,8,103
+F:yolo,curated family table,yolo,yolov7,6,103
+F:yolo,curated family table,yolo,yolov3,5,103
+F:yolo,curated family table,yolo,yolo v8,4,103
+F:yolo,curated family table,yolo,yolov12,4,103
+F:yolo,curated family table,yolo,yolov9,4,103
+F:yolo,curated family table,yolo,yolov4,3,103
+F:yolo,curated family table,yolo,yolov10,2,103
+F:yolo,curated family table,yolo,yolov8n,2,103
+F:yolo,curated family table,yolo,yolo8,1,103
+F:yolo,curated family table,yolo,yolov1o,1,103
+F:yolo,curated family table,yolo,yolov2,1,103
+F:yolo,curated family table,yolo,yolov5s,1,103
+K:monkeypox,fingerprint key collision,monkeypox,monkeypox,97,99
+K:monkeypox,fingerprint key collision,monkeypox,monkeypox (mpox),2,99
+K:forest random,fingerprint key collision,random forest,random forest,79,85
+K:forest random,fingerprint key collision,random forest,random forest (rf),3,85
+K:forest random,fingerprint key collision,random forest,random forests,3,85
+K:cancer,fingerprint key collision,cancer,cancer,79,81
+K:cancer,fingerprint key collision,cancer,cancers,2,81
+K:accuracy,fingerprint key collision,accuracy,accuracy,77,78
+K:federated learning,fingerprint key collision,federated learning,federated learning,75,78
+K:federated learning,fingerprint key collision,federated learning,federated learning (fl),3,78
+K:accuracy,fingerprint key collision,accuracy,accuracy.,1,78
+K:feature fusion,fingerprint key collision,feature fusion,feature fusion,67,76
+K:feature fusion,fingerprint key collision,feature fusion,features fusion,9,76
+K:image medical,fingerprint key collision,medical image,medical image,37,72
+K:image medical,fingerprint key collision,medical image,medical images,35,72
+F:deep learning,curated family table,deep learning,deep learning models,19,69
+F:deep learning,curated family table,deep learning,dl,19,69
+F:deep learning,curated family table,deep learning,deep learning techniques,12,69
+F:deep learning,curated family table,deep learning,deep-learning,12,69
+F:deep learning,curated family table,deep learning,deep learning model,6,69
+F:deep learning,curated family table,deep learning,deep learning (dl) models,1,69
+F:grad-cam,curated family table,grad-cam,grad-cam,47,65
+F:grad-cam,curated family table,grad-cam,grad-cam++,9,65
+F:grad-cam,curated family table,grad-cam,gradient-weighted class activation mapping,4,65
+F:grad-cam,curated family table,grad-cam,gradient-weighted class activation mapping (grad-cam),3,65
+F:grad-cam,curated family table,grad-cam,gradcam,2,65
+K:detection disease skin,fingerprint key collision,skin disease detection,skin disease detection,57,64
+K:detection disease skin,fingerprint key collision,skin disease detection,skin diseases detection,7,64
+K:psoriasis,fingerprint key collision,psoriasis,psoriasis,60,61
+K:psoriasis,fingerprint key collision,psoriasis,psoriasis (pso),1,61
+K:artificial network neural,fingerprint key collision,artificial neural network,artificial neural network,34,60
+K:artificial network neural,fingerprint key collision,artificial neural network,artificial neural networks,15,60
+K:artificial network neural,fingerprint key collision,artificial neural network,artificial neural network (ann),9,60
+K:artificial network neural,fingerprint key collision,artificial neural network,artificial neural networks (ann),1,60
+K:artificial network neural,fingerprint key collision,artificial neural network,artificial neural networks (anns),1,60
+K:feature selection,fingerprint key collision,feature selection,feature selection,53,58
+K:feature selection,fingerprint key collision,feature selection,features selection,5,58
+F:melanoma,curated family table,melanoma,malignant melanoma,43,54
+F:melanoma,curated family table,melanoma,cutaneous melanoma,7,54
+F:melanoma,curated family table,melanoma,melanomas,4,54
+K:learning semi supervised,fingerprint key collision,semi-supervised learning,semi-supervised learning,48,50
+K:learning semi supervised,fingerprint key collision,semi-supervised learning,semi supervised learning,1,50
+K:learning semi supervised,fingerprint key collision,semi-supervised learning,semi-supervised learning (ssl),1,50
+F:mobile application,curated family table,mobile application,mobile application,31,49
+F:mobile application,curated family table,mobile application,mobile applications,7,49
+F:mobile application,curated family table,mobile application,mobile app,3,49
+F:mobile application,curated family table,mobile application,mobile apps,3,49
+F:mobile application,curated family table,mobile application,smartphone applications,2,49
+F:mobile application,curated family table,mobile application,android application,1,49
+F:mobile application,curated family table,mobile application,smartphone app,1,49
+F:mobile application,curated family table,mobile application,smartphone application,1,49
+K:detection lesion skin,fingerprint key collision,skin lesion detection,skin lesion detection,45,47
+K:detection lesion skin,fingerprint key collision,skin lesion detection,skin lesion detection.,1,47
+K:detection lesion skin,fingerprint key collision,skin lesion detection,skin lesions detection,1,47
+K:detection early,fingerprint key collision,early detection,early detection,44,45
+K:detection early,fingerprint key collision,early detection,early detections,1,45
+K:cancer melanoma skin,fingerprint key collision,melanoma skin cancer,melanoma skin cancer,41,43
+K:swin transformer,fingerprint key collision,swin transformer,swin transformer,37,43
+K:swin transformer,fingerprint key collision,swin transformer,swin transformers,4,43
+K:swin transformer,fingerprint key collision,swin transformer,swin-transformer,2,43
+K:cancer melanoma skin,fingerprint key collision,melanoma skin cancer,melanoma skin cancer (msc),1,43
+K:cancer melanoma skin,fingerprint key collision,melanoma skin cancer,skin cancer melanoma,1,43
+K:xception,fingerprint key collision,xception,xception,40,41
+K:artificial explainable intelligence,fingerprint key collision,explainable artificial intelligence,explainable artificial intelligence,33,41
+K:lesion,fingerprint key collision,lesion,lesion,23,41
+K:lesion,fingerprint key collision,lesion,lesions,18,41
+K:artificial explainable intelligence,fingerprint key collision,explainable artificial intelligence,explainable artificial intelligence (xai),8,41
+K:xception,fingerprint key collision,xception,xception.,1,41
+K:ensemble model,fingerprint key collision,ensemble model,ensemble model,22,37
+K:ensemble model,fingerprint key collision,ensemble model,ensemble models,12,37
+K:ensemble model,fingerprint key collision,ensemble model,model ensemble,3,37
+K:detection object,fingerprint key collision,object detection,object detection,35,36
+F:artificial intelligence,curated family table,artificial intelligence,ai,33,36
+K:fine tuning,fingerprint key collision,fine-tuning,fine-tuning,30,36
+K:fine tuning,fingerprint key collision,fine-tuning,fine tuning,6,36
+F:artificial intelligence,curated family table,artificial intelligence,artificial intelligent,2,36
+F:artificial intelligence,curated family table,artificial intelligence,ai (artificial intelligence),1,36
+K:detection object,fingerprint key collision,object detection,object detection (yolov8),1,36
+K:algorithm genetic,fingerprint key collision,genetic algorithm,genetic algorithm,29,35
+F:machine learning,curated family table,machine learning,ml,15,35
+F:machine learning,curated family table,machine learning,machine learning algorithms,9,35
+F:machine learning,curated family table,machine learning,machine-learning,6,35
+F:machine learning,curated family table,machine learning,machine learning algorithm,5,35
+K:algorithm genetic,fingerprint key collision,genetic algorithm,genetic algorithms,3,35
+K:algorithm genetic,fingerprint key collision,genetic algorithm,genetic algorithm (ga),1,35
+K:algorithm genetic,fingerprint key collision,genetic algorithm,genetic algorithm.,1,35
+K:algorithm genetic,fingerprint key collision,genetic algorithm,genetic algorithms (ga),1,35
+K:hybrid model,fingerprint key collision,hybrid model,hybrid model,27,33
+K:dataset,fingerprint key collision,dataset,dataset,25,33
+K:basal carcinoma cell,fingerprint key collision,basal cell carcinoma,basal cell carcinoma,24,33
+K:dataset,fingerprint key collision,dataset,datasets,8,33
+K:basal carcinoma cell,fingerprint key collision,basal cell carcinoma,basal cell carcinoma (bcc),7,33
+K:hybrid model,fingerprint key collision,hybrid model,hybrid models,6,33
+K:basal carcinoma cell,fingerprint key collision,basal cell carcinoma,basal-cell carcinoma,1,33
+K:basal carcinoma cell,fingerprint key collision,basal cell carcinoma,carcinoma basal cell,1,33
+K:classification lesion,fingerprint key collision,lesion classification,lesion classification,31,32
+K:class classification multi,fingerprint key collision,multi-class classification,multi-class classification,30,32
+K:classification lesion,fingerprint key collision,lesion classification,lesion-classification,1,32
+K:class classification multi,fingerprint key collision,multi-class classification,multi class classification,1,32
+K:class classification multi,fingerprint key collision,multi-class classification,multi- class classification,1,32
+K:ensemble,fingerprint key collision,ensemble,ensemble,29,31
+F:edge computing,curated family table,edge computing,edge computing,21,31
+F:edge computing,curated family table,edge computing,edge ai,5,31
+F:edge computing,curated family table,edge computing,edge devices,4,31
+K:ensemble,fingerprint key collision,ensemble,ensembles,2,31
+F:edge computing,curated family table,edge computing,edge intelligence,1,31
+K:abcd rule,fingerprint key collision,abcd rule,abcd rule,27,30
+K:melanoma skin,fingerprint key collision,skin melanoma,skin melanoma,27,30
+K:abcd rule,fingerprint key collision,abcd rule,abcd rules,3,30
+K:melanoma skin,fingerprint key collision,skin melanoma,skin-melanoma,2,30
+K:melanoma skin,fingerprint key collision,skin melanoma,melanoma skin,1,30
+K:attention channel,fingerprint key collision,channel attention,channel attention,28,29
+K:learning self supervised,fingerprint key collision,self-supervised learning,self-supervised learning,26,29
+K:diagnosis disease skin,fingerprint key collision,skin disease diagnosis,skin disease diagnosis,26,29
+K:learning self supervised,fingerprint key collision,self-supervised learning,self supervised learning,2,29
+K:diagnosis disease skin,fingerprint key collision,skin disease diagnosis,skin diseases diagnosis,2,29
+K:attention channel,fingerprint key collision,channel attention,channel-attention,1,29
+K:learning self supervised,fingerprint key collision,self-supervised learning,self-supervised (ss) learning,1,29
+K:diagnosis disease skin,fingerprint key collision,skin disease diagnosis,skin-disease diagnosis,1,29
+K:breast cancer,fingerprint key collision,breast cancer,breast cancer,27,28
+K:capsule network,fingerprint key collision,capsule network,capsule network,20,28
+K:diffusion model,fingerprint key collision,diffusion models,diffusion models,16,28
+K:diffusion model,fingerprint key collision,diffusion models,diffusion model,12,28
+K:capsule network,fingerprint key collision,capsule network,capsule networks,6,28
+K:breast cancer,fingerprint key collision,breast cancer,breast cancer (bc),1,28
+K:capsule network,fingerprint key collision,capsule network,capsule network (caps-net),1,28
+K:capsule network,fingerprint key collision,capsule network,capsule network (capsnet),1,28
+K:decision tree,fingerprint key collision,decision tree,decision tree,18,27
+K:internet of thing,fingerprint key collision,internet of things,internet of things,18,27
+K:k nearest neighbor,fingerprint key collision,k-nearest neighbors,k-nearest neighbors,11,27
+K:decision tree,fingerprint key collision,decision tree,decision trees,7,27
+K:internet of thing,fingerprint key collision,internet of things,internet of things (iot),7,27
+K:k nearest neighbor,fingerprint key collision,k-nearest neighbors,k-nearest neighbor (knn),6,27
+K:k nearest neighbor,fingerprint key collision,k-nearest neighbors,k-nearest neighbor,5,27
+K:k nearest neighbor,fingerprint key collision,k-nearest neighbors,k-nearest neighbors (k-nn),2,27
+K:decision tree,fingerprint key collision,decision tree,decision tree(dt),1,27
+K:decision tree,fingerprint key collision,decision tree,decision-tree,1,27
+K:internet of thing,fingerprint key collision,internet of things,internet of thing (iot),1,27
+K:internet of thing,fingerprint key collision,internet of things,internet-of-things,1,27
+K:k nearest neighbor,fingerprint key collision,k-nearest neighbors,k nearest neighbor,1,27
+K:k nearest neighbor,fingerprint key collision,k-nearest neighbors,k- nearest neighbor (knn),1,27
+K:k nearest neighbor,fingerprint key collision,k-nearest neighbors,k-nearest neighbors (knn),1,27
+K:disease,fingerprint key collision,disease,disease,14,26
+K:disease,fingerprint key collision,disease,diseases,12,26
+K:co gray level matrix occurrence,fingerprint key collision,gray level co-occurrence matrix,gray level co-occurrence matrix,12,26
+K:co gray level matrix occurrence,fingerprint key collision,gray level co-occurrence matrix,gray-level co-occurrence matrix,6,26
+K:co gray level matrix occurrence,fingerprint key collision,gray level co-occurrence matrix,gray level co-occurrence matrix (glcm),5,26
+K:co gray level matrix occurrence,fingerprint key collision,gray level co-occurrence matrix,gray-level co-occurrence matrix (glcm),2,26
+K:co gray level matrix occurrence,fingerprint key collision,gray level co-occurrence matrix,gray level co-occurrence matrix(glcm),1,26
+K:cancer prediction skin,fingerprint key collision,skin cancer prediction,skin cancer prediction,24,25
+K:analysis component principal,fingerprint key collision,principal component analysis,principal component analysis,18,25
+K:analysis component principal,fingerprint key collision,principal component analysis,principal component analysis (pca),6,25
+K:analysis component principal,fingerprint key collision,principal component analysis,principal-component-analysis (pca),1,25
+K:cancer prediction skin,fingerprint key collision,skin cancer prediction,skin-cancer prediction,1,25
+K:few learning shot,fingerprint key collision,few-shot learning,few-shot learning,21,24
+K:few learning shot,fingerprint key collision,few-shot learning,few shot learning,2,24
+K:few learning shot,fingerprint key collision,few-shot learning,few-shot learning (fsl),1,24
+K:classification disease,fingerprint key collision,disease classification,disease classification,22,23
+K:pattern recognition,fingerprint key collision,pattern recognition,pattern recognition,22,23
+K:classification disease,fingerprint key collision,disease classification,diseases classification,1,23
+K:pattern recognition,fingerprint key collision,pattern recognition,patterns recognition,1,23
+K:atopic dermatitis,fingerprint key collision,atopic dermatitis,atopic dermatitis,21,22
+K:googlenet,fingerprint key collision,googlenet,googlenet,21,22
+K:coherence optical tomography,fingerprint key collision,optical coherence tomography,optical coherence tomography,20,22
+K:network residual,fingerprint key collision,residual network,residual network,14,22
+K:network residual,fingerprint key collision,residual network,residual networks,5,22
+K:coherence optical tomography,fingerprint key collision,optical coherence tomography,optical coherence tomography (oct),2,22
+K:network residual,fingerprint key collision,residual network,residual network (resnet),2,22
+K:atopic dermatitis,fingerprint key collision,atopic dermatitis,atopic dermatitis (ad),1,22
+K:googlenet,fingerprint key collision,googlenet,googlenet (inceptionv3),1,22
+K:network residual,fingerprint key collision,residual network,residual networks (resnet),1,22
+K:eczema,fingerprint key collision,eczema,eczema,20,21
+K:lime,fingerprint key collision,lime,lime,20,21
+K:binary local pattern,fingerprint key collision,local binary pattern,local binary pattern,12,21
+K:image slide whole,fingerprint key collision,whole slide image,whole slide image,11,21
+K:lesion pigmented skin,fingerprint key collision,pigmented skin lesion,pigmented skin lesion,10,21
+K:lesion pigmented skin,fingerprint key collision,pigmented skin lesion,pigmented skin lesions,10,21
+K:image slide whole,fingerprint key collision,whole slide image,whole slide images,8,21
+K:binary local pattern,fingerprint key collision,local binary pattern,local binary patterns,6,21
+K:binary local pattern,fingerprint key collision,local binary pattern,local binary pattern (lbp),3,21
+K:image slide whole,fingerprint key collision,whole slide image,whole-slide images,2,21
+K:eczema,fingerprint key collision,eczema,eczema (ecz),1,21
+K:lime,fingerprint key collision,lime,lime (local interpretable model-agnostic explanations),1,21
+K:lesion pigmented skin,fingerprint key collision,pigmented skin lesion,pigmented skin lesions (psls),1,21
+K:logistic regression,fingerprint key collision,logistic regression,logistic regression,19,20
+K:model pre trained,fingerprint key collision,pre-trained models,pre-trained models,15,20
+K:k mean,fingerprint key collision,k-means,k-means,14,20
+K:optimization particle swarm,fingerprint key collision,particle swarm optimization,particle swarm optimization,14,20
+K:long memory short term,fingerprint key collision,long short-term memory,long short-term memory,9,20
+K:optimization particle swarm,fingerprint key collision,particle swarm optimization,particle swarm optimization (pso),6,20
+K:k mean,fingerprint key collision,k-means,k-mean,5,20
+K:long memory short term,fingerprint key collision,long short-term memory,long short term memory,4,20
+K:long memory short term,fingerprint key collision,long short-term memory,long short-term memory (lstm),4,20
+K:model pre trained,fingerprint key collision,pre-trained models,pre-trained model,4,20
+K:k mean,fingerprint key collision,k-means,k means,1,20
+K:logistic regression,fingerprint key collision,logistic regression,logistic regression (lr),1,20
+K:long memory short term,fingerprint key collision,long short-term memory,long short term memory (lstm),1,20
+K:long memory short term,fingerprint key collision,long short-term memory,long-short term memory,1,20
+K:long memory short term,fingerprint key collision,long short-term memory,long-short –term memory,1,20
+K:model pre trained,fingerprint key collision,pre-trained models,pre- trained models,1,20
+K:prediction,fingerprint key collision,prediction,prediction,18,19
+K:ensemble method,fingerprint key collision,ensemble methods,ensemble methods,10,19
+K:ensemble method,fingerprint key collision,ensemble methods,ensemble method,9,19
+K:prediction,fingerprint key collision,prediction,predictions,1,19
+K:diagnosis disease,fingerprint key collision,disease diagnosis,disease diagnosis,17,18
+K:learning multi task,fingerprint key collision,multi-task learning,multi-task learning,17,18
+K:classifier,fingerprint key collision,classifiers,classifiers,10,18
+K:classifier,fingerprint key collision,classifiers,classifier,7,18
+K:classifier,fingerprint key collision,classifiers,classifier.,1,18
+K:diagnosis disease,fingerprint key collision,disease diagnosis,diseases diagnosis,1,18
+K:learning multi task,fingerprint key collision,multi-task learning,multi-task learning (mtl),1,18
+K:clustering k mean,fingerprint key collision,k-means clustering,k-means clustering,14,17
+K:lightweight model,fingerprint key collision,lightweight model,lightweight model,14,17
+K:image lesion skin,fingerprint key collision,skin lesion images,skin lesion images,14,17
+K:network neural recurrent,fingerprint key collision,recurrent neural networks,recurrent neural networks,8,17
+K:network neural recurrent,fingerprint key collision,recurrent neural networks,recurrent neural network,4,17
+K:lightweight model,fingerprint key collision,lightweight model,lightweight models,3,17
+K:network neural recurrent,fingerprint key collision,recurrent neural networks,recurrent neural networks (rnn),3,17
+K:clustering k mean,fingerprint key collision,k-means clustering,k means clustering,2,17
+K:image lesion skin,fingerprint key collision,skin lesion images,skin lesion image,2,17
+K:clustering k mean,fingerprint key collision,k-means clustering,k-mean clustering,1,17
+K:network neural recurrent,fingerprint key collision,recurrent neural networks,recurrent neural network (rnn),1,17
+K:network neural recurrent,fingerprint key collision,recurrent neural networks,recurrent neural networks (rnns),1,17
+K:image lesion skin,fingerprint key collision,skin lesion images,skin image lesions,1,17
+K:deep feature,fingerprint key collision,deep features,deep features,15,16
+K:lightweight network,fingerprint key collision,lightweight network,lightweight network,15,16
+K:melanoma non,fingerprint key collision,non-melanoma,non-melanoma,15,16
+K:quantification uncertainty,fingerprint key collision,uncertainty quantification,uncertainty quantification,15,16
+K:digital image processing,fingerprint key collision,digital image processing,digital image processing,14,16
+K:feature,fingerprint key collision,features,features,14,16
+K:data imbalance,fingerprint key collision,data imbalance,data imbalance,13,16
+K:cnn model,fingerprint key collision,cnn model,cnn model,11,16
+K:optimizer,fingerprint key collision,optimizer,optimizer,10,16
+K:image,fingerprint key collision,image,image,8,16
+K:image,fingerprint key collision,image,images,8,16
+K:optimizer,fingerprint key collision,optimizer,optimizers,6,16
+K:cnn model,fingerprint key collision,cnn model,cnn models,5,16
+K:data imbalance,fingerprint key collision,data imbalance,imbalance data,3,16
+K:digital image processing,fingerprint key collision,digital image processing,digital image processing (dip),2,16
+K:feature,fingerprint key collision,features,feature,2,16
+K:deep feature,fingerprint key collision,deep features,deep feature,1,16
+K:lightweight network,fingerprint key collision,lightweight network,lightweight networks,1,16
+K:melanoma non,fingerprint key collision,non-melanoma,non melanoma,1,16
+K:quantification uncertainty,fingerprint key collision,uncertainty quantification,uncertainty quantification (uq),1,16
+K:lstm,fingerprint key collision,lstm,lstm,14,15
+K:attention spatial,fingerprint key collision,spatial attention,spatial attention,14,15
+K:genetic programming,fingerprint key collision,genetic programming,genetic programming,13,15
+K:feature texture,fingerprint key collision,texture features,texture features,13,15
+K:disorder skin,fingerprint key collision,skin disorders,skin disorders,9,15
+K:active contour,fingerprint key collision,active contours,active contours,8,15
+K:autoencoder,fingerprint key collision,autoencoders,autoencoders,8,15
+K:dermatologist,fingerprint key collision,dermatologists,dermatologists,8,15
+K:active contour,fingerprint key collision,active contours,active contour,7,15
+K:dermatologist,fingerprint key collision,dermatologists,dermatologist,7,15
+K:autoencoder,fingerprint key collision,autoencoders,autoencoder,6,15
+K:disorder skin,fingerprint key collision,skin disorders,skin disorder,6,15
+K:genetic programming,fingerprint key collision,genetic programming,genetic programming (gp),2,15
+K:feature texture,fingerprint key collision,texture features,texture feature,2,15
+K:autoencoder,fingerprint key collision,autoencoders,autoencoders (aes),1,15
+K:attention spatial,fingerprint key collision,spatial attention,spatial-attention,1,15
+K:lstm,fingerprint key collision,lstm,{lstm},1,15
+K:multilayer perceptron,fingerprint key collision,multilayer perceptron,multilayer perceptron,12,14
+K:architecture neural search,fingerprint key collision,neural architecture search,neural architecture search,12,14
+K:feature multi scale,fingerprint key collision,multi-scale features,multi-scale features,11,14
+K:c fuzzy mean,fingerprint key collision,fuzzy c-means,fuzzy c-means,10,14
+K:learning meta,fingerprint key collision,meta-learning,meta-learning,10,14
+K:condition skin,fingerprint key collision,skin conditions,skin conditions,10,14
+K:deeplabv3,fingerprint key collision,deeplabv3+,deeplabv3+,9,14
+K:disease lumpy skin,fingerprint key collision,lumpy skin disease,lumpy skin disease,9,14
+K:decision support system,fingerprint key collision,decision support system,decision support system,8,14
+K:graph network neural,fingerprint key collision,graph neural networks,graph neural networks,5,14
+K:disease lumpy skin,fingerprint key collision,lumpy skin disease,lumpy skin disease (lsd),5,14
+K:deeplabv3,fingerprint key collision,deeplabv3+,deeplabv3,4,14
+K:graph network neural,fingerprint key collision,graph neural networks,graph neural network,4,14
+K:learning meta,fingerprint key collision,meta-learning,meta learning,4,14
+K:condition skin,fingerprint key collision,skin conditions,skin condition,4,14
+K:decision support system,fingerprint key collision,decision support system,decision support systems (dsss),3,14
+K:feature multi scale,fingerprint key collision,multi-scale features,multi-scale feature,3,14
+K:graph network neural,fingerprint key collision,graph neural networks,graph neural networks (gnn),2,14
+K:multilayer perceptron,fingerprint key collision,multilayer perceptron,multilayer perceptron (mlp),2,14
+K:architecture neural search,fingerprint key collision,neural architecture search,neural architecture search (nas),2,14
+K:decision support system,fingerprint key collision,decision support system,decision support system (dss),1,14
+K:decision support system,fingerprint key collision,decision support system,decision support systems,1,14
+K:decision support system,fingerprint key collision,decision support system,decision-support systems,1,14
+K:deeplabv3,fingerprint key collision,deeplabv3+,deeplabv3 +,1,14
+K:c fuzzy mean,fingerprint key collision,fuzzy c-means,fuzzy c mean,1,14
+K:c fuzzy mean,fingerprint key collision,fuzzy c-means,fuzzy c means,1,14
+K:c fuzzy mean,fingerprint key collision,fuzzy c-means,fuzzy c-means (fcm),1,14
+K:c fuzzy mean,fingerprint key collision,fuzzy c-means,fuzzy-c-means,1,14
+K:graph network neural,fingerprint key collision,graph neural networks,graph neural network (gnn),1,14
+K:graph network neural,fingerprint key collision,graph neural networks,graph neural networks (gnns),1,14
+K:graph network neural,fingerprint key collision,graph neural networks,graph neural networks(gnn),1,14
+K:equalization histogram,fingerprint key collision,histogram equalization,histogram equalization,12,13
+K:cnn mask r,fingerprint key collision,mask r-cnn,mask r-cnn,12,13
+K:metric performance,fingerprint key collision,performance metrics,performance metrics,12,13
+K:color feature,fingerprint key collision,color features,color features,11,13
+K:dcgan,fingerprint key collision,dcgan,dcgan,11,13
+K:convolutional fully network,fingerprint key collision,fully convolutional network,fully convolutional network,9,13
+K:language model vision,fingerprint key collision,vision-language models,vision-language models,9,13
+K:convolutional fully network neural,fingerprint key collision,fully convolutional neural networks,fully convolutional neural networks,7,13
+K:image skin,fingerprint key collision,skin image,skin image,7,13
+K:level set,fingerprint key collision,level set,level set,6,13
+K:image skin,fingerprint key collision,skin image,skin images,6,13
+K:convolutional fully network neural,fingerprint key collision,fully convolutional neural networks,fully convolutional neural network,5,13
+K:level set,fingerprint key collision,level set,level sets,3,13
+K:level set,fingerprint key collision,level set,level-set,3,13
+K:color feature,fingerprint key collision,color features,color feature,2,13
+K:convolutional fully network,fingerprint key collision,fully convolutional network,fully convolutional networks,2,13
+K:language model vision,fingerprint key collision,vision-language models,vision language model,2,13
+K:dcgan,fingerprint key collision,dcgan,dcgan(deep convolution generative neural network),1,13
+K:dcgan,fingerprint key collision,dcgan,dcgans,1,13
+K:convolutional fully network,fingerprint key collision,fully convolutional network,fully convolutional networks (fcn),1,13
+K:convolutional fully network,fingerprint key collision,fully convolutional network,fully convolutional networks (fcns),1,13
+K:convolutional fully network neural,fingerprint key collision,fully convolutional neural networks,fully convolutional neural network (fcn),1,13
+K:equalization histogram,fingerprint key collision,histogram equalization,histogram equalization (he),1,13
+K:level set,fingerprint key collision,level set,level-sets,1,13
+K:cnn mask r,fingerprint key collision,mask r-cnn,mask r- cnn,1,13
+K:metric performance,fingerprint key collision,performance metrics,performance metric,1,13
+K:language model vision,fingerprint key collision,vision-language models,vision language models,1,13
+K:language model vision,fingerprint key collision,vision-language models,vision-language model (vlm),1,13
+K:light model weight,fingerprint key collision,light-weight model,light-weight model,11,12
+K:filter median,fingerprint key collision,median filter,median filter,11,12
+K:pca,fingerprint key collision,pca,pca,11,12
+K:disease prediction skin,fingerprint key collision,skin disease prediction,skin disease prediction,11,12
+K:rnn,fingerprint key collision,rnn,rnn,10,12
+K:feature handcrafted,fingerprint key collision,handcrafted features,handcrafted features,9,12
+K:diagnostic,fingerprint key collision,diagnostics,diagnostics,8,12
+K:carcinoma cell squamous,fingerprint key collision,squamous cell carcinoma,squamous cell carcinoma,8,12
+K:algorithm deep learning,fingerprint key collision,deep learning algorithms,deep learning algorithms,7,12
+K:hyperparameter,fingerprint key collision,hyperparameters,hyperparameters,7,12
+K:hyperparameter,fingerprint key collision,hyperparameters,hyperparameter,5,12
+K:algorithm deep learning,fingerprint key collision,deep learning algorithms,deep learning algorithm,4,12
+K:diagnostic,fingerprint key collision,diagnostics,diagnostic,4,12
+K:feature handcrafted,fingerprint key collision,handcrafted features,handcrafted feature,3,12
+K:carcinoma cell squamous,fingerprint key collision,squamous cell carcinoma,squamous cell carcinoma (scc),3,12
+K:rnn,fingerprint key collision,rnn,rnns,2,12
+K:algorithm deep learning,fingerprint key collision,deep learning algorithms,deep learning algorithms (dla),1,12
+K:light model weight,fingerprint key collision,light-weight model,light weight model,1,12
+K:filter median,fingerprint key collision,median filter,median filters,1,12
+K:pca,fingerprint key collision,pca,pca(principal component analysis),1,12
+K:disease prediction skin,fingerprint key collision,skin disease prediction,skin diseases prediction,1,12
+K:carcinoma cell squamous,fingerprint key collision,squamous cell carcinoma,squamous cell carcinomas (scc),1,12
+K:cnn lightweight,fingerprint key collision,lightweight cnn,lightweight cnn,10,11
+K:detection distribution of out,fingerprint key collision,out-of-distribution detection,out-of-distribution detection,10,11
+K:dermatological image,fingerprint key collision,dermatological images,dermatological images,9,11
+K:assessment image quality,fingerprint key collision,image quality assessment,image quality assessment,9,11
+K:class multi,fingerprint key collision,multi-class,multi-class,9,11
+K:language natural processing,fingerprint key collision,natural language processing,natural language processing,8,11
+K:smartphone,fingerprint key collision,smartphone,smartphone,8,11
+K:embedded system,fingerprint key collision,embedded systems,embedded systems,7,11
+K:feature optimization,fingerprint key collision,feature optimization,feature optimization,7,11
+K:connection residual,fingerprint key collision,residual connections,residual connections,7,11
+K:f1 score,fingerprint key collision,f1-score,f1-score,6,11
+K:block residual,fingerprint key collision,residual blocks,residual blocks,6,11
+K:f1 score,fingerprint key collision,f1-score,f1 score,5,11
+K:fusion model,fingerprint key collision,fusion model,fusion model,5,11
+K:fusion model,fingerprint key collision,fusion model,model fusion,5,11
+K:embedded system,fingerprint key collision,embedded systems,embedded system,4,11
+K:feature optimization,fingerprint key collision,feature optimization,features optimization,4,11
+K:block residual,fingerprint key collision,residual blocks,residual block,4,11
+K:connection residual,fingerprint key collision,residual connections,residual connection,4,11
+K:language natural processing,fingerprint key collision,natural language processing,natural language processing (nlp),3,11
+K:smartphone,fingerprint key collision,smartphone,smartphones,3,11
+K:dermatological image,fingerprint key collision,dermatological images,dermatological image,2,11
+K:class multi,fingerprint key collision,multi-class,multi class,2,11
+K:fusion model,fingerprint key collision,fusion model,fusion models,1,11
+K:assessment image quality,fingerprint key collision,image quality assessment,image quality assessment (iqa),1,11
+K:assessment image quality,fingerprint key collision,image quality assessment,image quality assessments,1,11
+K:cnn lightweight,fingerprint key collision,lightweight cnn,lightweight cnns,1,11
+K:detection distribution of out,fingerprint key collision,out-of-distribution detection,out-of-distribution (ood) detection,1,11
+K:block residual,fingerprint key collision,residual blocks,residuals blocks,1,11
+K:model training,fingerprint key collision,model training,model training,9,10
+K:activation function,fingerprint key collision,activation function,activation function,7,10
+K:expert system,fingerprint key collision,expert systems,expert systems,7,10
+K:fcn,fingerprint key collision,fcn,fcn,7,10
+K:foundation model,fingerprint key collision,foundation models,foundation models,7,10
+K:dataset imbalanced,fingerprint key collision,imbalanced dataset,imbalanced dataset,7,10
+K:color space,fingerprint key collision,color space,color space,6,10
+K:diagnostic tool,fingerprint key collision,diagnostic tool,diagnostic tool,6,10
+K:filter gabor,fingerprint key collision,gabor filter,gabor filter,6,10
+K:layer multi perceptron,fingerprint key collision,multi-layer perceptron,multi-layer perceptron,6,10
+K:adversarial attack,fingerprint key collision,adversarial attack,adversarial attack,5,10
+K:adversarial attack,fingerprint key collision,adversarial attack,adversarial attacks,5,10
+K:extreme learning machine,fingerprint key collision,extreme learning machine,extreme learning machine,5,10
+K:baye naive,fingerprint key collision,naive bayes,naive bayes,5,10
+K:model pretrained,fingerprint key collision,pretrained model,pretrained model,5,10
+K:model pretrained,fingerprint key collision,pretrained model,pretrained models,5,10
+K:skin tone,fingerprint key collision,skin tone,skin tone,5,10
+K:connection skip,fingerprint key collision,skip connection,skip connection,5,10
+K:augmentation test time,fingerprint key collision,test time augmentation,test time augmentation,5,10
+K:wavelet,fingerprint key collision,wavelet,wavelet,5,10
+K:wavelet,fingerprint key collision,wavelet,wavelets,5,10
+K:color space,fingerprint key collision,color space,color spaces,4,10
+K:diagnostic tool,fingerprint key collision,diagnostic tool,diagnostic tools,4,10
+K:extreme learning machine,fingerprint key collision,extreme learning machine,extreme learning machine (elm),4,10
+K:filter gabor,fingerprint key collision,gabor filter,gabor filters,4,10
+K:baye naive,fingerprint key collision,naive bayes,naïve bayes,4,10
+K:skin tone,fingerprint key collision,skin tone,skin tones,4,10
+K:augmentation test time,fingerprint key collision,test time augmentation,test-time augmentation,4,10
+K:expert system,fingerprint key collision,expert systems,expert system,3,10
+K:fcn,fingerprint key collision,fcn,fcns,3,10
+K:foundation model,fingerprint key collision,foundation models,foundation model,3,10
+K:dataset imbalanced,fingerprint key collision,imbalanced dataset,imbalanced datasets,3,10
+K:layer multi perceptron,fingerprint key collision,multi-layer perceptron,multi-layer perceptron (mlp),3,10
+K:connection skip,fingerprint key collision,skip connection,skip connections,3,10
+K:activation function,fingerprint key collision,activation function,activation functions,2,10
+K:connection skip,fingerprint key collision,skip connection,skip-connection,2,10
+K:activation function,fingerprint key collision,activation function,activation functions (softmax and relu),1,10
+K:extreme learning machine,fingerprint key collision,extreme learning machine,extreme learning machines,1,10
+K:model training,fingerprint key collision,model training,model-training,1,10
+K:layer multi perceptron,fingerprint key collision,multi-layer perceptron,multi-layer perceptrons,1,10
+K:baye naive,fingerprint key collision,naive bayes,naive-bayes,1,10
+K:skin tone,fingerprint key collision,skin tone,skin-tone,1,10
+K:augmentation test time,fingerprint key collision,test time augmentation,test time augmentation (tta),1,10
+K:contrast enhancement,fingerprint key collision,contrast enhancement,contrast enhancement,8,9
+K:dnn,fingerprint key collision,dnn,dnn,8,9
+K:frequency high ultrasound,fingerprint key collision,high-frequency ultrasound,high-frequency ultrasound,8,9
+K:deep hybrid learning,fingerprint key collision,hybrid deep learning,hybrid deep learning,8,9
+K:inception v3,fingerprint key collision,inception-v3,inception-v3,8,9
+K:ant colony optimization,fingerprint key collision,ant colony optimization,ant colony optimization,7,9
+K:artificial healthcare in intelligence,fingerprint key collision,artificial intelligence in healthcare,artificial intelligence in healthcare,7,9
+K:aided computer diagnostic,fingerprint key collision,computer-aided diagnostics,computer-aided diagnostics,7,9
+K:architecture hybrid,fingerprint key collision,hybrid architecture,hybrid architecture,7,9
+K:answering question visual,fingerprint key collision,visual question answering,visual question answering,7,9
+K:learning supervised weakly,fingerprint key collision,weakly supervised learning,weakly supervised learning,7,9
+K:disease erythemato squamous,fingerprint key collision,erythemato-squamous disease,erythemato-squamous disease,6,9
+K:histopathological image,fingerprint key collision,histopathological images,histopathological images,6,9
+K:network siamese,fingerprint key collision,siamese network,siamese network,6,9
+K:algorithm,fingerprint key collision,algorithms,algorithms,5,9
+K:attention gate,fingerprint key collision,attention gate,attention gate,5,9
+K:brain tumor,fingerprint key collision,brain tumor,brain tumor,5,9
+K:diabetic foot ulcer,fingerprint key collision,diabetic foot ulcer,diabetic foot ulcer,5,9
+K:classifier ensemble,fingerprint key collision,ensemble classifier,ensemble classifier,5,9
+K:histogram,fingerprint key collision,histogram,histogram,5,9
+K:collaboration imaging international skin,fingerprint key collision,international skin imaging collaboration,international skin imaging collaboration,5,9
+K:model space state,fingerprint key collision,state space model,state space model,5,9
+K:algorithm,fingerprint key collision,algorithms,algorithm,4,9
+K:attention gate,fingerprint key collision,attention gate,attention gates,4,9
+K:brain tumor,fingerprint key collision,brain tumor,brain tumors,4,9
+K:classifier ensemble,fingerprint key collision,ensemble classifier,ensemble classifiers,4,9
+K:histogram,fingerprint key collision,histogram,histograms,4,9
+K:language large model,fingerprint key collision,large language model,large language model,4,9
+K:aided computer diagnosis system,fingerprint key collision,computer-aided diagnosis system,computer-aided diagnosis system,3,9
+K:disease erythemato squamous,fingerprint key collision,erythemato-squamous disease,erythemato-squamous diseases,3,9
+K:histopathological image,fingerprint key collision,histopathological images,histopathological image,3,9
+K:collaboration imaging international skin,fingerprint key collision,international skin imaging collaboration,international skin imaging collaboration (isic),3,9
+K:network siamese,fingerprint key collision,siamese network,siamese networks,3,9
+K:ant colony optimization,fingerprint key collision,ant colony optimization,ant colony optimization (aco),2,9
+K:artificial healthcare in intelligence,fingerprint key collision,artificial intelligence in healthcare,artificial intelligence (ai) in healthcare,2,9
+K:aided computer diagnosis system,fingerprint key collision,computer-aided diagnosis system,computer aided diagnosis system,2,9
+K:aided computer diagnosis system,fingerprint key collision,computer-aided diagnosis system,computer-aided diagnosis systems,2,9
+K:diabetic foot ulcer,fingerprint key collision,diabetic foot ulcer,diabetic foot ulcer (dfu),2,9
+K:diabetic foot ulcer,fingerprint key collision,diabetic foot ulcer,diabetic foot ulcers,2,9
+K:architecture hybrid,fingerprint key collision,hybrid architecture,hybrid architectures,2,9
+K:language large model,fingerprint key collision,large language model,large language model (llm),2,9
+K:language large model,fingerprint key collision,large language model,large language models (llms),2,9
+K:model space state,fingerprint key collision,state space model,state space models,2,9
+K:answering question visual,fingerprint key collision,visual question answering,visual question answering (vqa),2,9
+K:learning supervised weakly,fingerprint key collision,weakly supervised learning,weakly-supervised learning,2,9
+K:aided computer diagnosis system,fingerprint key collision,computer-aided diagnosis system,computer aided diagnosis (cad) system,1,9
+K:aided computer diagnosis system,fingerprint key collision,computer-aided diagnosis system,computer aided diagnosis system (cad),1,9
+K:aided computer diagnostic,fingerprint key collision,computer-aided diagnostics,computer aided diagnostics,1,9
+K:aided computer diagnostic,fingerprint key collision,computer-aided diagnostics,computer-aided diagnostic (cad),1,9
+K:contrast enhancement,fingerprint key collision,contrast enhancement,contrast enhancement (clahe),1,9
+K:dnn,fingerprint key collision,dnn,dnns,1,9
+K:frequency high ultrasound,fingerprint key collision,high-frequency ultrasound,high frequency ultrasound,1,9
+K:deep hybrid learning,fingerprint key collision,hybrid deep learning,hybrid deep learning (hdl),1,9
+K:inception v3,fingerprint key collision,inception-v3,inception_v3,1,9
+K:collaboration imaging international skin,fingerprint key collision,international skin imaging collaboration,international skin imaging collaboration(isic),1,9
+K:language large model,fingerprint key collision,large language model,large language models,1,9
+K:model space state,fingerprint key collision,state space model,state space models (ssm),1,9
+K:model space state,fingerprint key collision,state space model,states space models,1,9
+K:actinic keratosis,fingerprint key collision,actinic keratosis,actinic keratosis,7,8
+K:big data,fingerprint key collision,big data,big data,7,8
+K:bioinformatic,fingerprint key collision,bioinformatics,bioinformatics,7,8
+K:deep learning transfer,fingerprint key collision,deep transfer learning,deep transfer learning,7,8
+K:evaluation metric,fingerprint key collision,evaluation metrics,evaluation metrics,7,8
+K:enhancement feature,fingerprint key collision,feature enhancement,feature enhancement,7,8
+K:boosting gradient,fingerprint key collision,gradient boosting,gradient boosting,7,8
+K:image quality,fingerprint key collision,image quality,image quality,7,8
+K:network pigment,fingerprint key collision,pigment network,pigment network,7,8
+K:skin tumor,fingerprint key collision,skin tumor,skin tumor,7,8
+K:clinical decision support system,fingerprint key collision,clinical decision support systems,clinical decision support systems,6,8
+K:discrete transform wavelet,fingerprint key collision,discrete wavelet transform,discrete wavelet transform,6,8
+K:generative model,fingerprint key collision,generative models,generative models,6,8
+K:anything model segment,fingerprint key collision,segment anything model,segment anything model,6,8
+K:resolution super,fingerprint key collision,super-resolution,super-resolution,6,8
+K:conditional field random,fingerprint key collision,conditional random field,conditional random field,5,8
+K:internet medical of thing,fingerprint key collision,internet of medical things (iomt),internet of medical things (iomt),5,8
+K:morphological operation,fingerprint key collision,morphological operation,morphological operation,5,8
+K:attention soft,fingerprint key collision,soft attention,soft attention,5,8
+K:dermatological disease,fingerprint key collision,dermatological disease,dermatological disease,4,8
+K:dermatological disease,fingerprint key collision,dermatological disease,dermatological diseases,4,8
+K:lesion pigmented,fingerprint key collision,pigmented lesion,pigmented lesion,4,8
+K:lesion pigmented,fingerprint key collision,pigmented lesion,pigmented lesions,4,8
+K:labeling pseudo,fingerprint key collision,pseudo labeling,pseudo labeling,4,8
+K:labeling pseudo,fingerprint key collision,pseudo labeling,pseudo-labeling,4,8
+K:map saliency,fingerprint key collision,saliency map,saliency map,4,8
+K:map saliency,fingerprint key collision,saliency map,saliency maps,4,8
+K:superpixel,fingerprint key collision,superpixel,superpixel,4,8
+K:superpixel,fingerprint key collision,superpixel,superpixels,4,8
+K:internet medical of thing,fingerprint key collision,internet of medical things (iomt),internet of medical things,3,8
+K:morphological operation,fingerprint key collision,morphological operation,morphological operations,3,8
+K:network neural residual,fingerprint key collision,residual neural network,residual neural network,3,8
+K:network neural residual,fingerprint key collision,residual neural network,residual neural network (resnet),3,8
+K:clinical decision support system,fingerprint key collision,clinical decision support systems,clinical decision support system,2,8
+K:conditional field random,fingerprint key collision,conditional random field,conditional random fields,2,8
+K:discrete transform wavelet,fingerprint key collision,discrete wavelet transform,discrete wavelet transform (dwt),2,8
+K:generative model,fingerprint key collision,generative models,generative model,2,8
+K:attention soft,fingerprint key collision,soft attention,soft-attention,2,8
+K:resolution super,fingerprint key collision,super-resolution,super resolution,2,8
+K:actinic keratosis,fingerprint key collision,actinic keratosis,actinic keratosis (ak),1,8
+K:big data,fingerprint key collision,big data,big data.,1,8
+K:bioinformatic,fingerprint key collision,bioinformatics,bioinformatic,1,8
+K:conditional field random,fingerprint key collision,conditional random field,conditional random fields (crf),1,8
+K:deep learning transfer,fingerprint key collision,deep transfer learning,deep transfer learning (dtl),1,8
+K:enhancement feature,fingerprint key collision,feature enhancement,feature enhancements,1,8
+K:boosting gradient,fingerprint key collision,gradient boosting,gradient boosting (gb),1,8
+K:image quality,fingerprint key collision,image quality,image quality.,1,8
+K:evaluation metric,fingerprint key collision,evaluation metrics,metric evaluation,1,8
+K:network pigment,fingerprint key collision,pigment network,pigment networks,1,8
+K:network neural residual,fingerprint key collision,residual neural network,residual neural networks,1,8
+K:network neural residual,fingerprint key collision,residual neural network,residual neural networks (resnets),1,8
+K:anything model segment,fingerprint key collision,segment anything model,segment anything model (sam),1,8
+K:anything model segment,fingerprint key collision,segment anything model,segment anything model (sam1),1,8
+K:skin tumor,fingerprint key collision,skin tumor,skin tumors,1,8
+K:attention soft,fingerprint key collision,soft attention,soft attention (sa),1,8
+K:clinical image,fingerprint key collision,clinical images,clinical images,6,7
+K:coefficient dice,fingerprint key collision,dice coefficient,dice coefficient,6,7
+K:calculus fractional,fingerprint key collision,fractional calculus,fractional calculus,6,7
+K:photodynamic therapy,fingerprint key collision,photodynamic therapy,photodynamic therapy,6,7
+K:preservation privacy,fingerprint key collision,privacy preservation,privacy preservation,6,7
+K:intelligence swarm,fingerprint key collision,swarm intelligence,swarm intelligence,6,7
+K:deep network residual,fingerprint key collision,deep residual network,deep residual network,5,7
+K:cosine discrete transform,fingerprint key collision,discrete cosine transform,discrete cosine transform,5,7
+K:hyperspectral image,fingerprint key collision,hyperspectral images,hyperspectral images,5,7
+K:max pooling,fingerprint key collision,max pooling,max pooling,5,7
+K:infection skin,fingerprint key collision,skin infections,skin infections,5,7
+K:and classification lesion segmentation skin,fingerprint key collision,skin lesion segmentation and classification,skin lesion segmentation and classification,5,7
+K:based case reasoning,fingerprint key collision,case-based reasoning,case-based reasoning,4,7
+K:architecture cnn,fingerprint key collision,cnn architectures,cnn architectures,4,7
+K:metaheuristic,fingerprint key collision,metaheuristics,metaheuristics,4,7
+K:field receptive,fingerprint key collision,receptive field,receptive field,4,7
+K:cancer lesion skin,fingerprint key collision,skin cancer lesion,skin cancer lesion,4,7
+K:net u,fingerprint key collision,u-net++,u-net++,4,7
+K:architecture cnn,fingerprint key collision,cnn architectures,cnn architecture,3,7
+K:deep ensemble learning,fingerprint key collision,deep ensemble learning,deep ensemble learning,3,7
+K:deep ensemble learning,fingerprint key collision,deep ensemble learning,ensemble deep learning,3,7
+K:cut graph,fingerprint key collision,graph cut,graph cut,3,7
+K:cut graph,fingerprint key collision,graph cut,graph-cuts,3,7
+K:metaheuristic,fingerprint key collision,metaheuristics,metaheuristic,3,7
+K:field receptive,fingerprint key collision,receptive field,receptive fields,3,7
+K:based case reasoning,fingerprint key collision,case-based reasoning,case based reasoning,2,7
+K:cosine discrete transform,fingerprint key collision,discrete cosine transform,discrete cosine transform (dct),2,7
+K:hyperspectral image,fingerprint key collision,hyperspectral images,hyperspectral image,2,7
+K:max pooling,fingerprint key collision,max pooling,max-pooling,2,7
+K:infection skin,fingerprint key collision,skin infections,skin infection,2,7
+K:and classification lesion segmentation skin,fingerprint key collision,skin lesion segmentation and classification,skin lesion classification and segmentation,2,7
+K:net u,fingerprint key collision,u-net++,u-nets,2,7
+K:based case reasoning,fingerprint key collision,case-based reasoning,case-based reasoning (cbr),1,7
+K:clinical image,fingerprint key collision,clinical images,clinical image,1,7
+K:deep network residual,fingerprint key collision,deep residual network,deep residual network (drn),1,7
+K:deep network residual,fingerprint key collision,deep residual network,deep residual networks,1,7
+K:coefficient dice,fingerprint key collision,dice coefficient,dice-coefficient,1,7
+K:deep ensemble learning,fingerprint key collision,deep ensemble learning,ensemble deep learning (dl),1,7
+K:calculus fractional,fingerprint key collision,fractional calculus,fractional calculus (fc),1,7
+K:cut graph,fingerprint key collision,graph cut,graph-cut,1,7
+K:photodynamic therapy,fingerprint key collision,photodynamic therapy,photodynamic therapy (pdt),1,7
+K:preservation privacy,fingerprint key collision,privacy preservation,privacy-preservation,1,7
+K:cancer lesion skin,fingerprint key collision,skin cancer lesion,skin cancer lesions,1,7
+K:cancer lesion skin,fingerprint key collision,skin cancer lesion,skin lesion cancer,1,7
+K:cancer lesion skin,fingerprint key collision,skin cancer lesion,skin lesion/cancer,1,7
+K:intelligence swarm,fingerprint key collision,swarm intelligence,swarm-intelligence,1,7
+K:net u,fingerprint key collision,u-net++,u_net,1,7
+K:adam optimizer,fingerprint key collision,adam optimizer,adam optimizer,5,6
+K:chatbot,fingerprint key collision,chatbot,chatbot,5,6
+K:algorithm classification,fingerprint key collision,classification algorithms,classification algorithms,5,6
+K:conformal prediction,fingerprint key collision,conformal prediction,conformal prediction,5,6
+K:domain shift,fingerprint key collision,domain shift,domain shift,5,6
+K:denoising image,fingerprint key collision,image denoising,image denoising,5,6
+K:algorithm optimization,fingerprint key collision,optimization algorithm,optimization algorithm,5,6
+K:otsu thresholding,fingerprint key collision,otsu thresholding,otsu thresholding,5,6
+K:distribution of out,fingerprint key collision,out-of-distribution,out-of-distribution,5,6
+K:interest of region,fingerprint key collision,region of interest,region of interest,5,6
+K:review,fingerprint key collision,review,review,5,6
+K:disease identification skin,fingerprint key collision,skin disease identification,skin disease identification,5,6
+K:representation sparse,fingerprint key collision,sparse representation,sparse representation,5,6
+K:biomedical image,fingerprint key collision,biomedical image,biomedical image,4,6
+K:cross validation,fingerprint key collision,cross validation,cross validation,4,6
+K:convolution depthwise separable,fingerprint key collision,depthwise separable convolution,depthwise separable convolution,4,6
+K:melanocyte,fingerprint key collision,melanocytes,melanocytes,4,6
+K:disease nail,fingerprint key collision,nail disease,nail disease,4,6
+K:auc roc,fingerprint key collision,roc-auc,roc-auc,4,6
+K:attention mechanism self,fingerprint key collision,self-attention mechanism,self-attention mechanism,4,6
+K:attention cross,fingerprint key collision,cross attention,cross attention,3,6
+K:attention cross,fingerprint key collision,cross attention,cross-attention,3,6
+K:ensemble stacking,fingerprint key collision,ensemble stacking,ensemble stacking,3,6
+K:algorithm evolutionary,fingerprint key collision,evolutionary algorithm,evolutionary algorithm,3,6
+K:algorithm evolutionary,fingerprint key collision,evolutionary algorithm,evolutionary algorithms,3,6
+K:co grey level matrix occurrence,fingerprint key collision,grey level co-occurrence matrix,grey level co-occurrence matrix,3,6
+K:hybrid method,fingerprint key collision,hybrid method,hybrid method,3,6
+K:hybrid method,fingerprint key collision,hybrid method,hybrid methods,3,6
+K:preserving privacy,fingerprint key collision,privacy-preserving,privacy-preserving,3,6
+K:augmented generation retrieval,fingerprint key collision,retrieval-augmented generation (rag),retrieval-augmented generation (rag),3,6
+K:ensemble stacking,fingerprint key collision,ensemble stacking,stacking ensemble,3,6
+K:auc roc,fingerprint key collision,roc-auc,auc-roc,2,6
+K:biomedical image,fingerprint key collision,biomedical image,biomedical images,2,6
+K:cross validation,fingerprint key collision,cross validation,cross-validation,2,6
+K:convolution depthwise separable,fingerprint key collision,depthwise separable convolution,depthwise separable convolutions,2,6
+K:convolutional graph network,fingerprint key collision,graph convolutional network,graph convolutional network,2,6
+K:convolutional graph network,fingerprint key collision,graph convolutional network,graph convolutional networks,2,6
+K:convolutional graph network,fingerprint key collision,graph convolutional network,graph convolutional networks (gcn),2,6
+K:co grey level matrix occurrence,fingerprint key collision,grey level co-occurrence matrix,grey level co-occurrence matrix (glcm),2,6
+K:melanocyte,fingerprint key collision,melanocytes,melanocyte,2,6
+K:disease nail,fingerprint key collision,nail disease,nail diseases,2,6
+K:preserving privacy,fingerprint key collision,privacy-preserving,privacy preserving,2,6
+K:augmented generation retrieval,fingerprint key collision,retrieval-augmented generation (rag),retrieval-augmented generation,2,6
+K:attention mechanism self,fingerprint key collision,self-attention mechanism,self-attention mechanisms,2,6
+K:adam optimizer,fingerprint key collision,adam optimizer,adam optimizers,1,6
+K:chatbot,fingerprint key collision,chatbot,chatbots,1,6
+K:algorithm classification,fingerprint key collision,classification algorithms,classification-algorithms,1,6
+K:conformal prediction,fingerprint key collision,conformal prediction,conformal predictions,1,6
+K:denoising image,fingerprint key collision,image denoising,denoising images,1,6
+K:domain shift,fingerprint key collision,domain shift,domain shifts,1,6
+K:co grey level matrix occurrence,fingerprint key collision,grey level co-occurrence matrix,grey-level co-occurrence matrix,1,6
+K:algorithm optimization,fingerprint key collision,optimization algorithm,optimization algorithms,1,6
+K:otsu thresholding,fingerprint key collision,otsu thresholding,otsu-thresholding,1,6
+K:distribution of out,fingerprint key collision,out-of-distribution,out of distribution,1,6
+K:preserving privacy,fingerprint key collision,privacy-preserving,privacy- preserving,1,6
+K:interest of region,fingerprint key collision,region of interest,region of interest (roi),1,6
+K:augmented generation retrieval,fingerprint key collision,retrieval-augmented generation (rag),retrieval augmented generation (rag),1,6
+K:review,fingerprint key collision,review,reviews,1,6
+K:disease identification skin,fingerprint key collision,skin disease identification,skin diseases identification,1,6
+K:representation sparse,fingerprint key collision,sparse representation,sparse representations,1,6
+K:acne scar,fingerprint key collision,acne scars,acne scars,4,5
+K:application,fingerprint key collision,applications,applications,4,5
+K:deep extraction feature,fingerprint key collision,deep feature extraction,deep feature extraction,4,5
+K:condition dermatological,fingerprint key collision,dermatological conditions,dermatological conditions,4,5
+K:dermatological disorder,fingerprint key collision,dermatological disorders,dermatological disorders,4,5
+K:architecture decoder encoder,fingerprint key collision,encoder-decoder architecture,encoder-decoder architecture,4,5
+K:boosting extreme gradient,fingerprint key collision,extreme gradient boosting,extreme gradient boosting,4,5
+K:faster rcnn,fingerprint key collision,faster-rcnn,faster-rcnn,4,5
+K:and being good health well,fingerprint key collision,good health and well-being,good health and well-being,4,5
+K:hyperparameter tuning,fingerprint key collision,hyperparameter tuning,hyperparameter tuning,4,5
+K:algorithm jaya,fingerprint key collision,jaya algorithm,jaya algorithm,4,5
+K:lightweight network neural,fingerprint key collision,lightweight neural network,lightweight neural network,4,5
+K:informatic medical,fingerprint key collision,medical informatics,medical informatics,4,5
+K:interpretability model,fingerprint key collision,model interpretability,model interpretability,4,5
+K:attention head multi,fingerprint key collision,multi-head attention,multi-head attention,4,5
+K:classification disease nail,fingerprint key collision,nail disease classification,nail disease classification,4,5
+K:cancer melanoma non skin,fingerprint key collision,non-melanoma skin cancer,non-melanoma skin cancer,4,5
+K:real time,fingerprint key collision,real-time,real-time,4,5
+K:linear rectified unit,fingerprint key collision,rectified linear unit,rectified linear unit,4,5
+K:cancer screening skin,fingerprint key collision,skin cancer screening,skin cancer screening,4,5
+K:disease segmentation skin,fingerprint key collision,skin disease segmentation,skin disease segmentation,4,5
+K:and excitation squeeze,fingerprint key collision,squeeze-and-excitation,squeeze-and-excitation,4,5
+K:imaging thermal,fingerprint key collision,thermal imaging,thermal imaging,4,5
+K:treatment,fingerprint key collision,treatment,treatment,4,5
+K:loss triplet,fingerprint key collision,triplet loss,triplet loss,4,5
+K:artificial bee colony,fingerprint key collision,artificial bee colony,artificial bee colony,3,5
+K:biomedical healthcare medicine,fingerprint key collision,biomedical / healthcare / medicine,biomedical / healthcare / medicine,3,5
+K:activation class map,fingerprint key collision,class activation maps,class activation maps,3,5
+K:attention block convolutional module,fingerprint key collision,convolutional block attention module,convolutional block attention module,3,5
+K:data efficiency,fingerprint key collision,data-efficiency,data-efficiency,3,5
+K:fungal infection,fingerprint key collision,fungal infection,fungal infection,3,5
+K:disease hair,fingerprint key collision,hair diseases,hair diseases,3,5
+K:gradient histogram of oriented,fingerprint key collision,histogram of oriented gradients,histogram of oriented gradients,3,5
+K:and image recognition understanding,fingerprint key collision,image recognition and understanding,image recognition and understanding,3,5
+K:intelligent system,fingerprint key collision,intelligent system,intelligent system,3,5
+K:feature local,fingerprint key collision,local feature,local feature,3,5
+K:imaging magnetic resonance,fingerprint key collision,magnetic resonance imaging,magnetic resonance imaging,3,5
+K:lesion melanocytic,fingerprint key collision,melanocytic lesions,melanocytic lesions,3,5
+K:pooling pyramid spatial,fingerprint key collision,spatial pyramid pooling,spatial pyramid pooling,3,5
+K:learning model transfer,fingerprint key collision,transfer learning models,transfer learning models,3,5
+K:radiation ultraviolet,fingerprint key collision,ultraviolet radiation,ultraviolet radiation,3,5
+K:artificial bee colony,fingerprint key collision,artificial bee colony,artificial bee colony (abc),2,5
+K:bag feature of,fingerprint key collision,bag of features,bag of features,2,5
+K:bag feature of,fingerprint key collision,bag of features,bag-of-features,2,5
+K:biomedical healthcare medicine,fingerprint key collision,biomedical / healthcare / medicine,biomedical/healthcare/medicine,2,5
+K:activation class map,fingerprint key collision,class activation maps,class activation map,2,5
+K:aided computer system,fingerprint key collision,computer-aided system,computer-aided system,2,5
+K:aided computer system,fingerprint key collision,computer-aided system,computer-aided systems,2,5
+K:attention block convolutional module,fingerprint key collision,convolutional block attention module,convolutional block attention module (cbam),2,5
+K:cnn convolutional network neural,fingerprint key collision,convolutional neural network cnn,convolutional neural network cnn,2,5
+K:data efficiency,fingerprint key collision,data-efficiency,data efficiency,2,5
+K:fungal infection,fingerprint key collision,fungal infection,fungal infections,2,5
+K:disease hair,fingerprint key collision,hair diseases,hair disease,2,5
+K:and image recognition understanding,fingerprint key collision,image recognition and understanding,"image recognition and understanding (object detection, categorization, segmentation, scene modeling, visual reasoning)",2,5
+K:intelligent system,fingerprint key collision,intelligent system,intelligent systems,2,5
+K:feature local,fingerprint key collision,local feature,local features,2,5
+K:imaging magnetic resonance,fingerprint key collision,magnetic resonance imaging,magnetic resonance imaging (mri),2,5
+K:lesion melanocytic,fingerprint key collision,melanocytic lesions,melanocytic lesion,2,5
+K:lesion skin,fingerprint key collision,skin-lesion,skin-lesion,2,5
+K:pooling pyramid spatial,fingerprint key collision,spatial pyramid pooling,spatial pyramid pooling (spp),2,5
+K:learning model transfer,fingerprint key collision,transfer learning models,transfer learning model,2,5
+K:radiation ultraviolet,fingerprint key collision,ultraviolet radiation,ultraviolet (uv) radiation,2,5
+K:acne scar,fingerprint key collision,acne scars,acne scar,1,5
+K:application,fingerprint key collision,applications,application,1,5
+K:bag feature of,fingerprint key collision,bag of features,bag of feature,1,5
+K:cnn convolutional network neural,fingerprint key collision,convolutional neural network cnn,cnn - convolutional neural network,1,5
+K:cnn convolutional network neural,fingerprint key collision,convolutional neural network cnn,cnn-convolutional neural networks,1,5
+K:aided computer system,fingerprint key collision,computer-aided system,computer aided systems,1,5
+K:cnn convolutional network neural,fingerprint key collision,convolutional neural network cnn,convolutional neural networks – cnn,1,5
+K:deep extraction feature,fingerprint key collision,deep feature extraction,deep features extraction,1,5
+K:condition dermatological,fingerprint key collision,dermatological conditions,dermatological condition,1,5
+K:dermatological disorder,fingerprint key collision,dermatological disorders,dermatological disorder,1,5
+K:architecture decoder encoder,fingerprint key collision,encoder-decoder architecture,encoder-decoder architectures,1,5
+K:boosting extreme gradient,fingerprint key collision,extreme gradient boosting,extreme gradient boosting (xgboost),1,5
+K:faster rcnn,fingerprint key collision,faster-rcnn,faster rcnn,1,5
+K:and being good health well,fingerprint key collision,good health and well-being,good health and well being,1,5
+K:gradient histogram of oriented,fingerprint key collision,histogram of oriented gradients,histogram of oriented gradient,1,5
+K:gradient histogram of oriented,fingerprint key collision,histogram of oriented gradients,histogram of oriented gradients (hog),1,5
+K:hyperparameter tuning,fingerprint key collision,hyperparameter tuning,hyperparameters tuning,1,5
+K:interpretability model,fingerprint key collision,model interpretability,interpretability model,1,5
+K:algorithm jaya,fingerprint key collision,jaya algorithm,jaya-algorithm,1,5
+K:lesion skin,fingerprint key collision,skin-lesion,lesions skin,1,5
+K:lightweight network neural,fingerprint key collision,lightweight neural network,lightweight neural networks,1,5
+K:informatic medical,fingerprint key collision,medical informatics,medical-informatics,1,5
+K:attention head multi,fingerprint key collision,multi-head attention,multi head attention,1,5
+K:classification disease nail,fingerprint key collision,nail disease classification,nail diseases classification,1,5
+K:cancer melanoma non skin,fingerprint key collision,non-melanoma skin cancer,non-melanoma skin cancers,1,5
+K:real time,fingerprint key collision,real-time,real time,1,5
+K:linear rectified unit,fingerprint key collision,rectified linear unit,rectified linear unit (relu),1,5
+K:disease segmentation skin,fingerprint key collision,skin disease segmentation,skin diseases segmentation,1,5
+K:lesion skin,fingerprint key collision,skin-lesion,skin lesion.,1,5
+K:cancer screening skin,fingerprint key collision,skin cancer screening,skin-cancer screening,1,5
+K:lesion skin,fingerprint key collision,skin-lesion,skin-lesions,1,5
+K:and excitation squeeze,fingerprint key collision,squeeze-and-excitation,squeeze-and-excitation (se),1,5
+K:imaging thermal,fingerprint key collision,thermal imaging,thermal-imaging,1,5
+K:treatment,fingerprint key collision,treatment,treatments,1,5
+K:loss triplet,fingerprint key collision,triplet loss,triplet-loss,1,5
+K:adversarial network,fingerprint key collision,adversarial network,adversarial network,3,4
+K:alex net,fingerprint key collision,alex net,alex net,3,4
+K:asymmetric convolution,fingerprint key collision,asymmetric convolution,asymmetric convolution,3,4
+K:benign lesion,fingerprint key collision,benign lesions,benign lesions,3,4
+K:benign tumor,fingerprint key collision,benign tumor,benign tumor,3,4
+K:chronic wound,fingerprint key collision,chronic wound,chronic wound,3,4
+K:cluster,fingerprint key collision,cluster,cluster,3,4
+K:computed tomography,fingerprint key collision,computed tomography,computed tomography,3,4
+K:aided computer detection,fingerprint key collision,computer-aided detection,computer-aided detection,3,4
+K:cycle gan,fingerprint key collision,cycle-gan,cycle-gan,3,4
+K:decision making,fingerprint key collision,decision making,decision making,3,4
+K:deep feature fusion,fingerprint key collision,deep feature fusion,deep feature fusion,3,4
+K:connection dense skip,fingerprint key collision,dense skip connection,dense skip connection,3,4
+K:ai dermatology,fingerprint key collision,dermatology ai,dermatology ai,3,4
+K:analysis dermatoscopic image,fingerprint key collision,dermatoscopic image analysis,dermatoscopic image analysis,3,4
+K:dermoscopic structure,fingerprint key collision,dermoscopic structures,dermoscopic structures,3,4
+K:dermoscopy image skin,fingerprint key collision,dermoscopy skin images,dermoscopy skin images,3,4
+K:decoding encoding network,fingerprint key collision,encoding-decoding network,encoding-decoding network,3,4
+K:classification feature,fingerprint key collision,feature classification,feature classification,3,4
+K:fractal,fingerprint key collision,fractal,fractal,3,4
+K:gated recurrent unit,fingerprint key collision,gated recurrent unit,gated recurrent unit,3,4
+K:gaussian mixture model,fingerprint key collision,gaussian mixture model,gaussian mixture model,3,4
+K:care health,fingerprint key collision,health care,health care,3,4
+K:computer human interaction,fingerprint key collision,human-computer interaction,human-computer interaction,3,4
+K:generation image,fingerprint key collision,image generation,image generation,3,4
+K:imaging infrared thermal,fingerprint key collision,infrared thermal imaging,infrared thermal imaging,3,4
+K:entropy kapur,fingerprint key collision,kapur's entropy,kapur's entropy,3,4
+K:convolution kernel large,fingerprint key collision,large kernel convolution,large kernel convolution,3,4
+K:lesion malignant,fingerprint key collision,malignant lesions,malignant lesions,3,4
+K:device medical,fingerprint key collision,medical device,medical device,3,4
+K:image melanoma,fingerprint key collision,melanoma images,melanoma images,3,4
+K:mixture model,fingerprint key collision,mixture model,mixture model,3,4
+K:multimodal network neural,fingerprint key collision,multimodal neural networks,multimodal neural networks,3,4
+K:multimodality,fingerprint key collision,multimodality,multimodality,3,4
+K:open source,fingerprint key collision,open-source,open-source,3,4
+K:federated learning personalized,fingerprint key collision,personalized federated learning,personalized federated learning,3,4
+K:personalized recommendation,fingerprint key collision,personalized recommendations,personalized recommendations,3,4
+K:classifier forest random,fingerprint key collision,random forest classifier,random forest classifier,3,4
+K:resunet,fingerprint key collision,resunet,resunet,3,4
+K:segmentation technique,fingerprint key collision,segmentation techniques,segmentation techniques,3,4
+K:cancer dataset skin,fingerprint key collision,skin cancer dataset,skin cancer dataset,3,4
+K:cancer disease skin,fingerprint key collision,skin cancer disease,skin cancer disease,3,4
+K:dataset disease skin,fingerprint key collision,skin disease dataset,skin disease dataset,3,4
+K:classification image lesion skin,fingerprint key collision,skin lesion image classification,skin lesion image classification,3,4
+K:disease lesion skin,fingerprint key collision,skin lesion's disease (pd),skin lesion's disease (pd),3,4
+K:cancer skin,fingerprint key collision,skin-cancer,skin-cancer,3,4
+K:pixel super,fingerprint key collision,super-pixel,super-pixel,3,4
+K:body photography total,fingerprint key collision,total body photography,total body photography,3,4
+K:attention triplet,fingerprint key collision,triplet attention,triplet attention,3,4
+K:network shaped u,fingerprint key collision,u-shaped network,u-shaped network,3,4
+K:unet,fingerprint key collision,unet++,unet++,3,4
+K:transformer visual,fingerprint key collision,visual transformer,visual transformer,3,4
+K:artifact removal,fingerprint key collision,artifact removal,artifact removal,2,4
+K:artifact removal,fingerprint key collision,artifact removal,artifacts removal,2,4
+K:auto encoder,fingerprint key collision,auto encoder,auto encoder,2,4
+K:application clinical,fingerprint key collision,clinical application,clinical application,2,4
+K:application clinical,fingerprint key collision,clinical application,clinical applications,2,4
+K:aided computer diagnosis,fingerprint key collision,computer aided-diagnosis,computer aided-diagnosis,2,4
+K:aided computer diagnosis,fingerprint key collision,computer aided-diagnosis,computer-aided-diagnosis,2,4
+K:adaptive contrast equalization histogram limited,fingerprint key collision,contrast limited adaptive histogram equalization,contrast limited adaptive histogram equalization,2,4
+K:ct scan,fingerprint key collision,ct scan,ct scan,2,4
+K:convolutional deep learning network neural,fingerprint key collision,deep learning convolutional neural networks,deep learning convolutional neural networks,2,4
+K:coefficient dice similarity,fingerprint key collision,dice similarity coefficient,dice similarity coefficient,2,4
+K:ensemble network neural,fingerprint key collision,ensemble neural network,ensemble neural network,2,4
+K:fusion network,fingerprint key collision,fusion network,fusion network,2,4
+K:harris hawk optimization,fingerprint key collision,harris hawk optimization,harris hawk optimization,2,4
+K:k nearest neighbour,fingerprint key collision,k-nearest neighbours,k-nearest neighbours,2,4
+K:algorithm learning,fingerprint key collision,learning algorithm,learning algorithm,2,4
+K:architecture lightweight,fingerprint key collision,lightweight architecture,lightweight architecture,2,4
+K:architecture lightweight,fingerprint key collision,lightweight architecture,lightweight architectures,2,4
+K:malignant tumor,fingerprint key collision,malignant tumor,malignant tumor,2,4
+K:malignant tumor,fingerprint key collision,malignant tumor,malignant tumors,2,4
+K:application health mobile,fingerprint key collision,mobile health application,mobile health application,2,4
+K:application health mobile,fingerprint key collision,mobile health application,mobile health applications,2,4
+K:model,fingerprint key collision,model,model,2,4
+K:model,fingerprint key collision,model,models,2,4
+K:fusion network,fingerprint key collision,fusion network,network fusion,2,4
+K:ensemble network neural,fingerprint key collision,ensemble neural network,neural network ensemble,2,4
+K:open recognition set,fingerprint key collision,open set recognition,open set recognition,2,4
+K:open recognition set,fingerprint key collision,open set recognition,open-set recognition,2,4
+K:recommendation system,fingerprint key collision,recommendation system,recommendation system,2,4
+K:recommendation system,fingerprint key collision,recommendation system,recommendation systems,2,4
+K:cancer image skin,fingerprint key collision,skin cancer images,skin cancer images,2,4
+K:algorithm optimization whale,fingerprint key collision,whale optimization algorithm,whale optimization algorithm,2,4
+K:algorithm optimization whale,fingerprint key collision,whale optimization algorithm,whale optimization algorithm (woa),2,4
+K:adaptive contrast equalization histogram limited,fingerprint key collision,contrast limited adaptive histogram equalization,adaptive contrast limited adaptive histogram equalization,1,4
+K:adversarial network,fingerprint key collision,adversarial network,adversarial networks,1,4
+K:ai dermatology,fingerprint key collision,dermatology ai,ai dermatology,1,4
+K:alex net,fingerprint key collision,alex net,alex-net,1,4
+K:asymmetric convolution,fingerprint key collision,asymmetric convolution,asymmetric convolutions,1,4
+K:auto encoder,fingerprint key collision,auto encoder,auto encoders,1,4
+K:auto encoder,fingerprint key collision,auto encoder,auto-encoder,1,4
+K:benign lesion,fingerprint key collision,benign lesions,benign lesion,1,4
+K:benign tumor,fingerprint key collision,benign tumor,benign tumors,1,4
+K:chronic wound,fingerprint key collision,chronic wound,chronic wounds,1,4
+K:cluster,fingerprint key collision,cluster,clusters,1,4
+K:computed tomography,fingerprint key collision,computed tomography,computed tomography (ct),1,4
+K:aided computer detection,fingerprint key collision,computer-aided detection,computer aided detection (cade),1,4
+K:adaptive contrast equalization histogram limited,fingerprint key collision,contrast limited adaptive histogram equalization,contrast-limited adaptive histogram equalization,1,4
+K:ct scan,fingerprint key collision,ct scan,ct scans,1,4
+K:ct scan,fingerprint key collision,ct scan,ct-scan,1,4
+K:cycle gan,fingerprint key collision,cycle-gan,cycle_gan,1,4
+K:decision making,fingerprint key collision,decision making,decision-making,1,4
+K:deep feature fusion,fingerprint key collision,deep feature fusion,deep feature fusion (dff),1,4
+K:convolutional deep learning network neural,fingerprint key collision,deep learning convolutional neural networks,deep learning convolutional neural network,1,4
+K:convolutional deep learning network neural,fingerprint key collision,deep learning convolutional neural networks,deep learning convolutional neural networks (cnns),1,4
+K:connection dense skip,fingerprint key collision,dense skip connection,dense skip connections,1,4
+K:analysis dermatoscopic image,fingerprint key collision,dermatoscopic image analysis,dermatoscopic images analysis,1,4
+K:dermoscopic structure,fingerprint key collision,dermoscopic structures,dermoscopic structure,1,4
+K:dermoscopy image skin,fingerprint key collision,dermoscopy skin images,dermoscopy skin image,1,4
+K:coefficient dice similarity,fingerprint key collision,dice similarity coefficient,dice similarity coefficient (dcs),1,4
+K:coefficient dice similarity,fingerprint key collision,dice similarity coefficient,dice similarity coefficient (dsc),1,4
+K:decoding encoding network,fingerprint key collision,encoding-decoding network,encoding–decoding network,1,4
+K:classification feature,fingerprint key collision,feature classification,features classification,1,4
+K:fractal,fingerprint key collision,fractal,fractals,1,4
+K:gated recurrent unit,fingerprint key collision,gated recurrent unit,gated recurrent units,1,4
+K:gaussian mixture model,fingerprint key collision,gaussian mixture model,gaussian mixture models,1,4
+K:harris hawk optimization,fingerprint key collision,harris hawk optimization,harris hawk optimization (hho),1,4
+K:harris hawk optimization,fingerprint key collision,harris hawk optimization,harris hawks optimization (hho),1,4
+K:care health,fingerprint key collision,health care,health care (treatment outcome),1,4
+K:computer human interaction,fingerprint key collision,human-computer interaction,human-computer-interaction,1,4
+K:image segmentation,fingerprint key collision,image segmentation.,image segmentation.,1,4
+K:image segmentation,fingerprint key collision,image segmentation.,image segmentations,1,4
+K:image segmentation,fingerprint key collision,image segmentation.,image-segmentation,1,4
+K:generation image,fingerprint key collision,image generation,images generation,1,4
+K:image segmentation,fingerprint key collision,image segmentation.,images segmentation,1,4
+K:k nearest neighbour,fingerprint key collision,k-nearest neighbours,k -nearest neighbour (knn),1,4
+K:k nearest neighbour,fingerprint key collision,k-nearest neighbours,k-nearest neighbour (k-nn),1,4
+K:entropy kapur,fingerprint key collision,kapur's entropy,kapur’s entropy,1,4
+K:convolution kernel large,fingerprint key collision,large kernel convolution,large-kernel convolution,1,4
+K:algorithm learning,fingerprint key collision,learning algorithm,learning algorithms,1,4
+K:algorithm learning,fingerprint key collision,learning algorithm,learning-algorithm,1,4
+K:lesion malignant,fingerprint key collision,malignant lesions,malignant lesion,1,4
+K:device medical,fingerprint key collision,medical device,medical devices,1,4
+K:image melanoma,fingerprint key collision,melanoma images,melanoma image (mi),1,4
+K:mixture model,fingerprint key collision,mixture model,mixture models,1,4
+K:multimodal network neural,fingerprint key collision,multimodal neural networks,multimodal neural network,1,4
+K:multimodality,fingerprint key collision,multimodality,multimodalities,1,4
+K:open source,fingerprint key collision,open-source,open source,1,4
+K:federated learning personalized,fingerprint key collision,personalized federated learning,personalized federated learning (pfl),1,4
+K:personalized recommendation,fingerprint key collision,personalized recommendations,personalized recommendation,1,4
+K:classifier forest random,fingerprint key collision,random forest classifier,random forest (rf) classifier,1,4
+K:resunet,fingerprint key collision,resunet,resunet++,1,4
+K:segmentation technique,fingerprint key collision,segmentation techniques,segmentation technique,1,4
+K:cancer image skin,fingerprint key collision,skin cancer images,skin cancer (melanoma non-melanoma) image,1,4
+K:cancer dataset skin,fingerprint key collision,skin cancer dataset,skin cancer datasets,1,4
+K:cancer disease skin,fingerprint key collision,skin cancer disease,skin cancer diseases,1,4
+K:cancer image skin,fingerprint key collision,skin cancer images,skin cancer image,1,4
+K:cancer skin,fingerprint key collision,skin-cancer,skin câncer,1,4
+K:dataset disease skin,fingerprint key collision,skin disease dataset,skin disease datasets,1,4
+K:disease lesion skin,fingerprint key collision,skin lesion's disease (pd),skin lesion disease,1,4
+K:classification image lesion skin,fingerprint key collision,skin lesion image classification,"skin lesion, image classification",1,4
+K:pixel super,fingerprint key collision,super-pixel,super pixel,1,4
+K:imaging infrared thermal,fingerprint key collision,infrared thermal imaging,thermal infrared imaging,1,4
+K:body photography total,fingerprint key collision,total body photography,total body photography (tbp),1,4
+K:attention triplet,fingerprint key collision,triplet attention,triplet++ attention,1,4
+K:network shaped u,fingerprint key collision,u-shaped network,u-shaped networks,1,4
+K:unet,fingerprint key collision,unet++,unets,1,4
+K:transformer visual,fingerprint key collision,visual transformer,visual transformers,1,4
+K:look once only you,fingerprint key collision,you only look once,you only look once,1,4
+K:look once only you,fingerprint key collision,you only look once,you only look once (yolo),1,4
+K:look once only you,fingerprint key collision,you only look once,you only look once (yolo-v3),1,4
+K:look once only you,fingerprint key collision,you only look once,you only look once(yolo),1,4
+K:active contour technique,fingerprint key collision,active contour technique,active contour technique,2,3
+K:app,fingerprint key collision,app,app,2,3
+K:architecture,fingerprint key collision,architectures,architectures,2,3
+K:atopic dermatitis disease,fingerprint key collision,atopic dermatitis disease,atopic dermatitis disease,2,3
+K:attention based cnn,fingerprint key collision,attention based cnn,attention based cnn,2,3
+K:bag of word,fingerprint key collision,bag of words,bag of words,2,3
+K:belief function,fingerprint key collision,belief functions,belief functions,2,3
+K:application biomedical,fingerprint key collision,biomedical applications,biomedical applications,2,3
+K:border,fingerprint key collision,border,border,2,3
+K:aware boundary,fingerprint key collision,boundary-aware,boundary-aware,2,3
+K:chest ray x,fingerprint key collision,chest x-ray,chest x-ray,2,3
+K:classification lesion of skin,fingerprint key collision,classification of skin lesions,classification of skin lesions,2,3
+K:colour space,fingerprint key collision,colour space,colour space,2,3
+K:conditional gan,fingerprint key collision,conditional gan,conditional gan,2,3
+K:based content image retrieval,fingerprint key collision,content-based image retrieval,content-based image retrieval,2,3
+K:correlation,fingerprint key collision,correlation,correlation,2,3
+K:deep ensemble,fingerprint key collision,deep ensemble,deep ensemble,2,3
+K:deep hashing,fingerprint key collision,deep hashing,deep hashing,2,3
+K:architecture deep learning,fingerprint key collision,deep learning architectures,deep learning architectures,2,3
+K:block dense,fingerprint key collision,dense block,dense block,2,3
+K:classification dermatological disease,fingerprint key collision,dermatological disease classification,dermatological disease classification,2,3
+K:accuracy detection,fingerprint key collision,detection accuracy,detection accuracy,2,3
+K:diagnostic system,fingerprint key collision,diagnostic system,diagnostic system,2,3
+K:digital image,fingerprint key collision,digital image,digital image,2,3
+K:diverse skin tone,fingerprint key collision,diverse skin tones,diverse skin tones,2,3
+K:dual encoder,fingerprint key collision,dual encoder,dual encoder,2,3
+K:dull razor,fingerprint key collision,dull-razor,dull-razor,2,3
+K:efficient unet,fingerprint key collision,efficient unet,efficient unet,2,3
+K:ensemble network,fingerprint key collision,ensemble network,ensemble network,2,3
+K:ensemble strategy,fingerprint key collision,ensemble strategy,ensemble strategy,2,3
+K:extra tree,fingerprint key collision,extra trees,extra trees,2,3
+K:detection feature,fingerprint key collision,feature detection,feature detection,2,3
+K:feature network pyramid,fingerprint key collision,feature pyramid network,feature pyramid network,2,3
+K:feature fine grained,fingerprint key collision,fine-grained features,fine-grained features,2,3
+K:cam grad visualization,fingerprint key collision,grad-cam visualization,grad-cam visualization,2,3
+K:grey optimizer wolf,fingerprint key collision,grey wolf optimizer (gwo),grey wolf optimizer (gwo),2,3
+K:artifact hair removal,fingerprint key collision,hair artifact removal,hair artifact removal,2,3
+K:computing high performance,fingerprint key collision,high performance computing,high performance computing,2,3
+K:histopathology image,fingerprint key collision,histopathology image,histopathology image,2,3
+K:deep hybrid learning model,fingerprint key collision,hybrid deep learning model,hybrid deep learning model,2,3
+K:correction illumination,fingerprint key collision,illumination correction,illumination correction,2,3
+K:dermoscopy image,fingerprint key collision,image dermoscopy,image dermoscopy,2,3
+K:image processing technique,fingerprint key collision,image processing techniques,image processing techniques,2,3
+K:inception module,fingerprint key collision,inception module,inception module,2,3
+K:disease inflammatory skin,fingerprint key collision,inflammatory skin diseases,inflammatory skin diseases,2,3
+K:fuzzy intuitionistic set,fingerprint key collision,intuitionistic fuzzy sets,intuitionistic fuzzy sets,2,3
+K:dataset isic lesion skin,fingerprint key collision,isic skin lesion datasets,isic skin lesion datasets,2,3
+K:language large model vision,fingerprint key collision,large vision-language models,large vision-language models,2,3
+K:diffusion latent model,fingerprint key collision,latent diffusion model,latent diffusion model,2,3
+K:coherence confocal field line optical tomography,fingerprint key collision,line-field confocal optical coherence tomography,line-field confocal optical coherence tomography,2,3
+K:mask rcnn,fingerprint key collision,mask rcnn,mask rcnn,2,3
+K:error mean square,fingerprint key collision,mean square error,mean square error,2,3
+K:algorithm heuristic meta,fingerprint key collision,meta-heuristic algorithms,meta-heuristic algorithms,2,3
+K:algorithm metaheuristic,fingerprint key collision,metaheuristic algorithms,metaheuristic algorithms,2,3
+K:modality multi,fingerprint key collision,multi-modality,multi-modality,2,3
+K:ai multimodal,fingerprint key collision,multimodal ai,multimodal ai,2,3
+K:network,fingerprint key collision,network,network,2,3
+K:optimization technique,fingerprint key collision,optimization techniques,optimization techniques,2,3
+K:ct pet,fingerprint key collision,pet/ct,pet/ct,2,3
+K:cnn pre trained,fingerprint key collision,pre-trained cnns,pre-trained cnns,2,3
+K:network pre trained,fingerprint key collision,pre-trained networks,pre-trained networks,2,3
+K:cnn pretrained,fingerprint key collision,pretrained cnn,pretrained cnn,2,3
+K:prototype,fingerprint key collision,prototype,prototype,2,3
+K:label pseudo,fingerprint key collision,pseudo labels,pseudo labels,2,3
+K:detection real time,fingerprint key collision,real-time detection,real-time detection,2,3
+K:model regression,fingerprint key collision,regression models,regression models,2,3
+K:generation harmonic second,fingerprint key collision,second harmonic generation,second harmonic generation,2,3
+K:lesion of segmentation skin,fingerprint key collision,segmentation of skin lesions,segmentation of skin lesions,2,3
+K:attention self,fingerprint key collision,self attention,self attention,2,3
+K:network neural siamese,fingerprint key collision,siamese neural networks,siamese neural networks,2,3
+K:decomposition singular value,fingerprint key collision,singular value decomposition,singular value decomposition,2,3
+K:dataset lesion skin,fingerprint key collision,skin lesion datasets,skin lesion datasets,2,3
+K:lession skin,fingerprint key collision,skin lessions,skin lessions,2,3
+K:algorithm search sparrow,fingerprint key collision,sparrow search algorithm,sparrow search algorithm,2,3
+K:attention channel spatial,fingerprint key collision,spatial-channel attention,spatial-channel attention,2,3
+K:and attention excitation squeeze,fingerprint key collision,squeeze and excitation attention,squeeze and excitation attention,2,3
+K:and excitation network squeeze,fingerprint key collision,squeeze-and-excitation networks,squeeze-and-excitation networks,2,3
+K:ssd,fingerprint key collision,ssd,ssd,2,3
+K:index measure similarity structural,fingerprint key collision,structural similarity index measure (ssim),structural similarity index measure (ssim),2,3
+K:lesion vascular,fingerprint key collision,vascular lesion,vascular lesion,2,3
+K:19 geometry group visual,fingerprint key collision,visual geometry group-19,visual geometry group-19,2,3
+K:deficiency vitamin,fingerprint key collision,vitamin deficiency,vitamin deficiency,2,3
+K:wart,fingerprint key collision,warts,warts,2,3
+K:wearable,fingerprint key collision,wearables,wearables,2,3
+K:imaging slide whole,fingerprint key collision,whole slide imaging,whole slide imaging,2,3
+K:ray x,fingerprint key collision,x-ray,x-ray,2,3
+K:accuracy detection,fingerprint key collision,detection accuracy,accuracy detection,1,3
+K:active contour technique,fingerprint key collision,active contour technique,active contour technique (act),1,3
+K:app,fingerprint key collision,app,apps,1,3
+K:architecture,fingerprint key collision,architectures,architecture,1,3
+K:atopic dermatitis disease,fingerprint key collision,atopic dermatitis disease,atopic dermatitis diseases,1,3
+K:attention based cnn,fingerprint key collision,attention based cnn,attention-based cnn,1,3
+K:bag of word,fingerprint key collision,bag of words,bag-of-words,1,3
+K:belief function,fingerprint key collision,belief functions,belief function,1,3
+K:application biomedical,fingerprint key collision,biomedical applications,biomedical application,1,3
+K:border,fingerprint key collision,border,borders,1,3
+K:aware boundary,fingerprint key collision,boundary-aware,boundary aware,1,3
+K:chest ray x,fingerprint key collision,chest x-ray,chest x-rays,1,3
+K:classification lesion of skin,fingerprint key collision,classification of skin lesions,classification of skin lesion,1,3
+K:colour space,fingerprint key collision,colour space,colour spaces,1,3
+K:conditional gan,fingerprint key collision,conditional gan,conditional gans,1,3
+K:based content image retrieval,fingerprint key collision,content-based image retrieval,content-based image retrieval (cbir),1,3
+K:correlation,fingerprint key collision,correlation,correlations,1,3
+K:adversarial convolutional deep generative network,fingerprint key collision,deep convolutional generative adversarial network (dcgan),deep convolutional generative adversarial network (dcgan),1,3
+K:adversarial convolutional deep generative network,fingerprint key collision,deep convolutional generative adversarial network (dcgan),deep convolutional generative adversarial networks,1,3
+K:adversarial convolutional deep generative network,fingerprint key collision,deep convolutional generative adversarial network (dcgan),deep convolutional generative adversarial networks (dcgans),1,3
+K:deep ensemble,fingerprint key collision,deep ensemble,deep ensembles,1,3
+K:architecture deep learning,fingerprint key collision,deep learning architectures,deep learning architecture,1,3
+K:deep hashing,fingerprint key collision,deep hashing,deep-hashing,1,3
+K:block dense,fingerprint key collision,dense block,dense blocks,1,3
+K:convolutional dense network,fingerprint key collision,dense convolutional network,dense convolutional network,1,3
+K:convolutional dense network,fingerprint key collision,dense convolutional network,dense convolutional networks,1,3
+K:convolutional dense network,fingerprint key collision,dense convolutional network,dense convolutional networks (densenets),1,3
+K:classification dermatological disease,fingerprint key collision,dermatological disease classification,dermatological diseases classification,1,3
+K:dermoscopy image,fingerprint key collision,image dermoscopy,dermoscopy-images,1,3
+K:diagnostic system,fingerprint key collision,diagnostic system,diagnostic systems,1,3
+K:digital image,fingerprint key collision,digital image,digital images,1,3
+K:diverse skin tone,fingerprint key collision,diverse skin tones,diverse skin tone,1,3
+K:carlo dropout monte,fingerprint key collision,dropout monte carlo,dropout monte carlo,1,3
+K:dual encoder,fingerprint key collision,dual encoder,dual encoders,1,3
+K:dull razor,fingerprint key collision,dull-razor,dull razor,1,3
+K:efficient unet,fingerprint key collision,efficient unet,efficient-unet,1,3
+K:electronic health record,fingerprint key collision,electronic health record,electronic health record,1,3
+K:electronic health record,fingerprint key collision,electronic health record,electronic health records,1,3
+K:electronic health record,fingerprint key collision,electronic health record,electronic health records (ehr),1,3
+K:based energy model,fingerprint key collision,energy-based models,energy-based models,1,3
+K:based energy model,fingerprint key collision,energy-based models,energy-based models (ebm),1,3
+K:based energy model,fingerprint key collision,energy-based models,energy-based models (ebms),1,3
+K:ensemble network,fingerprint key collision,ensemble network,ensemble networks,1,3
+K:ensemble strategy,fingerprint key collision,ensemble strategy,ensemble strategies,1,3
+K:extra tree,fingerprint key collision,extra trees,extra tree (et),1,3
+K:feature network pyramid,fingerprint key collision,feature pyramid network,feature pyramids network,1,3
+K:detection feature,fingerprint key collision,feature detection,features detection,1,3
+K:feature fine grained,fingerprint key collision,fine-grained features,fine-grained feature,1,3
+K:connected fully layer,fingerprint key collision,fully connected layer,fully connected layer,1,3
+K:connected fully layer,fingerprint key collision,fully connected layer,fully connected layers,1,3
+K:connected fully layer,fingerprint key collision,fully connected layer,fully-connected layer,1,3
+K:cam grad,fingerprint key collision,grad cam,grad cam,1,3
+K:cam grad,fingerprint key collision,grad cam,grad cam++,1,3
+K:cam grad,fingerprint key collision,grad cam,grad- cam++,1,3
+K:cam grad visualization,fingerprint key collision,grad-cam visualization,grad-cam++ visualization,1,3
+K:grey optimizer wolf,fingerprint key collision,grey wolf optimizer (gwo),grey wolf optimizer,1,3
+K:artifact hair removal,fingerprint key collision,hair artifact removal,hair artifacts removal,1,3
+K:computing high performance,fingerprint key collision,high performance computing,high-performance computing,1,3
+K:histopathology image,fingerprint key collision,histopathology image,histopathology images,1,3
+K:deep hybrid learning model,fingerprint key collision,hybrid deep learning model,hybrid deep learning models,1,3
+K:correction illumination,fingerprint key collision,illumination correction,illumination-correction,1,3
+K:image processing technique,fingerprint key collision,image processing techniques,image processing technique,1,3
+K:inception module,fingerprint key collision,inception module,inception modules,1,3
+K:inception resnet v2,fingerprint key collision,inception resnet v2,inception resnet v2,1,3
+K:inception resnet v2,fingerprint key collision,inception resnet v2,inception- resnet v2,1,3
+K:inception resnet v2,fingerprint key collision,inception resnet v2,inception-resnet v2,1,3
+K:disease inflammatory skin,fingerprint key collision,inflammatory skin diseases,inflammatory skin disease,1,3
+K:fuzzy intuitionistic set,fingerprint key collision,intuitionistic fuzzy sets,intuitionistic fuzzy set (ifs),1,3
+K:dataset isic lesion skin,fingerprint key collision,isic skin lesion datasets,isic skin lesions dataset,1,3
+K:language large model vision,fingerprint key collision,large vision-language models,large vision-language models (lvlms),1,3
+K:diffusion latent model,fingerprint key collision,latent diffusion model,latent diffusion models,1,3
+K:coherence confocal field line optical tomography,fingerprint key collision,line-field confocal optical coherence tomography,line-field confocal optical coherence tomography (lc-oct),1,3
+K:algorithm marine predator,fingerprint key collision,marine predator algorithm,marine predator algorithm,1,3
+K:algorithm marine predator,fingerprint key collision,marine predator algorithm,marine predator algorithm (mpa),1,3
+K:algorithm marine predator,fingerprint key collision,marine predator algorithm,marine predators algorithm,1,3
+K:mask rcnn,fingerprint key collision,mask rcnn,mask-rcnn,1,3
+K:error mean square,fingerprint key collision,mean square error,mean square error (mse),1,3
+K:lesion melanoma skin,fingerprint key collision,melanoma skin lesion,melanoma skin lesion,1,3
+K:lesion melanoma skin,fingerprint key collision,melanoma skin lesion,melanoma skin lesions,1,3
+K:algorithm heuristic meta,fingerprint key collision,meta-heuristic algorithms,meta-heuristic algorithm,1,3
+K:algorithm metaheuristic,fingerprint key collision,metaheuristic algorithms,metaheuristic algorithm,1,3
+K:carlo dropout monte,fingerprint key collision,dropout monte carlo,monte carlo (mc) dropout,1,3
+K:carlo dropout monte,fingerprint key collision,dropout monte carlo,monte carlo dropout,1,3
+K:modality multi,fingerprint key collision,multi-modality,multi modalities,1,3
+K:ai multimodal,fingerprint key collision,multimodal ai,multimodal-ai,1,3
+K:network,fingerprint key collision,network,networks,1,3
+K:optimization technique,fingerprint key collision,optimization techniques,optimization technique,1,3
+K:ct pet,fingerprint key collision,pet/ct,pet-ct,1,3
+K:cnn pre trained,fingerprint key collision,pre-trained cnns,pre-trained cnn,1,3
+K:network pre trained,fingerprint key collision,pre-trained networks,pre-trained network,1,3
+K:cnn pretrained,fingerprint key collision,pretrained cnn,pretrained-cnn,1,3
+K:prototype,fingerprint key collision,prototype,prototypes,1,3
+K:label pseudo,fingerprint key collision,pseudo labels,pseudo-label,1,3
+K:network neural quantum,fingerprint key collision,quantum neural network,quantum neural network,1,3
+K:network neural quantum,fingerprint key collision,quantum neural network,quantum neural networks,1,3
+K:network neural quantum,fingerprint key collision,quantum neural network,quantum neural networks (qnn),1,3
+K:detection real time,fingerprint key collision,real-time detection,real time detection,1,3
+K:model regression,fingerprint key collision,regression models,regression model,1,3
+K:feature invariant scale transform,fingerprint key collision,scale invariant feature transform,scale invariant feature transform,1,3
+K:feature invariant scale transform,fingerprint key collision,scale invariant feature transform,scale-invariant feature transform,1,3
+K:feature invariant scale transform,fingerprint key collision,scale invariant feature transform,scale-invariant feature transform (sift),1,3
+K:generation harmonic second,fingerprint key collision,second harmonic generation,second harmonic generation (shg),1,3
+K:lesion of segmentation skin,fingerprint key collision,segmentation of skin lesions,segmentation of skin lesion,1,3
+K:attention self,fingerprint key collision,self attention,self-attentions,1,3
+K:network neural siamese,fingerprint key collision,siamese neural networks,siamese neural network,1,3
+K:cell single,fingerprint key collision,single cell,single cell,1,3
+K:cell single,fingerprint key collision,single cell,single cells,1,3
+K:cell single,fingerprint key collision,single cell,single-cell,1,3
+K:decomposition singular value,fingerprint key collision,singular value decomposition,singular values decomposition (svd),1,3
+K:dataset lesion skin,fingerprint key collision,skin lesion datasets,skin lesion dataset,1,3
+K:lesion melanoma skin,fingerprint key collision,melanoma skin lesion,skin lesion. melanoma,1,3
+K:lession skin,fingerprint key collision,skin lessions,skin lession,1,3
+K:algorithm search sparrow,fingerprint key collision,sparrow search algorithm,sparrow search algorithm (spasa),1,3
+K:attention channel spatial,fingerprint key collision,spatial-channel attention,spatial channel attention,1,3
+K:and attention excitation squeeze,fingerprint key collision,squeeze and excitation attention,squeeze-and-excitation attention,1,3
+K:and excitation network squeeze,fingerprint key collision,squeeze-and-excitation networks,squeeze-and-excitation network,1,3
+K:ssd,fingerprint key collision,ssd,ssd (single shot multibox detector),1,3
+K:index measure similarity structural,fingerprint key collision,structural similarity index measure (ssim),structural similarity index measure,1,3
+K:lesion vascular,fingerprint key collision,vascular lesion,vascular lesions,1,3
+K:geometry group visual,fingerprint key collision,visual geometry group,visual geometry group,1,3
+K:geometry group visual,fingerprint key collision,visual geometry group,visual geometry group (vgg),1,3
+K:geometry group visual,fingerprint key collision,visual geometry group,visual geometry group (vgg-16),1,3
+K:19 geometry group visual,fingerprint key collision,visual geometry group-19,visual geometry group 19,1,3
+K:deficiency vitamin,fingerprint key collision,vitamin deficiency,vitamin deficiencies,1,3
+K:wart,fingerprint key collision,warts,wart,1,3
+K:wearable,fingerprint key collision,wearables,wearable,1,3
+K:imaging slide whole,fingerprint key collision,whole slide imaging,whole-slide imaging,1,3
+K:ray x,fingerprint key collision,x-ray,x-rays,1,3
+K:2d cnn,fingerprint key collision,2d cnn,2d cnn,1,2
+K:2d cnn,fingerprint key collision,2d cnn,2d-cnn,1,2
+K:3d body photography total,fingerprint key collision,3d total body photography,3d total body photography,1,2
+K:3d body photography total,fingerprint key collision,3d total body photography,3d total body photography (tbp),1,2
+K:acne lesion,fingerprint key collision,acne lesion,acne lesion,1,2
+K:acne lesion,fingerprint key collision,acne lesion,acne lesions,1,2
+K:adversarial perturbation,fingerprint key collision,adversarial perturbation,adversarial perturbation,1,2
+K:adversarial perturbation,fingerprint key collision,adversarial perturbation,adversarial perturbations,1,2
+K:aesthetic evaluation,fingerprint key collision,aesthetic evaluation,aesthetic evaluation,1,2
+K:aesthetic evaluation,fingerprint key collision,aesthetic evaluation,aesthetics evaluation,1,2
+K:agent,fingerprint key collision,agent,agent,1,2
+K:agent,fingerprint key collision,agent,agents,1,2
+K:air index quality,fingerprint key collision,air quality index,air quality index,1,2
+K:air index quality,fingerprint key collision,air quality index,air quality index (aqi),1,2
+K:algorithm and,fingerprint key collision,and algorithms,and algorithms,1,2
+K:algorithm and,fingerprint key collision,and algorithms,and algorithms (including transfer),1,2
+K:and classification extraction feature,fingerprint key collision,and feature extraction and classification,and feature extraction and classification,1,2
+K:and artifact hair removal,fingerprint key collision,artifacts and hair removal,artifacts and hair removal,1,2
+K:algorithm artificial hummingbird,fingerprint key collision,artificial hummingbird algorithm,artificial hummingbird algorithm,1,2
+K:algorithm artificial hummingbird,fingerprint key collision,artificial hummingbird algorithm,artificial hummingbird algorithm (aha),1,2
+K:attention fusion,fingerprint key collision,attention fusion,attention fusion,1,2
+K:back propagation,fingerprint key collision,back propagation,back propagation,1,2
+K:back propagation,fingerprint key collision,back propagation,back-propagation,1,2
+K:backbone,fingerprint key collision,backbone,backbone,1,2
+K:backbone,fingerprint key collision,backbone,backbones,1,2
+K:bacterial infection,fingerprint key collision,bacterial infection,bacterial infection,1,2
+K:bacterial infection,fingerprint key collision,bacterial infection,bacterial infections,1,2
+K:and bagging boosting,fingerprint key collision,bagging and boosting,bagging and boosting,1,2
+K:bayesian network,fingerprint key collision,bayesian network,bayesian network,1,2
+K:bayesian network,fingerprint key collision,bayesian network,bayesian networks,1,2
+K:and benign lesion malignant,fingerprint key collision,benign and malignant lesions,benign and malignant lesions,1,2
+K:benign mole,fingerprint key collision,benign mole,benign mole,1,2
+K:benign mole,fingerprint key collision,benign mole,benign moles,1,2
+K:big data medical,fingerprint key collision,big medical data,big medical data,1,2
+K:binary cross entropy,fingerprint key collision,binary cross entropy,binary cross entropy,1,2
+K:binary cross entropy,fingerprint key collision,binary cross entropy,binary cross-entropy,1,2
+K:biomarker,fingerprint key collision,biomarker,biomarker,1,2
+K:biomarker,fingerprint key collision,biomarker,biomarkers,1,2
+K:black box,fingerprint key collision,black box,black box,1,2
+K:black box,fingerprint key collision,black box,black-box,1,2
+K:blister,fingerprint key collision,blister,blister,1,2
+K:blister,fingerprint key collision,blister,blisters,1,2
+K:and bagging boosting,fingerprint key collision,bagging and boosting,boosting and bagging,1,2
+K:cancer registry,fingerprint key collision,cancer registries,cancer registries,1,2
+K:cancer registry,fingerprint key collision,cancer registries,cancer registry,1,2
+K:capsule network neural,fingerprint key collision,capsule neural network,capsule neural network,1,2
+K:capsule network neural,fingerprint key collision,capsule neural network,capsule neural network (capsnet),1,2
+K:cell communication,fingerprint key collision,cell–cell communication,cell–cell communication,1,2
+K:cell communication,fingerprint key collision,cell–cell communication,cell–cell communications,1,2
+K:attention channel mechanism,fingerprint key collision,channel attention mechanism,channel attention mechanism,1,2
+K:attention channel mechanism,fingerprint key collision,channel attention mechanism,channel attention mechanisms,1,2
+K:classification system,fingerprint key collision,classification system,classification system,1,2
+K:classification system,fingerprint key collision,classification system,classification systems,1,2
+K:clustering method,fingerprint key collision,clustering method,clustering method,1,2
+K:clustering method,fingerprint key collision,clustering method,clustering methods,1,2
+K:coarse fine to,fingerprint key collision,coarse to fine,coarse to fine,1,2
+K:coarse fine to,fingerprint key collision,coarse to fine,coarse-to-fine,1,2
+K:calibration color target,fingerprint key collision,color calibration target,color calibration target,1,2
+K:calibration color target,fingerprint key collision,color calibration target,color calibration target (cct),1,2
+K:computed scan tomography,fingerprint key collision,computed tomography scan,computed tomography scan,1,2
+K:computed scan tomography,fingerprint key collision,computed tomography scan,computed tomography scans,1,2
+K:assisted computer dermoscopy,fingerprint key collision,computer assisted dermoscopy,computer assisted dermoscopy,1,2
+K:aided computer,fingerprint key collision,computer- aided,computer- aided,1,2
+K:aided computer,fingerprint key collision,computer- aided,computer-aided,1,2
+K:aided computer design,fingerprint key collision,computer-aided design,computer-aided design,1,2
+K:aided computer design,fingerprint key collision,computer-aided design,computer-aided designs,1,2
+K:aided and computer detection diagnosis,fingerprint key collision,computer-aided detection and diagnosis,computer-aided detection and diagnosis,1,2
+K:aided and computer detection diagnosis,fingerprint key collision,computer-aided detection and diagnosis,computer-aided detection and diagnosis (cad),1,2
+K:assisted computer dermoscopy,fingerprint key collision,computer assisted dermoscopy,computer-assisted dermoscopy,1,2
+K:based concept explanation,fingerprint key collision,concept based explanations,concept based explanations,1,2
+K:based concept explanation,fingerprint key collision,concept based explanations,concept-based explanation,1,2
+K:condorcet jury theorem,fingerprint key collision,condorcet jury theorem,condorcet jury theorem,1,2
+K:condorcet jury theorem,fingerprint key collision,condorcet jury theorem,condorcet's jury theorem,1,2
+K:contourlet transform,fingerprint key collision,contourlet transform,contourlet transform,1,2
+K:contourlet transform,fingerprint key collision,contourlet transform,contourlet transform (ct),1,2
+K:convnext tiny,fingerprint key collision,convnext tiny,convnext tiny,1,2
+K:convnext tiny,fingerprint key collision,convnext tiny,convnext-tiny,1,2
+K:convoluted network neural,fingerprint key collision,convoluted neural network,convoluted neural network,1,2
+K:convoluted network neural,fingerprint key collision,convoluted neural network,convoluted neural networks,1,2
+K:convolution network neural,fingerprint key collision,convolution neural network (cnn)),convolution neural network (cnn)),1,2
+K:convolution network neural,fingerprint key collision,convolution neural network (cnn)),convolution neural network),1,2
+K:convolutional deconvolutional network neural,fingerprint key collision,convolutional deconvolutional neural networks,convolutional deconvolutional neural networks,1,2
+K:convolutional deconvolutional network neural,fingerprint key collision,convolutional deconvolutional neural networks,convolutional deconvolutional neural networks(cdnn),1,2
+K:convolutional layer,fingerprint key collision,convolutional layer,convolutional layer,1,2
+K:convolutional layer,fingerprint key collision,convolutional layer,convolutional layers,1,2
+K:convolutional network neural,fingerprint key collision,convolutional-neural-network,convolutional-neural-network,1,2
+K:convolutional network neural,fingerprint key collision,convolutional-neural-network,convolutional-neural-networks (cnns),1,2
+K:cosmetic,fingerprint key collision,cosmetic,cosmetic,1,2
+K:cosmetic,fingerprint key collision,cosmetic,cosmetics,1,2
+K:cross entropy,fingerprint key collision,cross entropy,cross entropy,1,2
+K:cross entropy,fingerprint key collision,cross entropy,cross-entropy,1,2
+K:cuckoo optimization search,fingerprint key collision,cuckoo search optimization,cuckoo search optimization,1,2
+K:cuckoo optimization search,fingerprint key collision,cuckoo search optimization,cuckoo search optimization (cso),1,2
+K:cumulative difference level mean,fingerprint key collision,cumulative level difference mean,cumulative level difference mean,1,2
+K:cumulative difference level mean,fingerprint key collision,cumulative level difference mean,cumulative level-difference mean,1,2
+K:and data privacy security,fingerprint key collision,data privacy and security,data privacy and security,1,2
+K:and data privacy security,fingerprint key collision,data privacy and security,data security and privacy,1,2
+K:adversarial deep generative network,fingerprint key collision,deep generative adversarial network,deep generative adversarial network,1,2
+K:adversarial deep generative network,fingerprint key collision,deep generative adversarial network,deep generative adversarial networks (dgans),1,2
+K:deep generative model,fingerprint key collision,deep generative model,deep generative model,1,2
+K:deep generative model,fingerprint key collision,deep generative model,deep generative models,1,2
+K:deep learning machine,fingerprint key collision,deep machine learning,deep machine learning,1,2
+K:deep maxout network,fingerprint key collision,deep maxout network,deep maxout network,1,2
+K:deep maxout network,fingerprint key collision,deep maxout network,deep maxout network (dmn),1,2
+K:deep model,fingerprint key collision,deep model,deep model,1,2
+K:deep model,fingerprint key collision,deep model,deep models,1,2
+K:deep fuzzy network neuro,fingerprint key collision,deep neuro fuzzy network,deep neuro fuzzy network,1,2
+K:deep fuzzy network neuro,fingerprint key collision,deep neuro fuzzy network,deep neuro-fuzzy network (dnfn),1,2
+K:deep learning q,fingerprint key collision,deep q-learning,deep q-learning,1,2
+K:deep learning q,fingerprint key collision,deep q-learning,deep q_learning,1,2
+K:deep learning supervised,fingerprint key collision,deep supervised learning,deep supervised learning,1,2
+K:deep learning machine,fingerprint key collision,deep machine learning,deep-machine learning,1,2
+K:dermatological lesion,fingerprint key collision,dermatological lesion,dermatological lesion,1,2
+K:dermatological lesion,fingerprint key collision,dermatological lesion,dermatological lesions,1,2
+K:dermoscopy picture,fingerprint key collision,dermoscopy picture,dermoscopy picture,1,2
+K:dermoscopy picture,fingerprint key collision,dermoscopy picture,dermoscopy pictures,1,2
+K:difference gaussian of,fingerprint key collision,difference of gaussian (dog),difference of gaussian (dog),1,2
+K:difference gaussian of,fingerprint key collision,difference of gaussian (dog),difference of gaussians,1,2
+K:discrete transformation wavelet,fingerprint key collision,discrete wavelet transformation,discrete wavelet transformation,1,2
+K:discrete transformation wavelet,fingerprint key collision,discrete wavelet transformation,discrete wavelet transformation (dwt),1,2
+K:disentangled representation,fingerprint key collision,disentangled representation,disentangled representation,1,2
+K:disentangled representation,fingerprint key collision,disentangled representation,disentangled representations,1,2
+K:dataset diverse,fingerprint key collision,diverse dataset,diverse dataset,1,2
+K:dataset diverse,fingerprint key collision,diverse dataset,diverse datasets,1,2
+K:deep dnn network neural,fingerprint key collision,dnn-deep neural network,dnn-deep neural network,1,2
+K:deep dnn network neural,fingerprint key collision,dnn-deep neural network,dnn-deep neural networks,1,2
+K:disease eczema,fingerprint key collision,eczema disease,eczema disease,1,2
+K:disease eczema,fingerprint key collision,eczema disease,eczema diseases,1,2
+K:edge,fingerprint key collision,edge,edge,1,2
+K:edge,fingerprint key collision,edge,edges,1,2
+K:ehr,fingerprint key collision,ehr,ehr,1,2
+K:ehr,fingerprint key collision,ehr,ehr (electronic health records),1,2
+K:correlation energy,fingerprint key collision,energy correlation,energy correlation,1,2
+K:correlation energy,fingerprint key collision,energy correlation,energy correlation (ec),1,2
+K:computation evolutionary,fingerprint key collision,evolutionary computation,evolutionary computation,1,2
+K:computation evolutionary,fingerprint key collision,evolutionary computation,evolutionary computation (ec),1,2
+K:expectation maximization,fingerprint key collision,expectation maximization,expectation maximization,1,2
+K:expectation maximization,fingerprint key collision,expectation maximization,expectation maximization (em),1,2
+K:explanation,fingerprint key collision,explanation,explanation,1,2
+K:explanation,fingerprint key collision,explanation,explanations,1,2
+K:facial image skin,fingerprint key collision,facial skin image,facial skin image,1,2
+K:facial image skin,fingerprint key collision,facial skin image,facial skin images,1,2
+K:and classification extraction feature,fingerprint key collision,and feature extraction and classification,feature extraction and classification,1,2
+K:and extraction feature selection,fingerprint key collision,feature extraction and selection,feature extraction and selection,1,2
+K:and extraction feature selection,fingerprint key collision,feature extraction and selection,features extraction and selection,1,2
+K:feed forward network neural,fingerprint key collision,feed forward neural network (ffnn),feed forward neural network (ffnn),1,2
+K:feed forward network neural,fingerprint key collision,feed forward neural network (ffnn),feed forward neural networks,1,2
+K:fisher vector,fingerprint key collision,fisher vector,fisher vector,1,2
+K:fisher vector,fingerprint key collision,fisher vector,fisher vectors,1,2
+K:foundational model,fingerprint key collision,foundational model,foundational model,1,2
+K:foundational model,fingerprint key collision,foundational model,foundational models,1,2
+K:fungal infection skin,fingerprint key collision,fungal skin infections,fungal skin infections,1,2
+K:attention fusion,fingerprint key collision,attention fusion,fusion attention,1,2
+K:fuzzy segmentation,fingerprint key collision,fuzzy segmentation,fuzzy segmentation,1,2
+K:feature gabor,fingerprint key collision,gabor feature,gabor feature,1,2
+K:feature gabor,fingerprint key collision,gabor feature,gabor features,1,2
+K:bank filter gabor,fingerprint key collision,gabor filter bank,gabor filter bank,1,2
+K:bank filter gabor,fingerprint key collision,gabor filter bank,gabor filter bank (gfb),1,2
+K:algorithm gannet optimization,fingerprint key collision,gannet optimization algorithm,gannet optimization algorithm,1,2
+K:algorithm gannet optimization,fingerprint key collision,gannet optimization algorithm,gannet optimization algorithm (goa),1,2
+K:baye gaussian naive,fingerprint key collision,gaussian naive bayes,gaussian naive bayes,1,2
+K:baye gaussian naive,fingerprint key collision,gaussian naive bayes,gaussian naïve bayes,1,2
+K:feature geometric,fingerprint key collision,geometric feature,geometric feature,1,2
+K:feature geometric,fingerprint key collision,geometric feature,geometric features,1,2
+K:feature glcm,fingerprint key collision,glcm feature,glcm feature,1,2
+K:extraction feature glcm,fingerprint key collision,glcm feature extraction,glcm feature extraction,1,2
+K:feature glcm,fingerprint key collision,glcm feature,glcm features,1,2
+K:extraction feature glcm,fingerprint key collision,glcm feature extraction,glcm features extraction,1,2
+K:attention graph network,fingerprint key collision,graph attention network (gat),graph attention network (gat),1,2
+K:attention graph network,fingerprint key collision,graph attention network (gat),graph attention networks,1,2
+K:cut graph segmentation,fingerprint key collision,graph cut segmentation,graph cut segmentation,1,2
+K:cut graph segmentation,fingerprint key collision,graph cut segmentation,graph-cut segmentation,1,2
+K:graphic processing unit,fingerprint key collision,graphic processing unit,graphic processing unit,1,2
+K:graphic processing unit,fingerprint key collision,graphic processing unit,graphic processing units,1,2
+K:co gray level matrice occurrence,fingerprint key collision,gray level co-occurrence matrices (glcm),gray level co-occurrence matrices (glcm),1,2
+K:gray optimization wolf,fingerprint key collision,gray wolf optimization,gray wolf optimization,1,2
+K:gray optimization wolf,fingerprint key collision,gray wolf optimization,gray wolf optimization (gwo),1,2
+K:co gray level matrice occurrence,fingerprint key collision,gray level co-occurrence matrices (glcm),gray-level co-occurrence matrices,1,2
+K:hair,fingerprint key collision,hair,hair,1,2
+K:and artifact hair removal,fingerprint key collision,artifacts and hair removal,hair and artifact removal,1,2
+K:hair,fingerprint key collision,hair,hairs,1,2
+K:dataset ham,fingerprint key collision,ham dataset,ham dataset,1,2
+K:dataset ham,fingerprint key collision,ham dataset,ham-dataset,1,2
+K:crafted feature hand,fingerprint key collision,hand crafted feature,hand crafted feature,1,2
+K:crafted feature hand,fingerprint key collision,hand crafted feature,hand-crafted features,1,2
+K:care health system,fingerprint key collision,health care system,health care system,1,2
+K:care health system,fingerprint key collision,health care system,health care systems,1,2
+K:health technology,fingerprint key collision,health technologies,health technologies,1,2
+K:health technology,fingerprint key collision,health technologies,health technology,1,2
+K:hidden layer,fingerprint key collision,hidden layer,hidden layer,1,2
+K:hidden layer,fingerprint key collision,hidden layer,hidden layers,1,2
+K:gradient histogram oriented,fingerprint key collision,histogram oriented gradient (hog),histogram oriented gradient (hog),1,2
+K:gradient histogram oriented,fingerprint key collision,histogram oriented gradient (hog),histogram-oriented gradient (hog),1,2
+K:hue saturation value,fingerprint key collision,hue saturation value (hsv),hue saturation value (hsv),1,2
+K:hue saturation value,fingerprint key collision,hue saturation value (hsv),hue value saturation,1,2
+K:human image skin,fingerprint key collision,human skin image,human skin image,1,2
+K:human image skin,fingerprint key collision,human skin image,human skin images,1,2
+K:deep hybrid network neural,fingerprint key collision,hybrid deep neural network,hybrid deep neural network,1,2
+K:deep hybrid network neural,fingerprint key collision,hybrid deep neural network,hybrid deep neural network (hdnn),1,2
+K:feature hybrid selection,fingerprint key collision,hybrid feature selection,hybrid feature selection,1,2
+K:feature hybrid selection,fingerprint key collision,hybrid feature selection,hybrid features selection,1,2
+K:hybrid system,fingerprint key collision,hybrid system,hybrid system,1,2
+K:hybrid system,fingerprint key collision,hybrid system,hybrid systems,1,2
+K:hyper optimization parameter,fingerprint key collision,hyper parameter optimization,hyper parameter optimization,1,2
+K:hyper parameter,fingerprint key collision,hyper-parameter,hyper-parameter,1,2
+K:hyper optimization parameter,fingerprint key collision,hyper parameter optimization,hyper-parameter optimization,1,2
+K:hyper parameter,fingerprint key collision,hyper-parameter,hyper-parameters,1,2
+K:hyperspectral image medical,fingerprint key collision,hyperspectral medical image,hyperspectral medical image,1,2
+K:and classification image processing,fingerprint key collision,image classification and processing,image classification and processing,1,2
+K:classifier image,fingerprint key collision,image classifier,image classifier,1,2
+K:classifier image,fingerprint key collision,image classifier,image classifiers,1,2
+K:and classification image processing,fingerprint key collision,image classification and processing,image processing and classification,1,2
+K:image segmentation semantic,fingerprint key collision,image semantic segmentation,image semantic segmentation,1,2
+K:checkpoint immune inhibitor,fingerprint key collision,immune checkpoint inhibitors (icis),immune checkpoint inhibitors (icis),1,2
+K:checkpoint immune inhibitor,fingerprint key collision,immune checkpoint inhibitors (icis),immune checkpoints inhibitors,1,2
+K:analysis component independent,fingerprint key collision,independent component analysis,independent component analysis,1,2
+K:analysis component independent,fingerprint key collision,independent component analysis,independent-component analysis (ica),1,2
+K:angle individual typology,fingerprint key collision,individual typology angle,individual typology angle,1,2
+K:angle individual typology,fingerprint key collision,individual typology angle,individual typology angle (ita),1,2
+K:intersection over union,fingerprint key collision,intersection over union,intersection over union,1,2
+K:intersection over union,fingerprint key collision,intersection over union,intersection over union (iou),1,2
+K:algorithm k mean,fingerprint key collision,k-mean algorithm,k-mean algorithm,1,2
+K:algorithm k mean,fingerprint key collision,k-mean algorithm,k-means algorithm,1,2
+K:deep keyword learning,fingerprint key collision,keywords- deep learning,keywords- deep learning,1,2
+K:deep keyword learning,fingerprint key collision,keywords- deep learning,keywords: deep learning,1,2
+K:arnold kolmogorov network,fingerprint key collision,kolmogorov-arnold network,kolmogorov-arnold network,1,2
+K:arnold kolmogorov network,fingerprint key collision,kolmogorov-arnold network,kolmogorov-arnold networks,1,2
+K:laser,fingerprint key collision,laser,laser,1,2
+K:laser,fingerprint key collision,laser,lasers,1,2
+K:layer propagation relevance wise,fingerprint key collision,layer-wise relevance propagation,layer-wise relevance propagation,1,2
+K:layer propagation relevance wise,fingerprint key collision,layer-wise relevance propagation,layer-wise relevance propagation (lrp),1,2
+K:boundary lesion,fingerprint key collision,lesion boundary,lesion boundary,1,2
+K:boundary lesion,fingerprint key collision,lesion boundary,lesions boundary,1,2
+K:level segmentation set,fingerprint key collision,level-set segmentation,level-set segmentation,1,2
+K:level segmentation set,fingerprint key collision,level-set segmentation,level-set-segmentation,1,2
+K:interaction ligand receptor,fingerprint key collision,ligand–receptor interaction,ligand–receptor interaction,1,2
+K:interaction ligand receptor,fingerprint key collision,ligand–receptor interaction,ligand–receptor interactions,1,2
+K:boosting gradient light machine,fingerprint key collision,light gradient boosting machine,light gradient boosting machine,1,2
+K:boosting gradient light machine,fingerprint key collision,light gradient boosting machine,light gradient boosting machine (lgbm),1,2
+K:light network weight,fingerprint key collision,light-weight network,light-weight network,1,2
+K:light network weight,fingerprint key collision,light-weight network,light-weight networks,1,2
+K:laser level low therapy,fingerprint key collision,low level laser therapy (lllt),low level laser therapy (lllt),1,2
+K:laser level low therapy,fingerprint key collision,low level laser therapy (lllt),low-level laser therapy,1,2
+K:and benign lesion malignant,fingerprint key collision,benign and malignant lesions,malignant and benign lesions,1,2
+K:lesion malignant skin,fingerprint key collision,malignant skin lesion,malignant skin lesion,1,2
+K:lesion malignant skin,fingerprint key collision,malignant skin lesion,malignant skin lesions,1,2
+K:malignant melanoma,fingerprint key collision,malignant-melanoma,malignant-melanoma,1,2
+K:coefficient correlation matthew,fingerprint key collision,matthews correlation coefficient,matthews correlation coefficient,1,2
+K:coefficient correlation matthew,fingerprint key collision,matthews correlation coefficient,matthews correlation coefficient (mcc),1,2
+K:average mean precision,fingerprint key collision,mean average precision,mean average precision,1,2
+K:average mean precision,fingerprint key collision,mean average precision,mean average precision (map),1,2
+K:big data medical,fingerprint key collision,big medical data,medical big data,1,2
+K:hyperspectral image medical,fingerprint key collision,hyperspectral medical image,medical hyperspectral images,1,2
+K:malignant melanoma,fingerprint key collision,malignant-melanoma,melanoma malignant,1,2
+K:lesion melanoma segmentation skin,fingerprint key collision,melanoma skin lesion segmentation,melanoma skin lesion segmentation,1,2
+K:melanoma segmentation skin,fingerprint key collision,melanoma skin segmentation,melanoma skin segmentation,1,2
+K:ensemble meta,fingerprint key collision,meta ensemble,meta ensemble,1,2
+K:meta model,fingerprint key collision,meta model,meta model,1,2
+K:meta model,fingerprint key collision,meta model,meta model.,1,2
+K:ensemble meta,fingerprint key collision,meta ensemble,meta-ensemble,1,2
+K:millimeter wave,fingerprint key collision,millimeter wave,millimeter wave,1,2
+K:millimeter wave,fingerprint key collision,millimeter wave,millimeter-wave,1,2
+K:device mobile,fingerprint key collision,mobile device,mobile device,1,2
+K:device mobile,fingerprint key collision,mobile device,mobile devices,1,2
+K:mobile system,fingerprint key collision,mobile system,mobile system,1,2
+K:mobile system,fingerprint key collision,mobile system,mobile systems,1,2
+K:long memory modified short term,fingerprint key collision,modified long short term memory,modified long short term memory,1,2
+K:long memory modified short term,fingerprint key collision,modified long short term memory,modified long short-term memory,1,2
+K:dataset image monkeypox skin,fingerprint key collision,monkeypox skin images dataset,monkeypox skin images dataset,1,2
+K:dataset image monkeypox skin,fingerprint key collision,monkeypox skin images dataset,monkeypox skin images dataset (msid),1,2
+K:class multi svm,fingerprint key collision,multi class svm,multi class svm,1,2
+K:approach modal multi,fingerprint key collision,multi modal approach,multi modal approach,1,2
+K:class classification lesion multi skin,fingerprint key collision,multi-class skin lesion classification,multi-class skin lesion classification,1,2
+K:class classification lesion multi skin,fingerprint key collision,multi-class skin lesion classification,multi-class skin lesions classification,1,2
+K:class multi svm,fingerprint key collision,multi class svm,multi-class svm,1,2
+K:layer multi perception,fingerprint key collision,multi-layer perception,multi-layer perception,1,2
+K:layer multi perception,fingerprint key collision,multi-layer perception,multi-layer perceptions,1,2
+K:approach modal multi,fingerprint key collision,multi modal approach,multi-modal approach,1,2
+K:microabscess munro,fingerprint key collision,munro's microabscess,munro's microabscess,1,2
+K:microabscess munro,fingerprint key collision,munro's microabscess,munro’s microabscess,1,2
+K:baye navie,fingerprint key collision,navie bayes,navie bayes,1,2
+K:baye navie,fingerprint key collision,navie bayes,navie bayes(nb),1,2
+K:communication field near,fingerprint key collision,near field communication,near field communication,1,2
+K:communication field near,fingerprint key collision,near field communication,near field communication (nfc),1,2
+K:neuron,fingerprint key collision,neuron,neuron,1,2
+K:neuron,fingerprint key collision,neuron,neurons,1,2
+K:label noisy,fingerprint key collision,noisy label,noisy label,1,2
+K:label noisy,fingerprint key collision,noisy label,noisy labels,1,2
+K:diagnostic invasive non,fingerprint key collision,non invasive diagnostics,non invasive diagnostics,1,2
+K:dermoscopic image non,fingerprint key collision,non- dermoscopic image,non- dermoscopic image,1,2
+K:dermoscopic image non,fingerprint key collision,non- dermoscopic image,non-dermoscopic images,1,2
+K:diagnostic invasive non,fingerprint key collision,non invasive diagnostics,non-invasive diagnostics,1,2
+K:ntd,fingerprint key collision,ntd,ntd,1,2
+K:ntd,fingerprint key collision,ntd,ntds,1,2
+K:detector object,fingerprint key collision,object detector,object detector,1,2
+K:detector object,fingerprint key collision,object detector,object detectors,1,2
+K:class classification one,fingerprint key collision,one class classification,one class classification,1,2
+K:encoding hot one,fingerprint key collision,one hot encoding,one hot encoding,1,2
+K:learning one shot,fingerprint key collision,one shot learning,one shot learning,1,2
+K:class classification one,fingerprint key collision,one class classification,one-class classification,1,2
+K:encoding hot one,fingerprint key collision,one hot encoding,one-hot encoding,1,2
+K:learning one shot,fingerprint key collision,one shot learning,one-shot learning,1,2
+K:over sampling,fingerprint key collision,over sampling,over sampling,1,2
+K:over sampling,fingerprint key collision,over sampling,over-sampling,1,2
+K:differential equation partial,fingerprint key collision,partial differential equation,partial differential equation,1,2
+K:differential equation partial,fingerprint key collision,partial differential equation,partial differential equations,1,2
+K:pet,fingerprint key collision,pet,pet,1,2
+K:pet,fingerprint key collision,pet,pets,1,2
+K:convolutional network neural pretrained,fingerprint key collision,pretrained convolutional neural network,pretrained convolutional neural network,1,2
+K:convolutional network neural pretrained,fingerprint key collision,pretrained convolutional neural network,pretrained convolutional neural networks,1,2
+K:network pretrained,fingerprint key collision,pretrained network,pretrained network,1,2
+K:network pretrained,fingerprint key collision,pretrained network,pretrained networks,1,2
+K:curvature principal,fingerprint key collision,principal curvature,principal curvature,1,2
+K:curvature principal,fingerprint key collision,principal curvature,principal curvatures,1,2
+K:network neural probabilistic,fingerprint key collision,probabilistic neural network,probabilistic neural network,1,2
+K:network neural probabilistic,fingerprint key collision,probabilistic neural network,probabilistic neural networks,1,2
+K:probability,fingerprint key collision,probabilities,probabilities,1,2
+K:probability,fingerprint key collision,probabilities,probability,1,2
+K:coupled network neural pulse,fingerprint key collision,pulse-coupled neural network,pulse-coupled neural network,1,2
+K:coupled network neural pulse,fingerprint key collision,pulse-coupled neural network,pulse‐coupled neural network,1,2
+K:quaternion,fingerprint key collision,quaternion,quaternion,1,2
+K:quaternion,fingerprint key collision,quaternion,quaternions,1,2
+K:rash stage,fingerprint key collision,rash stage,rash stage,1,2
+K:rash stage,fingerprint key collision,rash stage,rash stages,1,2
+K:network proposal region,fingerprint key collision,region proposal network,region proposal network,1,2
+K:network proposal region,fingerprint key collision,region proposal network,region proposal networks,1,2
+K:attention network residual,fingerprint key collision,residual attention network(ran),residual attention network(ran),1,2
+K:attention network residual,fingerprint key collision,residual attention network(ran),residual attention networks (ran),1,2
+K:residual unit,fingerprint key collision,residual unit,residual unit,1,2
+K:residual unit,fingerprint key collision,residual unit,residual units,1,2
+K:50v2 resnet,fingerprint key collision,resnet 50v2,resnet 50v2,1,2
+K:model resnet,fingerprint key collision,resnet model,resnet model,1,2
+K:model resnet,fingerprint key collision,resnet model,resnet models,1,2
+K:50v2 resnet,fingerprint key collision,resnet 50v2,resnet-50v2,1,2
+K:150 rexnet,fingerprint key collision,rexnet 150,rexnet 150,1,2
+K:150 rexnet,fingerprint key collision,rexnet 150,rexnet-150,1,2
+K:arthritis rheumatoid,fingerprint key collision,rheumatoid arthritis,rheumatoid arthritis,1,2
+K:arthritis rheumatoid,fingerprint key collision,rheumatoid arthritis,rheumatoid arthritis (ra),1,2
+K:ringworm,fingerprint key collision,ringworm,ringworm,1,2
+K:ringworm,fingerprint key collision,ringworm,ringworm (tinea-corporis),1,2
+K:dermatitis seborrheic,fingerprint key collision,seborrheic dermatitis,seborrheic dermatitis,1,2
+K:dermatitis seborrheic,fingerprint key collision,seborrheic dermatitis,seborrheic dermatitis (seborrhea),1,2
+K:fuzzy segmentation,fingerprint key collision,fuzzy segmentation,segmentation fuzzy,1,2
+K:kernel selective,fingerprint key collision,selective kernel,selective kernel,1,2
+K:kernel selective,fingerprint key collision,selective kernel,selective kernels,1,2
+K:image segmentation semantic,fingerprint key collision,image semantic segmentation,semantic image segmentation,1,2
+K:and detail infusion semantic,fingerprint key collision,semantics and detail infusion,semantics and detail infusion,1,2
+K:and detail infusion semantic,fingerprint key collision,semantics and detail infusion,semantics and detail infusion (sdi),1,2
+K:senet,fingerprint key collision,senet,senet,1,2
+K:senet,fingerprint key collision,senet,senet.,1,2
+K:sensor,fingerprint key collision,sensor,sensor,1,2
+K:sensor,fingerprint key collision,sensor,sensors,1,2
+K:algorithm cosine sine,fingerprint key collision,sine cosine algorithm,sine cosine algorithm,1,2
+K:algorithm cosine sine,fingerprint key collision,sine cosine algorithm,sine cosine algorithm (sca),1,2
+K:nucleotide polymorphism single,fingerprint key collision,single nucleotide polymorphism,single nucleotide polymorphism,1,2
+K:nucleotide polymorphism single,fingerprint key collision,single nucleotide polymorphism,single-nucleotide polymorphism,1,2
+K:allergy skin,fingerprint key collision,skin allergies,skin allergies,1,2
+K:allergy skin,fingerprint key collision,skin allergies,skin allergy,1,2
+K:biopsy skin,fingerprint key collision,skin biopsies,skin biopsies,1,2
+K:biopsy skin,fingerprint key collision,skin biopsies,skin biopsy,1,2
+K:classification condition skin,fingerprint key collision,skin condition classification,skin condition classification,1,2
+K:classification condition skin,fingerprint key collision,skin condition classification,skin conditions classification,1,2
+K:fungal infection skin,fingerprint key collision,fungal skin infections,skin fungal infection,1,2
+K:lesion melanoma segmentation skin,fingerprint key collision,melanoma skin lesion segmentation,skin lesion segmentation melanoma,1,2
+K:melanoma segmentation skin,fingerprint key collision,melanoma skin segmentation,skin melanoma segmentation,1,2
+K:neoplasm skin,fingerprint key collision,skin neoplasm,skin neoplasm,1,2
+K:neoplasm skin,fingerprint key collision,skin neoplasm,skin neoplasms,1,2
+K:dataset small,fingerprint key collision,small dataset,small dataset,1,2
+K:dataset small,fingerprint key collision,small dataset,small datasets,1,2
+K:enn smote,fingerprint key collision,smote enn,smote enn,1,2
+K:smote tomek,fingerprint key collision,smote tomek,smote tomek,1,2
+K:enn smote,fingerprint key collision,smote enn,smote-enn,1,2
+K:smote tomek,fingerprint key collision,smote tomek,smote-tomek,1,2
+K:interaction spatial,fingerprint key collision,spatial interaction,spatial interaction,1,2
+K:interaction spatial,fingerprint key collision,spatial interaction,spatial interactions,1,2
+K:autoencoder sparse stacked,fingerprint key collision,stacked sparse autoencoder,stacked sparse autoencoder,1,2
+K:autoencoder sparse stacked,fingerprint key collision,stacked sparse autoencoder,stacked sparse autoencoders,1,2
+K:deviation standard,fingerprint key collision,standard deviation,standard deviation,1,2
+K:deviation standard,fingerprint key collision,standard deviation,standard deviation (sd),1,2
+K:cross fold k stratified validation,fingerprint key collision,stratified k-fold cross validation,stratified k-fold cross validation,1,2
+K:cross fold k stratified validation,fingerprint key collision,stratified k-fold cross validation,stratified k-fold cross-validation,1,2
+K:streak,fingerprint key collision,streak,streak,1,2
+K:streak,fingerprint key collision,streak,streaks,1,2
+K:stylegan,fingerprint key collision,stylegan,stylegan,1,2
+K:stylegan,fingerprint key collision,stylegan,stylegans,1,2
+K:deep learning supervised,fingerprint key collision,deep supervised learning,supervised deep learning,1,2
+K:based diagnosis symptom,fingerprint key collision,symptom-based diagnosis,symptom-based diagnosis,1,2
+K:based diagnosis symptom,fingerprint key collision,symptom-based diagnosis,symptoms-based diagnosis,1,2
+K:minority oversampling synthetic technique,fingerprint key collision,synthetic minority oversampling technique (smote),synthetic minority oversampling technique (smote),1,2
+K:minority oversampling synthetic technique,fingerprint key collision,synthetic minority oversampling technique (smote),synthetic minority oversampling technique(smote),1,2
+K:algorithm devil optimization tasmanian,fingerprint key collision,tasmanian devil optimization (tdo) algorithm,tasmanian devil optimization (tdo) algorithm,1,2
+K:algorithm devil optimization tasmanian,fingerprint key collision,tasmanian devil optimization (tdo) algorithm,tasmanian devil optimization algorithm,1,2
+K:feature textural,fingerprint key collision,textural feature,textural feature,1,2
+K:feature textural,fingerprint key collision,textural feature,textural features,1,2
+K:sbtc thepade,fingerprint key collision,thepade sbtc,thepade sbtc,1,2
+K:sbtc thepade,fingerprint key collision,thepade sbtc,thepade's sbtc (tsbtc),1,2
+K:melanoma of type,fingerprint key collision,type of melanoma,type of melanoma,1,2
+K:melanoma of type,fingerprint key collision,type of melanoma,types of melanoma,1,2
+K:duckling sign ugly,fingerprint key collision,ugly duckling sign,ugly duckling sign,1,2
+K:duckling sign ugly,fingerprint key collision,ugly duckling sign,ugly-duckling sign,1,2
+K:map uncertainty,fingerprint key collision,uncertainty map,uncertainty map,1,2
+K:map uncertainty,fingerprint key collision,uncertainty map,uncertainty maps,1,2
+K:sampling under,fingerprint key collision,under sampling,under sampling,1,2
+K:sampling under,fingerprint key collision,under sampling,under-sampling,1,2
+K:autoencoder variational,fingerprint key collision,variational autoencoder (vae),variational autoencoder (vae),1,2
+K:autoencoder variational,fingerprint key collision,variational autoencoder (vae),variational autoencoders,1,2
+K:explanation visual,fingerprint key collision,visual explanation,visual explanation,1,2
+K:explanation visual,fingerprint key collision,visual explanation,visual explanations,1,2
+K:16 geometry group visual,fingerprint key collision,visual geometry group 16,visual geometry group 16,1,2
+K:16 geometry group visual,fingerprint key collision,visual geometry group 16,visual geometry group 16 (vgg 16),1,2
+K:b32 vit,fingerprint key collision,vit-b32,vit-b32,1,2
+K:b32 vit,fingerprint key collision,vit-b32,vit-b32),1,2
+K:algorithm watershed,fingerprint key collision,watershed algorithm,watershed algorithm,1,2
+K:algorithm watershed,fingerprint key collision,watershed algorithm,watershed-algorithm,1,2
+K:transformation wavelet,fingerprint key collision,wavelet transformation,wavelet transformation,1,2
+K:transformation wavelet,fingerprint key collision,wavelet transformation,wavelet transformations,1,2
+K:website,fingerprint key collision,website,website,1,2
+K:website,fingerprint key collision,website,websites,1,2
+K:filter weiner,fingerprint key collision,weiner filter,weiner filter,1,2
+K:filter weiner,fingerprint key collision,weiner filter,weiner filter (wf),1,2
+K:image wound,fingerprint key collision,wound image,wound image,1,2
+K:image wound,fingerprint key collision,wound image,wound images,1,2
+K:wrinkle,fingerprint key collision,wrinkles,wrinkles,1,2
+K:wrinkle,fingerprint key collision,wrinkles,wrinkles),1,2
+K:boost xg,fingerprint key collision,xg-boost,xg-boost,1,2
+K:boost xg,fingerprint key collision,xg-boost,xg-boost.,1,2

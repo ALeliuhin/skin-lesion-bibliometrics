@@ -1,0 +1,16 @@
+{
+  "reviewer": "Claude, blind to rule labels, at the user's request (1 Dec 2026)",
+  "rules_v1": {
+    "excluded_sample": 50,
+    "excluded_agree": 38,
+    "kept_sample": 50,
+    "kept_agree": 44,
+    "note": "all 12 wrong exclusions came from R5 v1"
+  },
+  "rules_v2_r5_sample": {
+    "sample": 30,
+    "agree_exclude": 28,
+    "wrong": 1,
+    "borderline": 1
+  }
+}

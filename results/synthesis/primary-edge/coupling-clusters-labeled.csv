@@ -1,0 +1,4 @@
+group,freq,centrality,impact,label,n_docs
+1,55,0.4003282775035539,2.8149042410189447,skin lesion segmentation; image segmentation; lightweight network; attention mechanism,55
+2,137,0.3936514442603467,3.192658950159247,convolutional neural network; dermoscopy; transfer learning; data augmentation,137
+3,58,0.4146844288558111,4.848215950617775,convolutional neural network; computer-aided diagnosis; mobilenet; transfer learning,58

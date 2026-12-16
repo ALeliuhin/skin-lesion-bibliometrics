@@ -1,0 +1,44 @@
+{
+  "generated": "2026-12-02 00:11 EET",
+  "bibliometrix": "5.5.0",
+  "rules": {
+    "skin": "skin|melanom|dermo?scop|dermatoscop|dermatolog|cutaneous|teledermat|nevus|nevi\\b|naev|isic|ham10000|keratos|acral|lentigo",
+    "image": "imag|photo|camera|smartphone|vision|pixel|visual|video|dermo?scop|dermatoscop|spectroscop|hyperspectral|microscop|isic|ham10000|ph2|lesion segmentation|thermograph|optical coherence",
+    "vision_model": "\\bcnns?\\b|convolution|deep learning|deep neural|neural network|efficientnet|resnet|vgg|yolo|densenet|inception|mobilenet|xception|alexnet|u-?net|transformer|segmentation|lesion classification|lesion detection|skin lesion",
+    "compute": "learning|neural|network|cnn|transformer|artificial intelligence|\\bai\\b|computer vision|classif|segment|detect|recogni|algorithm|machine|automat|computer-aided|computer aided|feature extraction|svm|support vector|random forest|fuzzy|ensemble|comput|software|\\bapps?\\b|mobile application|smartphone|image processing|image analysis|watermark|encrypt|colou?r calibration",
+    "edge": "mobile|smartphone|smart phone|edge comput|edge device|edge ai|edge intelligence|embedded|on-device|on device|lightweight|light-weight|low-cost device|quantiz|quantis|pruning|pruned|knowledge distillation|tinyml|tiny ml|raspberry|jetson|android|\\bios\\b|low-power|low power|resource-constrained|resource constrained|microcontroller|fpga|tflite|tensorflow lite|onnx|mobilenet|squeezenet|shufflenet|ghostnet|federated|point-of-care|point of care|portable"
+  },
+  "kept_document_types": [
+    "ARTICLE",
+    "CONFERENCE PAPER",
+    "REVIEW"
+  ],
+  "seed": 42,
+  "primary": {
+    "identified": 9541,
+    "excluded_by_basis": {
+      "H ASReview irrelevant": 23,
+      "R1 duplicate (EID, or DOI + title)": 4,
+      "R2 document type (retracted/other)": 1,
+      "R4 no skin-specific term": 1159,
+      "R5 no image-based or vision-model term": 597,
+      "R6 no computational term": 107
+    },
+    "included": 7650,
+    "included_manual_relevant": 58,
+    "included_rules_only": 7592,
+    "overridden_by_relevant_label": 0,
+    "edge_focus": 1492,
+    "included_years": {
+      "2017": 169,
+      "2018": 244,
+      "2019": 385,
+      "2020": 453,
+      "2021": 594,
+      "2022": 774,
+      "2023": 1213,
+      "2024": 1575,
+      "2025": 2243
+    }
+  }
+}

@@ -1,0 +1,772 @@
+deep learning;deep learning (dl);deep learning models;dl;deep learning techniques;deep-learning;deep learning model;deep learning(dl);deeplearning;deep learning (d.l);deep learning (dp);deep leraning;deep leaning;deep learn ing;deep learning (dl) models;deep-learning{dl}
+convolutional neural network;cnn;convolutional neural networks;convolutional neural network (cnn);convolution neural network;convolutional neural networks (cnns);convolutional neural networks (cnn);deep convolutional neural network;cnns;convolution neural networks;dcnn;convolution neural network (cnn);deep convolutional neural networks;convolutional networks;deep convolution neural network;convolutional neural networks(cnn);deep cnn;convolutional neural network(cnn);deep convolutional neural network (dcnn);convolution neural networks (cnn);cnn (convolutional neural network);convolutional network;convnet;convolutional neural net (cnn);convolutional neural nets;convolutional neural network (cnns);dcnns;deep convolutional networks;(cnn) convolutional neural network;cnn (convolution neural networks);cnn (convolutional neural networks);convnets;convo-lutional neural network;convolution neural net;convolution neural networks (cnns);convolution neural networks(cnns);convolutional neu-ral network;convolutional neural networks (convnets);convolutional neutral network;convolutional-neural-network;deep cnns;deep convolution neural network (dcnn);deep convolution neural networks;deep convolutional network;deep convolutional neural network (deepcnn);deep convolutional neural networks (dcnns)
+skin cancer;skin cancers;skincancer;skin cancer (sc);skin-cancer;skin câncer
+melanoma;malignant melanoma;cutaneous melanoma;melanomas;malanoma;mela-noma
+machine learning;machine learning (ml);ml;machine learning algorithms;machine-learning;machine learning algorithm;machine learning(ml);machine leaning;machine learning (m.l);machine learning (mi);machine learning);machinelearning
+dermoscopy;dermoscopic images;dermoscopy images;dermoscopic image;dermoscopy image;dermatoscopic images;dermoscopic;dermatoscopy;dermoscopic imaging;dermatoscopic image;dermatoscopy image
+skin lesion;skin lesions;skin lessions;skin-lesion;skin leasion;skin lesion (sl);skin lesion.;skin lesions (sl);skin lession;skinlesion
+transfer learning;transfer learning (tl);transfer learning(tl);transfer-learning;trans- fer learning;transfer learning (d.l)
+image segmentation;medical image segmentation;image segmentation.;image segmentations;image-segmentation;images segmentation;medical image segmentation (mis);timage segmentation
+skin disease;skin diseases;skin-disease
+artificial intelligence;ai;artificial intelligence (ai);artificial intelligent;ai (artificial intelligence);artificial intelligence.
+image processing;image-processing;imageprocessing
+skin lesion segmentation;skin lesions segmentation;kin lesion segmentation;skin legion segmentation;skin lesion segmen-tation;skin-lesion segmentation
+resnet;resnet50;resnet-50;resnet50v2;resnet-18;resnet101;resnet18;resnet152;resnet-152;resnets;res-net;resnet (residual networks);resnet 50 v2;resnet 50v2;resnet-121;resnet-50v2;resnet-52;resnet34
+image classification;image clas-sification;images classification
+skin lesion classification;skin lesions classification;skin lesions classifications;skin-lesion classification
+dermatology;derma-tology
+attention mechanism;attention;attention mechanisms;self-attention;attention module;attention modules;attention mechanism (am)
+feature extraction;features extraction;feature ex-traction;feature extraction (fe);feature extraction.
+data augmentation;augmentation;image augmentation;data-augmentation
+support vector machine;svm;support vector machine (svm);support vector machines;support vector machines (svm);support vector machines (svms);svms;support vector machine(svm);support vector machine.;support vectormachine;svm(support vector machine)
+skin cancer detection;skin can-cer detection;skin cancer detection.;skin cancers detection;skin-cancer detection;skincancer detection
+vgg;vgg16;vgg19;vgg-16;vgg-19;visual geometry group-19;vggnet;visual geometry group;visual geometry group (vgg);visual geometry group (vgg-16);visual geometry group (vgg16) architecture;visual geometry group 16;visual geometry group 16 (vgg 16);visual geometry group 19;visual geometry group16 (vgg16);visual geometry group19
+explainable artificial intelligence;explainable ai;interpretability;xai;explainable ai (xai);explainability;explainable artificial intelligence (xai)
+computer-aided diagnosis;computer aided diagnosis;cad;computer-aided diagnosis (cad);cad system;computer aided diagnosis (cad);cad systems;computer aided-diagnosis;computer-aided-diagnosis;computer-aided diagnosis (cadx)
+vision transformer;vision transformers;vision transformer (vit);vit;vision transformers (vits);vision transformers (vit);vits;vision transformer(vit)
+u-net;unet;u net;u_net
+efficientnet;efficientnetb0;efficientnetb3;efficientnetb4;efficientnet-b0;efficientnetb7;efficient net;efficientnetb1;efficientnet-b4;efficientnet-b7;efficientnetv2;efficientnet-b3;efficientnetb2;efficientnetb5;efficientnetv2b0;efficient netv2;efficient-net;efficientnet-b1;efficientnet-b2;efficientnetb6;efficientnets;efficientnetv2-b2;efficientnetv2b3;eficientnet
+melanoma detection;melonoma detection
+neural network;neural networks;neural network (cnn);neural network (nn);neural network(nn)
+mobilenet;mobilenetv2;mobilenet v2;mobilenetv3;mobilenetv3large;mobile net;mobilenet v3;mobilenetv3-large;mo-bilenet;mobile net v2;mobilenetv3small
+transformer;transformers;transformer models;transformer model;transformer network;transformer networks;transformer networks (vit);transformers (vit)
+densenet;densenet121;densenet201;densenet-121;densenet169;densenet-201;densenet-169;dense-net;densenet(dn);densenets
+generative adversarial network;generative adversarial networks;gan;gans;generative adversarial networks (gans);generative adversarial networks (gan);generative adversarial network (gan);generative adversarial network(gan)
+computer vision;computer vision.
+isic dataset;isic;isic 2019;isic 2018;isic 2019 dataset;isic 2017;isic challenge;isic archive;isic2018;isic (international skin imaging collaboration);isic 2020;isic 2024 dataset;isic datasets;isic 2018 dataset;isic 2020 dataset;isic2016;isic (international skin imaging collaboration)2017 dataset;isic 2016;isic 2017 dataset;isic 2020 challenge;isic 2020 challenge dataset;isic 2024;isic2000;isic2017;isic2017 dataset;isic2019;isic2019 dataset;isic2024
+ham10000;ham10000 dataset;ham 10000;ham1000;ham 10000 dataset
+skin disease classification;skin diseases classification;skin-disease classification
+ensemble learning;ensemble learning (el);ensemble-learning
+deep neural network;deep neural networks;deep neural network (dnn);deep nural network
+inception;inceptionv3;inception v3;inceptionresnetv2;inception-resnet-v2;inception-resnet;inception v4;inception-resnetv2;inceptionresnet-v2;inceptionv3(iv3)
+monkeypox;monkey pox;monkeypox (mpox)
+yolo;yolov8;yolov11;yolov5;yolov7;yolov3;yolo v8;yolov12;yolov9;yolov4;yolov10;yolov8n;yolo8;yolov1o;yolov2;yolov5s
+random forest;random forest (rf);random forests
+cancer;cancers
+accuracy;accuracy.
+federated learning;federated learning (fl)
+feature fusion;features fusion
+medical image;medical images
+grad-cam;grad-cam++;gradient-weighted class activation mapping;gradient-weighted class activation mapping (grad-cam);gradcam;grad cam
+healthcare;health care
+preprocessing;pre-processing
+skin disease detection;skin diseases detection
+artificial neural network;artificial neural networks;artificial neural network (ann);artifical neural network;artificial neural networks (ann);artificial neural networks (anns)
+psoriasis;psoriasis (pso)
+feature selection;features selection
+alexnet;alex net;alex-net
+semi-supervised learning;semi supervised learning;semi-supervised learning (ssl);semisupervised learning
+mobile application;mobile applications;mobile app;mobile apps;smartphone applications;android application;smartphone app;smartphone application
+skin lesion detection;skin lesion detection.;skin lesions detection
+early detection;early detections
+multiclass classification;multi-class classification;multi class classification;multi- class classification
+swin transformer;swin transformers;swin-transformer;swin trans-former;swn transformer
+melanoma skin cancer;melanoma (skin cancer);melanoma skin cancer (msc);skin cancer melanoma
+lesion;lesions
+xception;xception.
+image preprocessing;image pre-processing
+optimisation;optimization
+ensemble model;ensemble models;model ensemble
+fine-tuning;fine tuning;finetuning
+object detection;object detection (yolov8)
+genetic algorithm;genetic algorithms;genetic algorithm (ga);genetic algorithm.;genetic algorithms (ga)
+dataset;datasets;data sets
+hybrid models;hybrid model;hy-brid models
+knn;k-nn
+basal cell carcinoma;basal cell carcinoma (bcc);basal-cell carcinoma;carcinoma basal cell
+edge computing;edge ai;edge devices;edge intelligence;edge-computing
+lesion classification;lesion-classification
+ensemble;ensembles
+abcd rule;abcd rules
+pretrained models;pre-trained models;pretrained model;pre-trained model;pre- trained models
+channel attention;channel-attention
+lightweight model;light-weight model;lightweight models;light weight model
+multimodal learning;multi-modal learning
+skin disease diagnosis;skin diseases diagnosis;skin-disease diagnosis
+teledermatology;tele-dermatology
+breast cancer;breast cancer (bc)
+capsule network;capsule networks;capsule network (caps-net);capsule network (capsnet)
+decision tree;decision trees;decesion tree;decision tree(dt);decision-tree
+diffusion model;diffusion models
+melanoma skin;skin melanoma
+self supervised learning;self-supervised learning
+disease;diseases
+gray level co-occurrence matrix;gray-level co-occurrence matrix;gray level co-occurrence matrix (glcm);gray-level co-occurrence matrix (glcm);gray level co-occurrence matrix(glcm)
+internet of things;iot;internet-of-things
+principal component analysis;principal component analysis (pca);principal-component-analysis (pca)
+skin cancer prediction;skin-cancer prediction
+googlenet;google net;googlenet (inceptionv3)
+multimodal fusion;multi-modal fusion
+multitask learning;multi-task learning
+disease classification;diseases classification
+few shot learning;few-shot learning
+multilayer perceptron;multi-layer perceptron;multi-layer perceptron (mlp);multilayer perceptron (mlp)
+pattern recognition;patterns recognition
+atopic dermatitis;atopic dermatitis (ad)
+optical coherence tomography;optical coherence tomography (oct)
+residual network;residual networks;residual network (resnet);residual networks (resnet)
+eczema;eczema (ecz)
+hyperspectral imaging;hyper spectral imaging
+lime;lime (local interpretable model-agnostic explanations)
+local binary pattern;local binary patterns;local binary pattern (lbp)
+particle swarm optimization;particle swarm optimization (pso);particle swam optimization
+whole slide image;whole slide images;whole-slide images
+logistic regression;logistic regression (lr)
+pigmented skin lesion;pigmented skin lesions
+ensemble method;ensemble methods
+multiscale;multi-scale
+prediction;predictions
+autoencoder;autoencoders;auto encoder;auto encoders;auto-encoder
+classifier;classifiers;classifier.
+disease diagnosis;diseases diagnosis
+kmeans clustering;k-means clustering;k means clustering
+lightweight network;light-weight network;light-weight networks;lightweight networks
+raspberry pi;raspberrypi
+recurrent neural network;recurrent neural networks;recurrent neural networks (rnn);recurrent neural network (rnn);recurrent neural networks (rnns)
+cnn model;cnn models
+data imbalance;imbalance data
+deep feature;deep features
+digital image processing;digital image processing (dip)
+feature;features
+mask rcnn;mask r-cnn;mask r- cnn;mask-rcnn
+non melanoma;non-melanoma
+optimizer;optimizers
+skin disorder;skin disorders;kin disorders
+skin lesion image;skin lesion images
+uncertainty quantification;uncertainty quantification (uq)
+active contour;active contours
+dermatologist;dermatologists
+genetic programming;genetic programming (gp)
+k means;k-means
+long-short term memory;long short-term memory;long short term memory;long-short –term memory
+lstm;{lstm}
+mhealth;m-health
+spatial attention;spatial-attention
+texture feature;texture features
+color feature;color features;colour features
+deeplabv3+;deeplabv3;deeplabv3 +
+faster rcnn;faster r-cnn;faster-rcnn;fasterr-cnn
+fully convolutional neural network;fully convolutional neural networks;full convolutional neural network;fully convolutional neural network (fcn)
+handcrafted feature;handcrafted features;hand crafted feature;hand-crafted features
+hyperparameter;hyperparameters;hyper-parameter;hyper-parameters
+k-nearest neighbors;k-nearest neighbors (k-nn);k-nearest neighbors (knn)
+lumpy skin disease;lumpy skin disease (lsd)
+meta learning;meta-learning
+multi-class;multiclass;multi class
+multi-scale feature;multi-scale features
+multimodal;multi-modal
+neural architecture search;neural architecture search (nas)
+skin condition;skin conditions
+xgboost;xg-boost;xg-boost.
+color space;color spaces;colour space;colour spaces
+decision support systems;decision support system;decision support systems (dsss);decision-support systems
+fuzzy c means;fuzzy c-means;fuzzy c mean;fuzzy-c-means
+histogram equalization;histogram equalization (he)
+level set;level sets;level-set;level-sets
+performance metric;performance metrics
+skin image;skin images
+tensorflow;tensor flow
+chickenpox;chicken pox
+data preprocessing;data pre-processing
+dcgan;dcgan(deep convolution generative neural network)
+dermatological image;dermatological images;dermato-logical image
+diagnostic;diagnostics
+median filter;median filters
+naive bayes;naïve bayes;naï ve bayes;naive-bayes
+pca;pca(principal component analysis)
+skin disease prediction;skin diseases prediction
+skincare;skin care
+smartphone;smartphones;smart phone
+squamous cell carcinoma;squamous cell carcinoma (scc);squamous cell carcinomas (scc)
+superpixel;superpixels;super-pixel;super pixel
+vision language models;vision-language models;vision language model
+brain tumor;brain tumors;brain tumour
+deep learning algorithm;deep learning algorithms
+embedded system;embedded systems
+f1 score;f1-score
+feature optimization;features optimization
+fully convolutional network;fully convolutional networks
+fusion model;model fusion;fusion models
+image quality assessment;image quality assessment (iqa);image quality assessments
+lightweight cnn;lightweight cnns
+metadata;meta data
+natural language processing;natural language processing (nlp)
+out-of-distribution detection;out-of-distribution (ood) detection
+reflectance confocal microscopy;reflectanceconfocalmicroscopy
+residual block;residual blocks;residuals blocks
+residual connection;residual connections
+squeezenet;squeeze net
+adversarial attack;adversarial attacks
+automatic segmentation;au-tomatic segmentation
+diagnostic tool;diagnostic tools
+expert system;expert systems
+extreme learning machine;extreme learning machine (elm);extreme learning machines
+foundation model;foundation models
+gabor filter;gabor filters
+generalisation;generalization
+imbalanced dataset;imbalanced datasets
+in-ceptionv3;inception-v3;inception_v3
+metaheuristic;metaheuristics;meta-heuristic
+model training;model-training
+skin tone;skin tones;skin-tone
+skip connection;skip connections;skip-connection
+test time augmentation;test-time augmentation;test time augmentation (tta)
+wavelet;wavelets
+activation function;activation functions
+algorithm;algorithms
+ant colony optimization;ant colony optimization (aco)
+artificial intelligence in healthcare;artificial intelligence (ai) in healthcare
+attention gate;attention gates
+bioinformatics;bio-informatics;bioinformatic
+contrast enhancement;contrast enhancement (clahe)
+data mining;datamining
+diabetic foot ulcer;diabetic foot ulcer (dfu);diabetic foot ulcers
+ensemble classifier;ensemble classifiers
+erythemato-squamous disease;erythemato-squamous diseases
+graph neural network;graph neural networks
+high frequency ultrasound;high-frequency ultrasound
+histogram;histograms
+histopathological image;histopathological images
+hybrid architecture;hybrid architectures
+hybrid deep learning;hybrid deep learning (hdl)
+international skin imaging collaboration;international skin imaging collaboration (isic);international skin imaging collaboration(isic)
+multi-class classification;multi-classification;multiclassification
+siamese network;siamese networks
+unet architecture;u-net architecture
+visual question answering;visual question answering (vqa)
+weakly supervised learning;weakly-supervised learning
+actinic keratosis;actinic keratosis (ak)
+big data;big data.
+bilstm;bi-lstm
+clinical decision support system;clinical decision support systems
+computer aided diagnostics;computer-aided diagnostics
+cyclegan;cycle-gan;cycle_gan
+deep transfer learning;deep transfer learning (dtl)
+dermatological disease;dermatological diseases
+discrete wavelet transform;discrete wavelet transform (dwt)
+feature enhancement;feature enhancements
+generative model;generative models
+gradient boosting;gradient boosting (gb)
+healthcare ai;health-care ai
+hyperparameter optimization;hyper parameter optimization;hyper-parameter optimization
+hyperspectral images;hyperspectral image;hyper spectral images
+image quality;image quality.
+inpainting;in-painting
+internet of medical things;internet of medical things (iomt)
+internet of thing (iot);internet of things (iot)
+maxpooling;max pooling;max-pooling
+morphological operation;morphological operations
+multispectral imaging;multi-spectral imaging;multispectral imag-ing
+pigment network;pigment networks
+pigmented lesion;pigmented lesions
+pseudo labeling;pseudo-labeling
+saliency map;saliency maps
+segment anything model;segment anything model (sam);segment anything model (sam1)
+skin tumor;skin tumors
+soft attention;soft-attention;soft attention (sa)
+state space model;state space models;states space models
+super resolution;super-resolution
+clinical image;clinical images
+cnn architecture;cnn architectures
+computer aided diagnosis system;computer-aided diagnosis system;computer aided diagnosis (cad) system;computer aided diagnosis system (cad)
+conditional random field;conditional random fields
+deep residual network;deep residual network (drn);deep residual networks
+depthwise separable convolution;depthwise separable convolutions;depth wise separable convolution
+dice coefficient;dice-coefficient
+discrete cosine transform;discrete cosine transform (dct)
+flask;fl ask
+fractional calculus;fractional calculus (fc)
+k- nearest neighbor (knn);k-nearest neighbor (knn)
+large language model;large language model (llm);large language models
+lesion localisation;lesion localization
+metaheuristic optimization;meta-heuristic optimization
+multimodal data;multi-modal data
+overfitting;over-fitting
+photodynamic therapy;photodynamic therapy (pdt)
+privacy preservation;privacy-preservation
+receptive field;receptive fields
+region of interest;region of interest (roi);roi - region of interest
+residual neural network;residual neural network (resnet);residual neural networks
+skin infection;skin infections
+skin lesion classification and segmentation;skin lesion segmentation and classification
+swarm intelligence;swarm-intelligence
+unet++;u-net++
+adam optimizer;adam optimizers
+biomedical image;biomedical images
+case based reasoning;case-based reasoning
+chatbot;chatbots
+classification algorithms;classification-algorithms
+color correction;colour correction
+conformal prediction;conformal predictions
+cross attention;cross-attention
+cross validation;cross-validation
+deep ensemble learning;ensemble deep learning
+domain shift;domain shifts
+ensemble stacking;stacking ensemble
+evolutionary algorithm;evolutionary algorithms
+good health and wellbeing;good health and well-being;good health and well being
+grey level co-occurrence matrix;grey level co-occurrence matrix (glcm);grey-level co-occurrence matrix
+hybrid method;hybrid methods
+hyperparameter tuning;hyper-parameter tuning;hyperparameters tuning
+k nearest neighbor;k-nearest neighbor
+lightweight neural network;light-weight neural network;lightweight neural networks
+melanocyte;melanocytes
+metaheuristic algorithm;meta-heuristic algorithms;metaheuristic algorithms;meta-heuristic algorithm
+multiscale feature extraction;multi-scale feature extraction
+nail disease;nail diseases
+non-melanoma skin cancer;non-melanoma skin cancer/ nonmelanoma skin cancer;non-melanoma skin cancers
+optimization algorithm;optimization algorithms
+otsu thresholding;otsu-thresholding
+out of distribution;out-of-distribution
+privacy preserving;privacy-preserving;privacy- preserving
+rcnn;r-cnn
+rectified linear unit;rectified linear unit (relu);relu - rectified linear unit
+review;reviews
+self-attention mechanism;self-attention mechanisms
+skin aging;skin ageing
+skin cancer lesion;skin cancer lesions;skin lesion cancer
+skin disease identification;skin diseases identification
+sparse representation;sparse representations
+transunet;trans-u-net;trans-unet
+tumor segmentation;tumour segmentation
+acne scar;acne scars
+acrallentiginous melanoma;acral lentiginous melanoma
+application;applications
+artificial bee colony;artificial bee colony (abc)
+bag of features;bag-of-features;bag of feature
+biomedical/healthcare/medicine;biomedical / healthcare / medicine
+class activation map;class activation maps
+convolutional block attention module;convolutional block attention module (cbam)
+data efficiency;data-efficiency
+deep feature extraction;deep features extraction
+dermatological condition;dermatological conditions
+dermatological disorder;dermatological disorders
+ehealth;e-health
+encoder-decoder architecture;encoder-decoder architectures
+extreme gradient boosting;extreme gradient boosting (xgboost)
+fungal infection;fungal infections
+hair disease;hair diseases
+ham1000 dataset;ham10000 data set;ham10000dataset
+healthcare innovation;health care innovation
+image recognition and understanding;image recognition and understanding (object detection, categorization, segmentation, scene modeling, visual reasoning)
+intelligent system;intelligent systems
+interpretability model;model interpretability
+jaya algorithm;jaya-algorithm
+local feature;local features
+long short term memory (lstm);long short-term memory (lstm)
+magnetic resonance imaging;magnetic resonance imaging (mri)
+medical informatics;medical-informatics
+melanocytic lesion;melanocytic lesions
+multi head attention;multi-head attention
+multimodality;multi-modality
+multiobjective optimization;multi-objective optimization
+nail disease classification;nail diseases classification
+oversampling;over sampling;over-sampling
+personalized skincare;personalized skin care
+pretrained network;pre-trained networks;pre-trained network;pretrained networks
+real time;real-time
+rural healthcare;rural health-care
+shufflenet;shuffle net
+skin cancer screening;skin-cancer screening
+skin disease segmentation;skin diseases segmentation
+spatial pyramid pooling;spatial pyramid pooling (spp)
+squeeze-and-excitation;squeeze-and-excitation (se)
+thermal imaging;thermal-imaging
+transfer learning model;transfer learning models
+treatment;treatments
+triplet loss;triplet-loss
+ultraviolet radiation;ultraviolet (uv) radiation
+adversarial network;adversarial networks
+ai dermatology;dermatology ai
+artifact removal;artifacts removal
+asymmetric convolution;asymmetric convolutions
+backpropagation;back propagation;back-propagation
+benign lesion;benign lesions
+benign tumor;benign tumors
+chronic wound;chronic wounds
+clinical application;clinical applications
+cluster;clusters
+color image processing;colour image processing
+computed tomography;computed tomography (ct)
+contrast limited adaptive histogram equalization;adaptive contrast limited adaptive histogram equalization;contrast-limited adaptive histogram equalization
+convolutional neural network cnn;cnn - convolutional neural network;convolutional neuralnetwork (cnn)
+ct scan;ct scans;ct-scan
+decision making;decision-making
+deep feature fusion;deep feature fusion (dff)
+dense skip connection;dense skip connections
+dermatoscopic image analysis;dermatoscopic images analysis
+dermoscopic structure;dermoscopic structures
+dermoscopy skin image;dermoscopy skin images
+dice similarity coefficient;dice similarity coefficient (dcs);dice similarity coefficient (dsc)
+doubleu-net;double u-net
+dullrazor;dull-razor;dull razor
+encoding-decoding network;encoding–decoding network
+ensemble neural network;neural network ensemble
+feature classification;features classification
+fractal;fractals
+fusion network;network fusion
+gated recurrent unit;gated recurrent units
+gaussian mixture model;gaussian mixture models
+global context modeling;global context modelling
+grabcut;grab cut
+graph convolutional network;graph convolutional networks
+graph cut;graph-cut
+graph neural networks(gnn);graph neural networks (gnn);graph neural network (gnn)
+harris hawk optimization;harris hawk optimization (hho);harris hawks optimization (hho)
+histogram of oriented gradient;histogram of oriented gradients
+human-computer-interaction;human-computer interaction
+image generation;images generation
+infrared thermal imaging;thermal infrared imaging
+kapur's entropy;kapur’s entropy
+large kernel convolution;large-kernel convolution
+learning algorithm;learning algorithms;learning-algorithm
+lightweight architecture;lightweight architectures
+malignant lesion;malignant lesions
+malignant tumor;malignant tumors
+medical device;medical devices
+mednode;med-node
+mixture model;mixture models
+mobile health application;mobile health applications
+multiclass skin cancer;multi-class skin cancer
+multimodal ai;multi-modal ai;multimodal-ai
+multimodal imaging;multi-modal imaging
+multimodal neural network;multimodal neural networks
+multiscale structure;multi-scale structure
+open set recognition;open-set recognition
+open source;open-source
+personalized federated learning;personalized federated learning (pfl)
+personalized recommendation;personalized recommendations
+predictive modeling;predictive modelling
+pretrained cnn;pre-trained cnn;pretrained-cnn
+pretrained convolutional neural networks;pre-trained convolutional neural networks;pretrained convolutional neural network
+pretraining;pre-training
+random forest classifier;random forest (rf) classifier
+recommendation system;recommendation systems
+resunet;resu-net
+retrieval augmented generation (rag);retrieval-augmented generation (rag)
+segmentation technique;segmentation techniques
+skin cancer dataset;skin cancer datasets
+skin cancer disease;skin cancer diseases
+skin cancer image;skin cancer images;skin cancer (melanoma non-melanoma) image
+skin disease dataset;skin disease datasets
+skin lesion image classification;skin lesion, image classification
+tinyml;tiny ml
+total body photography;total body photography (tbp)
+u-shaped network;u-shaped networks
+vgg16 model;vgg-16 model
+visual transformer;visual transformers
+whale optimization algorithm;whale optimization algorithm (woa)
+you only look once;you only look once (yolo);you only look once (yolo-v3);you only look once(yolo)
+3d total body photography;3d total body photogra-phy (tbp);3d total body photography (tbp)
+accuracy detection;detection accuracy
+active contour technique;active contour technique (act)
+adversarial autoencoders;adversarial autoen-coders
+architecture;architectures
+atopic dermatitis disease;atopic dermatitis diseases
+attention based cnn;attention-based cnn
+automl;auto ml
+bag of words;bag-of-words
+belief function;belief functions
+biomedical application;biomedical applications
+border;borders
+boundary aware;boundary-aware
+chest x-ray;chest x-rays
+classification of skin lesion;classification of skin lesions
+color artefacts;color artifacts
+computer aided systems;computer-aided systems
+conditional gan;conditional gans
+content-based image retrieval;content-based image retrieval (cbir)
+convnextbase;convnext-base
+correlation;correlations
+deep ensemble;deep ensembles
+deep hashing;deep-hashing
+deep learning architecture;deep learning architectures
+deep learning convolutional neural network;deep learning convolutional neural networks
+dense block;dense blocks
+dense-net121;dense net 121;densenet 121
+dermatological disease classification;dermatological diseases classification
+diagnostic system;diagnostic systems
+digital image;digital images
+diverse skin tone;diverse skin tones
+dual encoder;dual encoders
+efficient unet;efficient-unet
+efficientnetv2 b0;efficientnet v2 b0
+efficientnetv2s;efficientnetv2-s
+ehr;ehr (electronic health records);electronic health records (ehr)
+energy-based models;energy-based models (ebm);energy-based models (ebms)
+ensemble modeling;ensemble modelling
+ensemble network;ensemble networks
+erythema index;erythema in-dex
+feature detection;features detection
+feature pyramid network;feature pyramids network
+fine-grained feature;fine-grained features
+fully connected layer;fully connected layers;fully-connected layer
+grey wolf optimizer;grey wolf optimizer (gwo)
+hair artifact removal;hair artifacts removal
+haralick;haralic
+high performance computing;high-performance computing
+histopathology image;histopathology images
+hybrid deep learning model;hybrid deep learning models
+illumination correction;illumination-correction
+image processing technique;image processing techniques
+inception module;inception modules
+inception resnet v2;inception- resnet v2;inception-resnet v2
+inceptionnet;inception net
+inflammatory skin disease;inflammatory skin diseases
+large vision-language models;large vision-language models (lvlms)
+latent diffusion model;latent diffusion models
+line-field confocal optical coherence tomography;line-field confocal optical coherence tomography (lc-oct)
+linknet;link-net
+marine predator algorithm;marine predator algorithm (mpa);marine predators algorithm
+mean square error;mean square error (mse)
+melanoma skin lesion;melanoma skin lesions;skin lesion. melanoma
+multiclass classifier;multi-class classifier
+multiclass skin cancer classification;multi-class skin cancer classification
+multiclass svm;multi class svm;multi-class svm
+multimodal approach;multi modal approach;multi-modal approach
+network;networks
+nonlinear activation function;non-linear activation function
+optimization technique;optimization techniques
+pet-ct;pet/ct
+preprocessing techniques;pre-processing techniques
+pretrained;pre-trained
+prototype;prototypes
+real time detection;real-time detection
+regression model;regression models
+resnet50 model;resnet-50 model
+sdg 3;sdg:3
+second harmonic generation;second harmonic generation (shg)
+segmentation of skin lesion;segmentation of skin lesions
+siamese neural network;siamese neural networks
+single cell;single cells;single-cell
+skin lesion dataset;skin lesion datasets
+smoteenn;smote enn;smote-enn
+sparrow search algorithm;sparrow search algorithm (spasa)
+spatial channel attention;spatial-channel attention
+squeeze and excitation attention;squeeze-and-excitation attention
+squeeze-and-excitation network;squeeze-and-excitation networks
+ssd;ssd (single shot multibox detector)
+stochastic gradient descent;stochastic gradient decent
+structural similarity index measure;structural similarity index measure (ssim)
+undersampling;under sampling;under-sampling
+unets;u-nets
+vascular lesion;vascular lesions
+wearable;wearables
+whole slide imaging;whole-slide imaging
+2d cnn;2d-cnn
+acne lesion;acne lesions
+adversarial perturbation;adversarial perturbations
+aesthetic evaluation;aesthetics evaluation
+aidriven diagnosis;ai driven diagnosis
+air quality index;air quality index (aqi)
+and algorithms;and algorithms (including transfer)
+artificial hummingbird algorithm;artificial hummingbird algorithm (aha)
+attention fusion;fusion attention
+backbone;backbones
+bacterial infection;bacterial infections
+bagging and boosting;boosting and bagging
+bayesian network;bayesian networks
+benign and malignant lesions;malignant and benign lesions
+benign mole;benign moles
+bidirectional long short-term memory;bi-directional long short-term memory
+big medical data;medical big data
+binary cross entropy;binary cross-entropy
+biomarker;biomarkers
+black box;black-box
+blister;blisters
+brain tumor classification;brain tumour classification
+capsule neural network;capsule neural network (capsnet)
+cell–cell communication;cell–cell communications
+channel attention mechanism;channel attention mechanisms
+classification system;classification systems
+clustering method;clustering methods
+coarse to fine;coarse-to-fine
+color calibration target;color calibration target (cct)
+computed tomography scan;computed tomography scans
+computer assisted dermoscopy;computer-assisted dermoscopy
+computer-aided;computer- aided
+computer-aided design;computer-aided designs
+computer-aided detection and diagnosis;computer-aided detection and diagnosis (cad)
+computeraided diagnosis (cad);computer-aided di-agnosis (cad)
+contourlet transform;contourlet transform (ct)
+convnext tiny;convnext-tiny
+convoluted neural network;convoluted neural networks
+convolutional deconvolutional neural networks;convolutional deconvolutional neural networks(cdnn)
+convolutional layer;convolutional layers
+convolutional-neural-networks (cnns);con-volutional neural networks (cnns)
+cooccurrence matrix;co-occurrence matrix
+cosmetic;cosmetics
+cowpox;cow pox
+cross entropy;cross-entropy
+cuckoo search optimization;cuckoo search optimization (cso)
+cumulative level difference mean;cumulative level-difference mean
+data privacy and security;data security and privacy
+deep convolutional generative adversarial networks;deep convolutional generative adversarial networks (dcgans)
+deep generative model;deep generative models
+deep machine learning;deep-machine learning
+deep maxout network;deep maxout network (dmn)
+deep model;deep models
+deep q-learning;deep q_learning
+deep supervised learning;supervised deep learning
+deepjoint segmentation;deep joint segmentation
+dense convolutional network;dense convolutional networks
+dense deconvolutionallayer;dense deconvolutional layer
+dermanet;derma net
+dermatological lesion;dermatological lesions
+dermocopy;dermo copy
+dermoscopy picture;dermoscopy pictures
+discrete wavelet transformation;discrete wavelet transformation (dwt)
+disentangled representation;disentangled representations
+diverse dataset;diverse datasets
+dnn-deep neural network;dnn-deep neural networks
+dropout monte carlo;monte carlo dropout
+dysplasticnevi;dysplastic nevi
+eczema disease;eczema diseases
+edgeai;edge-ai
+efficientnetv2-m;efficient net v2 m
+electronic health record;electronic health records
+energy correlation;energy correlation (ec)
+evolutionary computation;evolutionary computation (ec)
+expectation maximization;expectation maximization (em)
+explanation;explanations
+facial skin image;facial skin images
+fastr-cnn;fast r-cnn
+feature extraction and classification;and feature extraction and classification
+feature extraction and selection;features extraction and selection
+fisher vector;fisher vectors
+foundational model;foundational models
+fscore;f-score
+fully convolutional networks (fcn);fully convolutional networks (fcns)
+fuzzy segmentation;segmentation fuzzy
+gabor feature;gabor features
+gabor filter bank;gabor filter bank (gfb)
+gannet optimization algorithm;gannet optimization algorithm (goa)
+gaussian naive bayes;gaussian naïve bayes
+generative modeling;generative modelling
+geometric feature;geometric features
+glcm feature;glcm features
+glcm feature extraction;glcm features extraction
+grad cam++;grad- cam++
+graph cut segmentation;graph-cut segmentation
+graphic processing unit;graphic processing units
+gray wolf optimization;gray wolf optimization (gwo)
+ham dataset;ham-dataset
+health care system;health care systems
+hidden layer;hidden layers
+histogram oriented gradient (hog);histogram-oriented gradient (hog)
+human skin image;human skin images
+hybrid cnntransformer;hybrid cnn-transformer
+hybrid deep neural network;hybrid deep neural network (hdnn)
+hybrid feature selection;hybrid features selection
+hybrid system;hybrid systems
+image classification and processing;image processing and classification
+image classifier;image classifiers
+image semantic segmentation;semantic image segmentation
+inceptionv3 model;inception v3 model
+individual typology angle;individual typology angle (ita)
+infrared;infra-red
+intelligent healthcare;intelligent health care
+intersection over union;intersection over union (iou)
+k -nearest neighbour (knn);k-nearest neighbour (k-nn)
+k-mean algorithm;k-means algorithm
+keywords- deep learning;keywords: deep learning
+knn algorithm;k-nn algorithm
+kolmogorov-arnold network;kolmogorov-arnold networks
+layer-wise relevance propagation;layer-wise relevance propagation (lrp)
+lesion boundary;lesions boundary
+level-set-segmentation;level-set segmentation
+ligand–receptor interaction;ligand–receptor interactions
+light gradient boosting machine;light gradient boosting machine (lgbm)
+livestock;live stock
+malignant skin lesion;malignant skin lesions
+matthews correlation coefficient;matthews correlation coefficient (mcc)
+mean average precision;mean average precision (map)
+melanoma malignant;melanoma (malignant)
+melanoma skin lesion segmentation;skin lesion segmentation melanoma
+melanoma skin segmentation;skin melanoma segmentation
+meta ensemble;meta-ensemble
+meta model;meta model.
+millimeter wave;millimeter-wave
+mobile device;mobile devices
+mobile system;mobile systems
+modified long short term memory;modified long short-term memory
+monkeypox skin images dataset;monkeypox skin images dataset (msid)
+mul-tidimensional data;multi-dimensional data
+multi-class skin lesion classification;multi-class skin lesions classification
+multiclass-support vector machine;multi-class support vector machine
+multilayer perception;multi-layer perception
+multilevel fusion;multi-level fusion
+multimodal data fusion;multi-modal data fusion
+multimodal feature fusion;multi-modal feature fusion
+multimodal medical imaging;multi-modal medical imaging
+multimodal models;multi-modal models
+multimodalities;multi modalities
+multiscale-pooling;multi-scale pooling
+multitask;multi-task
+multiview learning;multi-view learning
+munro's microabscess;munro’s microabscess
+navie bayes;navie bayes(nb)
+near field communication;near field communication (nfc)
+neuron;neurons
+noisy label;noisy labels
+non invasive diagnostics;non-invasive diagnostics
+noninvasive control;non invasive control
+object detector;object detectors
+one class classification;one-class classification
+one hot encoding;one-hot encoding
+one shot learning;one-shot learning
+openset;open-set
+partial differential equation;partial differential equations
+pretrained data;pre-trained data
+principal curvature;principal curvatures
+probabilistic neural network;probabilistic neural networks
+pulse-coupled neural network;pulse‐coupled neural network
+quantum neural network;quantum neural networks
+quaternion;quaternions
+rash stage;rash stages
+realtime diagnostics;real-time diagnostics
+region proposal network;region proposal networks
+residual unet;residual u-net
+residual unit;residual units
+resnet model;resnet models
+rexnet 150;rexnet-150
+rheumatoid arthritis;rheumatoid arthritis (ra)
+ringworm;ringworm (tinea-corporis)
+scale invariant feature transform;scale-invariant feature transform
+seborrheic dermatitis;seborrheic dermatitis (seborrhea)
+selective kernel;selective kernels
+semantics and detail infusion;semantics and detail infusion (sdi)
+senet;senet.
+sensor;sensors
+sequence modeling;sequence modelling
+sine cosine algorithm;sine cosine algorithm (sca)
+single nucleotide polymorphism;single-nucleotide polymorphism
+skin condition classification;skin conditions classification
+skin neoplasm;skin neoplasms
+small dataset;small datasets
+smote tomek;smote-tomek
+spatial interaction;spatial interactions
+stacked sparse autoencoder;stacked sparse autoencoders
+standard deviation;standard deviation (sd)
+stratified k-fold cross validation;stratified k-fold cross-validation
+streak;streaks
+stylegan;stylegans
+superpixel segmentation;super pixel segmentation
+symptom-based diagnosis;symptoms-based diagnosis
+synthetic minority oversampling technique(smote);synthetic minority oversampling technique (smote)
+tasmanian devil optimization algorithm;tasmanian devil optimization (tdo) algorithm
+textural feature;textural features
+type of melanoma;types of melanoma
+ugly duckling sign;ugly-duckling sign
+uncertainty map;uncertainty maps
+visual explanation;visual explanations
+vit-b32;vit-b32)
+watershed algorithm;watershed-algorithm
+wavelet transformation;wavelet transformations
+webpage;web page
+website;websites
+weiner filter;weiner filter (wf)
+wound image;wound images
+wrinkles);wrinkles
+wrinklesegmentation;wrinkle segmentation
+xceptionnet;xception net

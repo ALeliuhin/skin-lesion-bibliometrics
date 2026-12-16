@@ -1,0 +1,39 @@
+{
+  "reference_normalization": [
+    {
+      "method": "first-author surname + year + first six title words",
+      "unique_refs_before": 178907,
+      "unique_refs_after": 111552,
+      "parsed_share": 0.891,
+      "keys_with_variants": 18114
+    }
+  ],
+  "cocitation": [
+    {
+      "n_items": 300,
+      "plot_nodes": 50,
+      "normalize": {},
+      "cluster": "walktrap",
+      "community.repulsion": 0.1,
+      "type": "fruchterman"
+    }
+  ],
+  "historiograph": [
+    {
+      "min.citations": 5,
+      "nodes": 25
+    }
+  ],
+  "coupling": [
+    {
+      "analysis": "documents",
+      "field": "CR",
+      "n": 500,
+      "impact.measure": "local",
+      "minfreq": 5,
+      "cluster": "walktrap",
+      "label.term": "DE",
+      "community.repulsion": 0
+    }
+  ]
+}

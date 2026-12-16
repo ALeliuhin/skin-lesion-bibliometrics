@@ -1,0 +1,3 @@
+group,freq,centrality,impact,label,n_docs
+1,164,0.20182934214479073,4.50202290467361,skin lesion segmentation; image segmentation; segmentation; convolutional neural network,164
+2,336,0.1991071068102807,5.182949676390732,convolutional neural network; dermoscopy; transfer learning; ensemble learning,336

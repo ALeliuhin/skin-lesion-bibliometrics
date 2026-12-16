@@ -1,0 +1,52 @@
+{
+  "cooccurrence": [
+    {
+      "field": "DE",
+      "n": 50,
+      "normalize": "association",
+      "cluster": "walktrap",
+      "community.repulsion": 0.1,
+      "remove.isolates": true,
+      "edges.min": 2
+    }
+  ],
+  "thematic_map": [
+    {
+      "field": "DE",
+      "n": 300,
+      "minfreq": 10,
+      "cluster": "louvain",
+      "n.labels": 3,
+      "ngrams": 1,
+      "seed": 1234
+    }
+  ],
+  "thematic_evolution": [
+    {
+      "field": "DE",
+      "years": [2019, 2022],
+      "n": 300,
+      "minFreq": 3,
+      "cluster": "louvain",
+      "periods": ["2017-2019", "2020-2022", "2023-2025"],
+      "note": "walktrap collapses 2023-2025 into 2 themes at this n; louvain chosen after a documented grid"
+    }
+  ],
+  "factorial": [
+    {
+      "field": "DE",
+      "method": "MCA",
+      "minDegree": 15,
+      "clust": "auto",
+      "k.max": 6
+    }
+  ],
+  "trend_topics": [
+    {
+      "field": "DE",
+      "timespan": [2017, 2025],
+      "min.freq": 5,
+      "n.items": 3
+    }
+  ]
+}

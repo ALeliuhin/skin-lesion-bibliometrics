@@ -1,0 +1,16 @@
+item,freq,year_q1,year_med,year_q3
+skin disorder,6,2018,2018,2021
+lesion,9,2018,2019,2024
+big data,5,2021,2021,2022
+mhealth,14,2019,2022,2024
+smartphone,12,2019,2022,2024
+telemedicine,12,2020,2022,2025
+mobile application,49,2020,2023,2025
+support vector machine,29,2020,2023,2025
+healthcare,17,2021,2023,2024
+convolutional neural network,395,2023,2024,2025
+transfer learning,164,2023,2024,2025
+mobilenet,158,2023,2024,2025
+resnet,61,2024,2025,2025
+attention mechanism,57,2024,2025,2025
+efficientnet,52,2024,2025,2025
