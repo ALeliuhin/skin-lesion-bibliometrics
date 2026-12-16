@@ -88,21 +88,21 @@
     "href": "graphical-abstract.html",
     "title": "Graphical abstract",
     "section": "",
-    "text": "Graphical abstract of the study\nDownload: PDF, SVG, PNG. Made in TikZ (source) with icons from Font Awesome Free."
+    "text": "Graphical abstract of the study\nDownload: PDF, SVG, PNG. Made in TikZ (source)."
   },
   {
     "objectID": "graphical-abstract.html#highlights",
     "href": "graphical-abstract.html#highlights",
     "title": "Graphical abstract",
     "section": "Highlights",
-    "text": "Highlights\n\nI mapped 7,650 papers about skin lesion analysis, published from 2017 to 2025.\nPhones are a side topic: 324 keyword uses, while neural networks have 4,812.\nPeople write about models more than apps: 429 keyword uses for MobileNet and similar networks, 95 for mobile apps.\nNone of the 40 top mobile papers focuses on unsure answers or unusual photos.\nStill missing: a small model in a complete app that can say “I’m not sure”."
+    "text": "Highlights\n\nI mapped 7,650 papers about skin lesion analysis, published from 2017 to 2025.\nPhones are a side topic: 324 keyword uses, while neural networks have 4,812.\nModels come before apps: 429 keyword uses for MobileNet & co., 95 for mobile apps.\nMobile work is taking off: 26 papers in 2017, 592 in 2025.\nIts share of skin lesion papers grew from 15% to 26% in the same years."
   },
   {
     "objectID": "graphical-abstract.html#abstract",
     "href": "graphical-abstract.html#abstract",
     "title": "Graphical abstract",
     "section": "Abstract",
-    "text": "Abstract\nAI can recognize skin lesions well when the photos are good. On a phone it also has to be small, keep photos private and admit when it is not sure. I wanted to know how far research has come with this. I searched Scopus for papers from 2017 to 2025 and found 9,541. After cleaning, 7,650 were really about skin lesions, and 1,492 of those mention mobile, edge or small models. I then mapped their keywords, citations and collaborations with bibliometrix.\nPhones are still a side topic. The theme with mobile apps, federated learning and distillation has 324 keyword uses, while neural networks have 4,812. Even in the mobile papers, people write about models more than apps: the MobileNet theme, which includes other standard networks, has 429 keyword uses and the mobile app theme has 95. Safety is left to other papers. None of the 40 top-ranked mobile papers focuses on uncertainty or on photos unlike the training data. What is still missing is a small model in a complete app that can say “I’m not sure”."
+    "text": "Abstract\nAI can recognize skin lesions well when the photos are good. On a phone it also has to be small and fast, and keep photos private. I wanted to know how far research has come with this. I searched Scopus for papers from 2017 to 2025 and found 9,541. After cleaning, 7,650 were really about skin lesions, and 1,492 of those mention mobile, edge or small models. I then mapped their keywords, citations and collaborations with bibliometrix.\nPhones are a side topic. The theme with mobile apps, federated learning and distillation has 324 keyword uses, while neural networks have 4,812. Even in the mobile papers, models come before apps: the MobileNet theme, which includes other standard networks, has 429 keyword uses and the mobile app theme has 95. But mobile work is taking off. It grew from 26 papers in 2017 to 592 in 2025, and from 15% to 26% of all skin lesion papers."
   },
   {
     "objectID": "methodology.html",
