@@ -4,8 +4,6 @@ data/raw/*
 results/cache/
 *.RData
 *.rds
-results/curation/spot-check-primary.csv
-results/curation/spot-check-r5v2.csv
 results/synthesis/*/*-documents.csv
 results/synthesis/*/reference-*.csv
 results/openalex/responses.jsonl

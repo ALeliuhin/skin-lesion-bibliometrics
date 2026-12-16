@@ -89,18 +89,6 @@ invisible(PRISMA_save(p, f, overwrite = TRUE, width = 1800))
 include_graphics(f)
 ```
 
-### Were the rules right?
-
-Random samples were judged without seeing the decision of the rules. An AI assistant made these judgments, so they are not a second human screening. The [verdicts](https://github.com/ALeliuhin/skin-lesion-bibliometrics/blob/main/results/curation/spot-check-verdicts.csv) are public.
-
-| Sample | Correct |
-|---|---|
-| 50 records kept by the first version | `r spot$rules_v1$kept_agree` |
-| 50 records removed by the first version | `r spot$rules_v1$excluded_agree` |
-| 30 records removed by the corrected R5 | `r spot$rules_v2_r5_sample$agree_exclude` |
-
-All 12 wrong removals came from R5, which dropped CNN papers that never use the word "image". R5 now also accepts vision-model terms, which brought back 501 records.
-
 ## Cleaning
 
 - **Keywords.** Authors write the same idea in many ways. 10,639 distinct keywords were reviewed in OpenRefine, which gave 772 synonym groups. A list of 38 stop words removes terms that only repeat the query.

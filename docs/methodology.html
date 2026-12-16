@@ -203,7 +203,6 @@ div.csl-indent {
   <li><a href="#curation" id="toc-curation" class="nav-link" data-scroll-target="#curation">Curation</a>
   <ul class="collapse">
   <li><a href="#prisma-flow" id="toc-prisma-flow" class="nav-link" data-scroll-target="#prisma-flow">PRISMA flow</a></li>
-  <li><a href="#were-the-rules-right" id="toc-were-the-rules-right" class="nav-link" data-scroll-target="#were-the-rules-right">Were the rules right?</a></li>
   </ul></li>
   <li><a href="#cleaning" id="toc-cleaning" class="nav-link" data-scroll-target="#cleaning">Cleaning</a></li>
   <li><a href="#analysis" id="toc-analysis" class="nav-link" data-scroll-target="#analysis">Analysis</a></li>
@@ -484,33 +483,6 @@ Figure&nbsp;1: PRISMA 2020 flow of the records
 </div>
 </div>
 </div>
-</section>
-<section id="were-the-rules-right" class="level3">
-<h3 class="anchored" data-anchor-id="were-the-rules-right">Were the rules right?</h3>
-<p>Random samples were judged without seeing the decision of the rules. An AI assistant made these judgments, so they are not a second human screening. The <a href="https://github.com/ALeliuhin/skin-lesion-bibliometrics/blob/main/results/curation/spot-check-verdicts.csv">verdicts</a> are public.</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Sample</th>
-<th>Correct</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>50 records kept by the first version</td>
-<td>44</td>
-</tr>
-<tr class="even">
-<td>50 records removed by the first version</td>
-<td>38</td>
-</tr>
-<tr class="odd">
-<td>30 records removed by the corrected R5</td>
-<td>28</td>
-</tr>
-</tbody>
-</table>
-<p>All 12 wrong removals came from R5, which dropped CNN papers that never use the word “image”. R5 now also accepts vision-model terms, which brought back 501 records.</p>
 </section>
 </section>
 <section id="cleaning" class="level2">

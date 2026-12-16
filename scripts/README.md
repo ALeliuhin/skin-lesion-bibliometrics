@@ -52,7 +52,7 @@ Each R step runs through `run_capped.sh`, which limits memory (8 GB in `run_all.
 - **Writes:** `figures/`
 
 ## Reproducibility notes
-- Seeds are fixed: 42 for the samples, 1234 for layouts and clustering.
+- The seed is fixed (1234) for layouts and clustering.
 - R package versions are in `renv.lock`, Python packages in `requirements.txt`.
 - OpenAlex is updated continuously, so step 7 gives slightly different counts on another day.
 

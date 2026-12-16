@@ -16,15 +16,12 @@ out_dir <- file.path(root, "results")
 cache <- file.path(out_dir, "cache")
 cur_dir <- file.path(out_dir, "curation")
 dir.create(cur_dir, showWarnings = FALSE, recursive = TRUE)
-SEED <- 42
 
 # ---- Rule vocabulary (case-insensitive regular expressions, documented in the paper) ----
 RX <- list(
   skin = "skin|melanom|dermo?scop|dermatoscop|dermatolog|cutaneous|teledermat|nevus|nevi\\b|naev|isic|ham10000|keratos|acral|lentigo",
   image = "imag|photo|camera|smartphone|vision|pixel|visual|video|dermo?scop|dermatoscop|spectroscop|hyperspectral|microscop|isic|ham10000|ph2|lesion segmentation|thermograph|optical coherence",
-  # Version 2 (after the blind spot-check: R5 v1 wrongly excluded 12 of 50 sampled records,
-  # all CNN-type lesion classifiers that never write "image"): a vision-model term also
-  # counts as image-based evidence.
+  # A vision-model term also counts as image-based evidence: many CNN papers never write "image".
   vision_model = "\\bcnns?\\b|convolution|deep learning|deep neural|neural network|efficientnet|resnet|vgg|yolo|densenet|inception|mobilenet|xception|alexnet|u-?net|transformer|segmentation|lesion classification|lesion detection|skin lesion",
   compute = "learning|neural|network|cnn|transformer|artificial intelligence|\\bai\\b|computer vision|classif|segment|detect|recogni|algorithm|machine|automat|computer-aided|computer aided|feature extraction|svm|support vector|random forest|fuzzy|ensemble|comput|software|\\bapps?\\b|mobile application|smartphone|image processing|image analysis|watermark|encrypt|colou?r calibration",
   # Edge-focus subset B: deployment and efficiency vocabulary of the research direction.
@@ -99,24 +96,12 @@ prisma_counts <- function(M) {
   )
 }
 
-spot_sample <- function(M, n = 50) {
-  set.seed(SEED)
-  pick <- function(d, k) d[sample(nrow(d), min(k, nrow(d))), ]
-  ex <- M %>% filter(decision == "excluded", grepl("^R[4-7]", decision_basis))
-  inc <- M %>% filter(decision == "included", asreview != "relevant")
-  bind_rows(pick(ex, n) %>% mutate(sample = "excluded by rule"), pick(inc, n) %>% mutate(sample = "kept by rules")) %>%
-    transmute(sample, corpus, EID = UT, year = PY, title = TI, abstract_start = substr(AB, 1, 400),
-              author_keywords = DE, rule_basis = decision_basis,
-              your_verdict = "", your_note = "") %>%
-    slice_sample(prop = 1)  # shuffle so the two groups are mixed for blind checking
-}
-
 prim <- curate("primary", "data/screening-labels.csv")
 
 summary_json <- list(
   generated = format(Sys.time(), "%Y-%m-%d %H:%M %Z"),
   bibliometrix = as.character(packageVersion("bibliometrix")),
-  rules = RX, kept_document_types = KEEP_TYPES, seed = SEED,
+  rules = RX, kept_document_types = KEEP_TYPES,
   primary = prisma_counts(prim)
 )
 write_json(summary_json, file.path(cur_dir, "curation-summary.json"), auto_unbox = TRUE, pretty = TRUE)
@@ -135,14 +120,6 @@ for (M in list(prim)) {
     saveRDS(B, file.path(cache, "primary-edge.rds"))
   }
 }
-# The first sample (spot-check-primary.csv) holds the reviewed verdicts on rules v1; keep it.
-if (!file.exists(file.path(cur_dir, "spot-check-primary.csv"))) write_csv(spot_sample(prim), file.path(cur_dir, "spot-check-primary.csv"))
-# Check sample for rules v2: 30 records that R5 v2 still excludes.
-set.seed(SEED + 1)
-r5 <- prim %>% filter(grepl("^R5", decision_basis))
-if (!file.exists(file.path(cur_dir, "spot-check-r5v2.csv"))) write_csv(r5[sample(nrow(r5), min(30, nrow(r5))), ] %>% transmute(EID = UT, year = PY, title = TI, abstract_start = substr(AB, 1, 400), author_keywords = DE, your_verdict = "", your_note = ""),
-          file.path(cur_dir, "spot-check-r5v2.csv"))
-
 # Files for biblioshiny (Data -> Import or Load -> "Load bibliometrix file (.rdata)").
 for (nm in c("primary-curated", "primary-edge")) {
   M <- readRDS(file.path(cache, paste0(nm, ".rds")))

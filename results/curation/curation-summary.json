@@ -13,7 +13,6 @@
     "CONFERENCE PAPER",
     "REVIEW"
   ],
-  "seed": 42,
   "primary": {
     "identified": 9541,
     "excluded_by_basis": {
