@@ -19,6 +19,8 @@ Deep learning can classify skin lesions well on curated images. A phone app also
 
 We curated `r n(cur$identified)` records into **`r n(cur$included)` papers** on skin lesion analysis (corpus A). Of these, **`r n(cur$edge_focus)`** mention mobile, edge or efficient models (corpus B).
 
+[![Graphical abstract, with highlights on its own page](graphical-abstract/graphical-abstract.png){fig-alt="Graphical abstract. The full text is on the graphical abstract page."}](graphical-abstract.qmd)
+
 ## Main findings
 
 1. **Deployment is a side topic.** Federated learning, mobile apps and knowledge distillation form a small niche theme with `r f(A, "federated learning")` keyword uses. The main theme, convolutional networks, has `r n(f(A, "convolutional neural network"))`.

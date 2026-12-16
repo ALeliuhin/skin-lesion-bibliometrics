@@ -4,6 +4,8 @@ Replication material for a bibliometric study of 7,650 Scopus papers (2017-2025)
 
 **Website:** https://aleliuhin.github.io/skin-lesion-bibliometrics/
 
+![Graphical abstract](graphical-abstract/graphical-abstract.png)
+
 ## Content
 
 | Folder | Content |
@@ -12,6 +14,7 @@ Replication material for a bibliometric study of 7,650 Scopus papers (2017-2025)
 | `scripts/` | R and Python scripts, [described step by step](scripts/README.md) |
 | `results/` | Output tables and parameters |
 | `figures/` | Generated figures |
+| `graphical-abstract/` | Graphical abstract: TikZ source, PDF, SVG, PNG |
 | `*.qmd` | Source of the Quarto website, built into `docs/` |
 
 ## Reproduce

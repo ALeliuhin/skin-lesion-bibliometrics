@@ -84,6 +84,27 @@
     "text": "Research questions\n\n\n\n\nQuestion\nAnswer\n\n\n\n\nRQ1\nWhich themes structure the field, and where does deployment sit?\nThemes\n\n\nRQ2\nHow did the themes change over time?\nEvolution\n\n\nRQ3\nWhich works form the intellectual base?\nFoundations\n\n\nRQ4\nWhich research fronts are active, and what should be read next?\nFronts, reading list\n\n\nRQ5\nHow do countries collaborate?\nCollaboration\n\n\n\nThese maps show where research attention goes. They do not show whether a method is accurate or safe."
   },
   {
+    "objectID": "graphical-abstract.html",
+    "href": "graphical-abstract.html",
+    "title": "Graphical abstract",
+    "section": "",
+    "text": "Graphical abstract of the study\nDownload: PDF, SVG, PNG. The TikZ source is in the repository, and all icons were drawn for this figure."
+  },
+  {
+    "objectID": "graphical-abstract.html#highlights",
+    "href": "graphical-abstract.html#highlights",
+    "title": "Graphical abstract",
+    "section": "Highlights",
+    "text": "Highlights\n\nWe mapped 7,650 Scopus papers on skin lesion analysis published from 2017 to 2025.\nDeployment is a niche theme: 324 keyword uses, against 4,812 for neural networks.\nModels get more attention than apps: 429 keyword uses, against 95 for mobile applications.\nNone of the 40 top-ranked deployment papers focuses on uncertainty or unfamiliar images.\nThe open gap is a small model inside a complete app that can say “I am not sure”."
+  },
+  {
+    "objectID": "graphical-abstract.html#abstract",
+    "href": "graphical-abstract.html#abstract",
+    "title": "Graphical abstract",
+    "section": "Abstract",
+    "text": "Abstract\nDeep learning classifies skin lesions well on curated images, but a phone app must also be small, private and honest about uncertainty. We asked where this deployment work stands in the literature. A Scopus search returned 9,541 records from 2017 to 2025. Documented rules and manual labels reduced them to 7,650 papers on skin lesion analysis, of which 1,492 mention mobile, edge or efficient models. We mapped their keywords, citations and collaborations with bibliometrix.\nDeployment stays a side topic: the theme with mobile apps, federated learning and distillation has 324 keyword uses, against 4,812 for neural networks. Among the deployment papers, models get more attention than apps: the MobileNet theme has 429 keyword uses and the mobile application theme has 95. Safety is studied apart from deployment: none of the 40 top-ranked deployment papers focuses on uncertainty or unfamiliar images. The open gap is a small model inside a complete app that can say when it is not sure."
+  },
+  {
     "objectID": "methodology.html",
     "href": "methodology.html",
     "title": "Methodology",

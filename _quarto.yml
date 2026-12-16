@@ -4,7 +4,9 @@ project:
   render:
     - "*.qmd"
   resources:
-    - "!scripts/**"
+    - graphical-abstract/graphical-abstract.pdf
+    - graphical-abstract/graphical-abstract.svg
+    - graphical-abstract/graphical-abstract.png
 
 website:
   title: "Mobile AI for skin lesions"
@@ -14,6 +16,7 @@ website:
   navbar:
     left:
       - {href: index.qmd, text: Findings}
+      - {href: graphical-abstract.qmd, text: Graphical abstract}
       - {href: methodology.qmd, text: Methodology}
       - {href: results.qmd, text: Results}
       - {href: reading-list.qmd, text: Reading list}

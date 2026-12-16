@@ -49,6 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-d8010f14d4fa67a43ba0f3de5c6e6cf3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -99,6 +102,10 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link active" href="./index.html" aria-current="page"> 
 <span class="menu-text">Findings</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./graphical-abstract.html"> 
+<span class="menu-text">Graphical abstract</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./methodology.html"> 
@@ -182,6 +189,12 @@ ul.task-list li input[type="checkbox"] {
 
 <p>Deep learning can classify skin lesions well on curated images. A phone app also has to be small, fast, private and honest about uncertainty. This study maps the Scopus literature from 2017 to 2025 to see where that deployment work stands.</p>
 <p>We curated 9,541 records into <strong>7,650 papers</strong> on skin lesion analysis (corpus A). Of these, <strong>1,492</strong> mention mobile, edge or efficient models (corpus B).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="graphical-abstract/graphical-abstract.png" class="img-fluid figure-img" alt="Graphical abstract. The full text is on the graphical abstract page."></p>
+<figcaption>Graphical abstract, with highlights on its own page</figcaption>
+</figure>
+</div>
 <section id="main-findings" class="level2">
 <h2 class="anchored" data-anchor-id="main-findings">Main findings</h2>
 <ol type="1">
@@ -727,6 +740,38 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
