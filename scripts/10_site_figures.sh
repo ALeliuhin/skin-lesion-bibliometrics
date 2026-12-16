@@ -11,7 +11,7 @@ for f in figures/primary-*-{strategic,evolution,coupling,rpys}.tex; do
 \\usepackage{pgfplots}\\pgfplotsset{compat=1.18}
 \\usetikzlibrary{arrows.meta,positioning}
 \\definecolor{DiagramInk}{HTML}{162B40}\\definecolor{DiagramAccent}{HTML}{087F8C}\\definecolor{DiagramFill}{HTML}{EEF6F7}
-\\setlength{\\linewidth}{12cm}\\setlength{\\columnwidth}{12cm}\\setlength{\\textwidth}{18cm}
+\\setlength{\\linewidth}{8.2cm}\\setlength{\\columnwidth}{8.2cm}\\setlength{\\textwidth}{18cm}
 \\begin{document}\\sffamily
 \\input{$PWD/$f}
 \\end{document}

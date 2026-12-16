@@ -70,7 +70,7 @@ The MobileNet papers sit with the general networks. No separate group of deploym
 
 ![Cited references by publication year](figures/site/primary-curated-rpys.png){#fig-rpys width=80% fig-alt="Curve of cited references by publication year, with the largest peak in 2015 to 2018."}
 
-The strongest years are 2015 to 2018, when the main datasets and networks were published.
+Compared with the years around them, 2015 to 2018 stand out. This is when the main datasets and networks were published.
 
 ![Citation paths between the 25 most cited papers inside corpus A](figures/site/primary-curated-historiograph.png){#fig-hist fig-alt="Direct citation network arranged by year, starting in 2017."}
 
