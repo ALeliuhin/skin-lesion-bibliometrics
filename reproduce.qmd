@@ -1,0 +1,66 @@
+---
+title: "Reproduce the study"
+---
+
+```{r}
+#| include: false
+source("_common.R")
+```
+
+## What you need
+
+- R 4.6 and Python 3.12
+- about 8 GB of free memory
+- access to Scopus for the raw records, which cannot be shared
+
+The website alone needs only R and Quarto, because all aggregated results are in the [repository](https://github.com/ALeliuhin/skin-lesion-bibliometrics).
+
+## Steps
+
+```bash
+git clone https://github.com/ALeliuhin/skin-lesion-bibliometrics
+cd skin-lesion-bibliometrics
+
+# 1. R packages at the recorded versions
+Rscript -e 'install.packages("renv"); renv::restore()'
+
+# 2. Python environment
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+
+# 3. Run the query in Scopus and save the export as data/raw/scopus-primary.csv
+
+# 4. Run the analysis
+bash scripts/run_all.sh
+
+# 5. Build this website
+bash scripts/10_site_figures.sh
+quarto render
+```
+
+The [data guide](https://github.com/ALeliuhin/skin-lesion-bibliometrics/blob/main/data/README.md) explains the export. The [script guide](https://github.com/ALeliuhin/skin-lesion-bibliometrics/blob/main/scripts/README.md) explains each script.
+
+## Check your numbers
+
+Scopus keeps changing, so a new export will differ a little. These are the values of our run.
+
+```{r}
+#| echo: false
+tibble(Value = c("Scopus results", "Corpus A", "Corpus B", "Synonym groups", "Records found in OpenAlex"),
+       Expected = c(cur$identified, cur$included, cur$edge_focus, length(readLines("results/thesaurus/synonyms.txt")), oa$matched)) |>
+  kable(format.args = list(big.mark = ","))
+```
+
+```{r}
+#| echo: false
+tibble(Year = names(cur$included_years), `Papers in corpus A` = unlist(cur$included_years)) |> kable(format.args = list(big.mark = ","))
+```
+
+## Versions
+
+```{r}
+#| echo: false
+lock <- fromJSON("renv.lock")
+p <- c("bibliometrix", "igraph", "dplyr", "ggplot2", "knitr", "PRISMA2020")
+tibble(Software = c("R", p, "OpenRefine", "Quarto"), Version = c(lock$R$Version, sapply(p, \(x) lock$Packages[[x]]$Version), "3.10.1", "1.11.9")) |> kable()
+```

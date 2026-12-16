@@ -1,0 +1,108 @@
+---
+title: "Results"
+---
+
+```{r}
+#| include: false
+source("_common.R")
+theme_tbl <- function(corpus) {
+  d <- syn(corpus, "thematic-map-clusters.csv"); mc <- mean(d$rcentrality); md <- mean(d$rdensity)
+  d |> transmute(Theme = name, `Keyword uses` = freq,
+    Position = case_when(rcentrality == mc | rdensity == md ~ "On the mean line", rcentrality >= mc & rdensity >= md ~ "Motor: central and developed", rcentrality >= mc ~ "Basic: central, less developed",
+                         rdensity >= md ~ "Niche: developed, but peripheral", TRUE ~ "Emerging or declining")) |> arrange(desc(`Keyword uses`))
+}
+```
+
+## RQ1: Where does deployment sit? {#rq1}
+
+A thematic map places each theme by two measures. *Centrality* (left to right) is how strongly it connects to other themes. *Density* (bottom to top) is how well developed it is inside.
+
+![Thematic map of corpus A](figures/site/primary-curated-strategic.png){#fig-tm-a width=80% fig-alt="Strategic diagram of six themes in corpus A. Federated learning is at the top left, the niche area."}
+
+```{r}
+#| label: tbl-tm-a
+#| tbl-cap: "Themes of corpus A"
+theme_tbl("primary-curated") |> kable(format.args = list(big.mark = ","))
+```
+
+The *federated learning* theme also holds mobile application, early detection and knowledge distillation. It is well developed, but it has weak links to the rest of the field.
+
+![Thematic map of corpus B, the edge-focus papers](figures/site/primary-edge-strategic.png){#fig-tm-b width=80% fig-alt="Strategic diagram of seven themes in corpus B. Mobile application is the least central theme."}
+
+```{r}
+#| label: tbl-tm-b
+#| tbl-cap: "Themes of corpus B"
+theme_tbl("primary-edge") |> kable()
+```
+
+Even among deployment papers, *mobile application* is the least central theme. MobileNet is studied as a network to compare, not as part of an app.
+
+The factorial map gives a second view that does not depend on the clusters above. It separates network architectures, segmentation, and everything else.
+
+![Factorial map of frequent keywords, corpus A](figures/site/primary-curated-factorial-terms.png){#fig-mca width=80% fig-alt="Factorial map with three groups of keywords: architectures, segmentation, and classification with applications."}
+
+## RQ2: How did the themes change? {#rq2}
+
+![Theme evolution in corpus A](figures/site/primary-curated-evolution.png){#fig-te-a fig-alt="Flow diagram of themes over three periods in corpus A."}
+
+- **2017-2019:** dermoscopy with hand-made features and support vector machines, next to early CNNs.
+- **2020-2022:** CNNs become the largest theme. Explainable AI and generative networks appear.
+- **2023-2025:** vision transformers, data augmentation, YOLO and federated learning become themes.
+
+![Theme evolution in corpus B](figures/site/primary-edge-evolution.png){#fig-te-b fig-alt="Flow diagram of themes over three periods in corpus B."}
+
+In corpus B, mobile application is a theme of its own at first and is later absorbed by CNN. MobileNet, edge computing and federated learning grow. The focus moved from apps to models.
+
+## RQ3: What does the field build on? {#rq3}
+
+```{r}
+#| label: tbl-refs
+#| tbl-cap: "The ten references cited by most papers of corpus A"
+syn("primary-curated", "most-local-cited-references.csv") |> slice_head(n = 10) |>
+  transmute(Reference = tools::toTitleCase(tolower(reference)), `Citing papers` = local_citations) |> kable(format.args = list(big.mark = ","))
+```
+
+The base consists of public datasets (HAM10000, ISIC), general networks (ResNet, U-Net) and a landmark dermatology study [@esteva2017dermatologist].
+
+![Co-citation network of the 50 most cited references](figures/site/primary-curated-cocitation-net.png){#fig-cocit width=90% fig-alt="Network of references that are cited together, in four communities."}
+
+The MobileNet papers sit with the general networks. No separate group of deployment literature appears.
+
+![Cited references by publication year](figures/site/primary-curated-rpys.png){#fig-rpys width=80% fig-alt="Curve of cited references by publication year, with the largest peak in 2015 to 2018."}
+
+The strongest years are 2015 to 2018, when the main datasets and networks were published.
+
+![Citation paths between the 25 most cited papers inside corpus A](figures/site/primary-curated-historiograph.png){#fig-hist fig-alt="Direct citation network arranged by year, starting in 2017."}
+
+## RQ4: Which fronts are active? {#rq4}
+
+Papers that cite the same sources form a research front. Corpus B has three.
+
+![Research fronts of corpus B](figures/site/primary-edge-coupling.png){#fig-fronts width=80% fig-alt="Map of three research fronts by centrality and impact."}
+
+```{r}
+#| label: tbl-fronts
+#| tbl-cap: "Research fronts of corpus B"
+syn("primary-edge", "coupling-clusters-labeled.csv") |>
+  transmute(Front = paste0("F", group), Papers = n_docs, `Typical keywords` = gsub(";", ",", label), Impact = round(impact, 2)) |> kable()
+```
+
+F1 is lightweight segmentation, F2 is transferred and compressed classifiers, and F3 is applications built on MobileNet. F3 has few papers but the highest impact. The [reading list](reading-list.qmd) comes from this analysis.
+
+## RQ5: Who works together? {#rq5}
+
+```{r}
+#| label: tbl-countries
+#| tbl-cap: "The ten countries with most papers in corpus A. A paper counts once for each of its countries."
+syn("primary-curated", "country-production.csv") |> slice_head(n = 10) |>
+  transmute(Country = country(country), Papers = documents, `International papers (%)` = round(100 * multi_country_share, 1)) |> kable(format.args = list(big.mark = ","))
+```
+
+![Country collaboration network](figures/site/primary-curated-country-net.png){#fig-countries width=90% fig-alt="Network of 30 countries linked by joint papers."}
+
+```{r}
+#| label: tbl-pairs
+#| tbl-cap: "Strongest country pairs"
+syn("primary-curated", "country-pairs.csv") |> slice_head(n = 5) |>
+  transmute(Pair = paste(country(V1), "and", country(V2)), `Joint papers` = co_documents) |> kable()
+```

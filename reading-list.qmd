@@ -1,0 +1,37 @@
+---
+title: "Reading list"
+---
+
+```{r}
+#| include: false
+source("_common.R")
+fs <- read_csv("results/reading-list/final-selection.csv", show_col_types = FALSE)
+title_case <- function(x) {
+  x <- tools::toTitleCase(tolower(x)); substr(x, 1, 1) <- toupper(substr(x, 1, 1))
+  fix <- c("Mobilenet" = "MobileNet", "Lstm" = "LSTM", "Ssd-Kd: a" = "SSD-KD: A", "Skindistilvit" = "SkinDistilViT", "Efficientnet" = "EfficientNet",
+           "u-Net" = "U-Net", "Lb-Unet: a" = "LB-UNet: A", " Unet" = " UNet", "Cnn" = "CNN", "For skin" = "for Skin", "on-Device" = "On-Device")
+  for (k in names(fix)) x <- gsub(k, fix[[k]], x, fixed = TRUE)
+  x
+}
+show <- function(d) d |> transmute(`#` = no, Paper = sprintf("[%s](https://doi.org/%s)", title_case(title), DOI), Year = year, Citations = global_citations, `Why read it` = reason) |> kable()
+```
+
+Papers of corpus B were ranked by the mean percentile of four measures: citations inside the corpus, citations per year, position in their research front and position in their theme. Fifteen deployment papers were then chosen by hand from the 40 best candidates, so that they cover apps, small models, lesion localization and privacy.
+
+## Deployment
+
+```{r}
+#| echo: false
+show(filter(fs, group == "deployment-specific"))
+```
+
+## Safeguards
+
+None of the 40 candidates focuses on uncertainty or unfamiliar inputs. These five papers come from a separate keyword search of corpus A.
+
+```{r}
+#| echo: false
+show(filter(fs, group != "deployment-specific"))
+```
+
+Citations are Scopus counts from 11 November 2026.

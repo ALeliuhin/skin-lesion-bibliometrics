@@ -55,3 +55,6 @@ Each R step runs through `run_capped.sh`, which limits memory (8 GB in `run_all.
 - Seeds are fixed: 42 for the samples, 1234 for layouts and clustering.
 - R package versions are in `renv.lock`, Python packages in `requirements.txt`.
 - OpenAlex is updated continuously, so step 7 gives slightly different counts on another day.
+
+## 10. Website figures: `10_site_figures.sh`
+- **Does:** converts the PDF and TikZ figures to PNG for the website. It needs `xelatex` and `pdftocairo`, and is not part of `run_all.sh`.

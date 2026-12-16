@@ -1,0 +1,132 @@
+---
+title: "Methodology"
+---
+
+```{r}
+#| include: false
+source("_common.R")
+```
+
+The study follows five steps: search, curation, cleaning, analysis and source selection. Scripts do all of the work except the keyword review and the final choice of papers.
+
+## Search
+
+| | |
+|---|---|
+| Database | Scopus |
+| Retrieved on | 11 November 2026 |
+| Fields | Title, abstract, keywords |
+| Years | 2017 to 2025 |
+| Language | English |
+| Subject area | Computer Science |
+| Document types | Article, conference paper, review |
+| Results | `r n(cur$identified)`, all exported |
+
+The query joins two blocks with AND: skin lesion terms, and computing terms (learning methods, data, deployment, reliability, privacy). Terms were checked against the IEEE Taxonomy. The [origin of each term](https://github.com/ALeliuhin/skin-lesion-bibliometrics/blob/main/data/query/term-provenance.csv) is recorded.
+
+::: {.callout-note collapse="true"}
+## Full Scopus query
+
+```{r}
+#| echo: false
+#| results: asis
+cat("```\n", paste(readLines("data/query/scopus-primary.txt"), collapse = "\n"), "\n```\n", sep = "")
+```
+:::
+
+## Curation
+
+A broad query also returns unrelated records, such as gene expression studies. Six rules were applied in order, and each record counts only under the first rule that removed it. Manual ASReview labels override rules R4 to R6.
+
+```{r}
+#| label: tbl-rules
+#| tbl-cap: "Curation rules and the records they removed"
+tibble(
+  Rule = c("R1", "R2", "R3", "R4", "R5", "R6", "Manual", ""),
+  Criterion = c("Duplicate record", "Not an article, conference paper or review (retracted)", "Outside 2017-2025",
+    "No skin term", "No image term and no vision-model term", "No computational term", "Labeled irrelevant in ASReview", "**Corpus A**"),
+  Records = c(ex("^R1"), ex("^R2"), ex("^R3"), ex("^R4"), ex("^R5"), ex("^R6"), ex("^H"), cur$included)
+) |> kable(format.args = list(big.mark = ","))
+```
+
+**Corpus B** is the part of corpus A that mentions mobile, smartphone, edge, embedded, lightweight, quantization, pruning, distillation, federated or similar terms.
+
+### PRISMA flow
+
+The flow below uses the PRISMA 2020 template [@page2021prisma]. A bibliometric study works on records and not on full texts, so the full-text boxes of the template show the manual labels and the final corpora instead.
+
+```{r}
+#| label: fig-prisma
+#| fig-cap: "PRISMA 2020 flow of the records"
+#| out-width: 100%
+library(PRISMA2020)
+# PRISMA_save needs pandoc; use the copy that comes with Quarto when there is no other.
+if (!rmarkdown::pandoc_available()) invisible(rmarkdown::find_pandoc(dir = file.path(Sys.getenv("QUARTO_BIN_PATH"), "tools", R.version$arch)))
+if (rmarkdown::pandoc_available()) Sys.setenv(RSTUDIO_PANDOC = rmarkdown::find_pandoc()$dir)
+d <- read.csv(system.file("extdata", "PRISMA.csv", package = "PRISMA2020"))
+d$n <- as.character(d$n)
+put <- function(key, n, text = NULL) {
+  i <- which(d$data == key); d$n[i] <<- as.character(n)
+  if (!is.null(text)) d$boxtext[i] <<- text
+}
+formal <- ex("^R1") + ex("^R2") + ex("^R3"); rules <- ex("^R4") + ex("^R5") + ex("^R6")
+put("database_results", cur$identified, "Scopus")
+put("register_results", NA)
+put("duplicates", ex("^R1"))
+put("excluded_automatic", NA)
+put("excluded_other", ex("^R2"), "Retracted records")
+put("records_screened", cur$identified - formal, "Records screened by text rules")
+put("records_excluded", rules, "No skin, image or computational term")
+put("dbr_sought_reports", cur$identified - formal - rules, "Records checked against manual labels")
+put("dbr_notretrieved_reports", ex("^H"), "Labeled irrelevant")
+put("dbr_assessed", cur$included, "Corpus A: skin lesion analysis")
+put("dbr_excluded", paste0("No mobile or efficiency term, ", cur$included - cur$edge_focus), "Outside the edge focus")
+put("new_studies", cur$edge_focus, "Corpus B: edge focus")
+put("new_reports", NA)
+p <- PRISMA_flowdiagram(PRISMA_data(d), previous = FALSE, other = FALSE, fontsize = 10)
+f <- "figures/site/prisma.png"; dir.create("figures/site", FALSE, TRUE)
+invisible(PRISMA_save(p, f, overwrite = TRUE, width = 1800))
+include_graphics(f)
+```
+
+### Were the rules right?
+
+Random samples were judged without seeing the decision of the rules. An AI assistant made these judgments, so they are not a second human screening. The [verdicts](https://github.com/ALeliuhin/skin-lesion-bibliometrics/blob/main/results/curation/spot-check-verdicts.csv) are public.
+
+| Sample | Correct |
+|---|---|
+| 50 records kept by the first version | `r spot$rules_v1$kept_agree` |
+| 50 records removed by the first version | `r spot$rules_v1$excluded_agree` |
+| 30 records removed by the corrected R5 | `r spot$rules_v2_r5_sample$agree_exclude` |
+
+All 12 wrong removals came from R5, which dropped CNN papers that never use the word "image". R5 now also accepts vision-model terms, which brought back 501 records.
+
+## Cleaning
+
+- **Keywords.** Authors write the same idea in many ways. 10,639 distinct keywords were reviewed in OpenRefine, which gave 772 synonym groups. A list of 38 stop words removes terms that only repeat the query.
+- **References.** Spellings of the same cited work were merged by first author, year and first six title words. The matching built into bibliometrix was tested and rejected because it attached wrong references.
+- **External check.** OpenAlex knows `r round(100 * oa$coverage_of_doi_records, 1)`% of the DOIs in corpus A, and its citation counts rank papers almost like Scopus does (Spearman `r round(oa$citation_spearman, 2)`).
+
+## Analysis
+
+All maps use bibliometrix [@aria2017bibliometrix].
+
+| Analysis | Unit | Main settings | Question |
+|---|---|---|---|
+| Thematic map | Author keywords | 750 words (A), 300 (B), Louvain | RQ1 |
+| Factorial analysis | Author keywords | MCA, at least 60 uses | RQ1 |
+| Thematic evolution | Author keywords | Cuts at 2019 and 2022, Louvain | RQ2 |
+| Co-citation | Cited references | 50 most cited, association strength | RQ3 |
+| Reference years (RPYS) | Cited references | Five-year median | RQ3 |
+| Historiograph | Papers | 25 most cited inside the corpus | RQ3 |
+| Bibliographic coupling | Papers | Up to 500 papers, Walktrap | RQ4 |
+| Collaboration | Countries | All authors, full counting | RQ5 |
+
+Cluster results depend on the settings. Several algorithms and word counts were compared, and settings that gave a few giant clusters or many tiny ones were rejected.
+
+## Limitations
+
+- One database and one query.
+- The export had no index keywords, no correspondence address and no language field.
+- Recent papers have had little time to collect citations.
+- Keywords show what authors call their work, not what they did.

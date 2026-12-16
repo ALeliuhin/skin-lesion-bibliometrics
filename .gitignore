@@ -25,3 +25,6 @@ __pycache__/
 *.aux
 *.log
 *.quarto_ipynb
+
+/.quarto/
+**/*.quarto_ipynb

@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "*.qmd"
+  resources:
+    - "!scripts/**"
+
+website:
+  title: "Mobile AI for skin lesions"
+  description: "A bibliometric study of 7,650 papers on automated skin lesion analysis"
+  site-url: https://aleliuhin.github.io/skin-lesion-bibliometrics/
+  repo-url: https://github.com/ALeliuhin/skin-lesion-bibliometrics
+  navbar:
+    left:
+      - {href: index.qmd, text: Findings}
+      - {href: methodology.qmd, text: Methodology}
+      - {href: results.qmd, text: Results}
+      - {href: reading-list.qmd, text: Reading list}
+      - {href: reproduce.qmd, text: Reproduce}
+    right:
+      - {icon: github, href: https://github.com/ALeliuhin/skin-lesion-bibliometrics, aria-label: GitHub}
+  page-footer: "Artiom Leliuhin, West University of Timișoara, 2026"
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    toc: true
+    code-fold: true
+    code-summary: "Show code"
+    lightbox: true
+    fig-cap-location: bottom
+    tbl-cap-location: top
+
+bibliography: references.bib
+execute:
+  warning: false
+  message: false

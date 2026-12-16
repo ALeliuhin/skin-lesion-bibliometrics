@@ -1,0 +1,42 @@
+---
+title: "Mobile and edge AI for skin lesion analysis"
+subtitle: "What 7,650 papers say about putting skin lesion models on a phone"
+author: "Artiom Leliuhin"
+date: 2026-12-16
+---
+
+```{r}
+#| include: false
+source("_common.R")
+A <- syn("primary-curated", "thematic-map-clusters.csv"); B <- syn("primary-edge", "thematic-map-clusters.csv")
+f <- function(d, k) d$freq[d$name == k]
+ref <- syn("primary-curated", "most-local-cited-references.csv")
+cty <- syn("primary-curated", "country-production.csv")
+pc <- function(x) round(100 * cty$multi_country_share[cty$country == x])
+```
+
+Deep learning can classify skin lesions well on curated images. A phone app also has to be small, fast, private and honest about uncertainty. This study maps the Scopus literature from 2017 to 2025 to see where that deployment work stands.
+
+We curated `r n(cur$identified)` records into **`r n(cur$included)` papers** on skin lesion analysis (corpus A). Of these, **`r n(cur$edge_focus)`** mention mobile, edge or efficient models (corpus B).
+
+## Main findings
+
+1. **Deployment is a side topic.** Federated learning, mobile apps and knowledge distillation form a small niche theme with `r f(A, "federated learning")` keyword uses. The main theme, convolutional networks, has `r n(f(A, "convolutional neural network"))`.
+2. **Models get more attention than apps.** Inside corpus B, the MobileNet theme, which also holds other standard networks, has `r f(B, "mobilenet")` keyword uses and the mobile application theme has `r f(B, "mobile application")`.
+3. **There is no separate foundation for mobile work.** Mobile papers build on the same datasets and networks as everyone else. HAM10000 is cited by `r n(ref$local_citations[1])` papers of corpus A.
+4. **Safety is studied apart from deployment.** None of the 40 highest-ranked deployment papers focuses on uncertainty or unfamiliar inputs. Those papers had to be found with a separate search.
+5. **The largest producer works mostly alone.** India publishes the most, but only `r pc("INDIA")`% of its papers are international. For the USA it is `r pc("USA")`%.
+
+**The gap:** many papers propose a small model, but few connect it to a complete app with image quality checks and calibrated, cautious answers.
+
+## Research questions
+
+| | Question | Answer |
+|---|---|---|
+| RQ1 | Which themes structure the field, and where does deployment sit? | [Themes](results.qmd#rq1) |
+| RQ2 | How did the themes change over time? | [Evolution](results.qmd#rq2) |
+| RQ3 | Which works form the intellectual base? | [Foundations](results.qmd#rq3) |
+| RQ4 | Which research fronts are active, and what should be read next? | [Fronts](results.qmd#rq4), [reading list](reading-list.qmd) |
+| RQ5 | How do countries collaborate? | [Collaboration](results.qmd#rq5) |
+
+These maps show where research attention goes. They do not show whether a method is accurate or safe.
