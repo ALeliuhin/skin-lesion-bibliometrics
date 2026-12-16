@@ -1,0 +1,27 @@
+# Scopus records are licensed: raw export, caches and record-level text stay local
+data/raw/*
+!data/raw/.gitkeep
+results/cache/
+*.RData
+*.rds
+results/curation/spot-check-primary.csv
+results/curation/spot-check-r5v2.csv
+results/synthesis/*/*-documents.csv
+results/synthesis/*/reference-*.csv
+results/openalex/responses.jsonl
+results/openalex/works.csv
+results/reading-list/reading-list-candidates.csv
+figures/*-thematic-period*.pdf
+
+.venv/
+renv/
+.quarto/
+_site/
+*_files/
+*_cache/
+.Rproj.user/
+.Rhistory
+__pycache__/
+*.aux
+*.log
+*.quarto_ipynb

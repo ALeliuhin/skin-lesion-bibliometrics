@@ -1,0 +1,65 @@
+TITLE-ABS-KEY (
+  (
+    "skin lesion*" OR "cutaneous lesion*" OR melanoma OR "skin cancer*"
+    OR "cutaneous malignan*" OR dermatolog* OR dermoscop* OR dermatoscop*
+    OR teledermatolog* OR "basal cell carcinoma" OR "squamous cell carcinoma"
+  )
+  AND
+  (
+    "machine learning" OR "deep learning" OR "artificial intelligence"
+    OR "computer vision" OR "neural network*" OR "convolutional network*"
+    OR "convolutional neural network*" OR CNN OR "transformer model*" OR "transformer network*"
+    OR "vision transformer*" OR ViT OR "swin transformer*" OR "attention mechanism*"
+    OR "hybrid network*" OR MobileNet* OR EfficientNet* OR ResNet*
+    OR YOLO* OR "U-Net" OR UNet OR "foundation model*"
+    OR "multimodal learning" OR "representation learning"
+    OR "data augmentation" OR "image augmentation" OR "synthetic data"
+    OR "synthetic image*" OR "generative adversarial network*" OR GAN
+    OR "diffusion model*" OR "class imbalance" OR "imbalanced data"
+    OR "label noise" OR "noisy label*" OR "data leakage" OR "label quality"
+    OR "transfer learning" OR "fine tuning" OR "fine-tuning" OR pretrain*
+    OR "self-supervised learning" OR "semi-supervised learning"
+    OR "contrastive learning" OR "active learning" OR "few-shot learning"
+    OR "domain adaptation" OR "domain generalization" OR "domain shift"
+    OR "distribution shift" OR "dataset shift" OR generalization OR generalisation
+    OR "federated learning" OR "continual learning" OR "model training"
+    OR "mobile application*" OR "mobile health" OR mhealth OR smartphone*
+    OR "edge comput*" OR "edge device*" OR "edge AI" OR "edge intelligence"
+    OR "embedded system*" OR "embedded device*" OR "on-device"
+    OR "cloud comput*" OR "cloud inference" OR "cloud service*"
+    OR "cloud-edge" OR "edge-cloud" OR "fog comput*" OR "distributed inference"
+    OR "split computing" OR "split inference" OR "split learning"
+    OR "task offload*" OR "computation offload*" OR "inference offload*" OR TinyML
+    OR "point of care" OR "point-of-care" OR telemedicine OR telehealth
+    OR "internet of medical things" OR "medical IoT" OR wearable*
+    OR lightweight OR "real time" OR "real-time" OR "resource constrain*"
+    OR "model compression" OR quantiz* OR quantis* OR pruning
+    OR "early exit*" OR "adaptive inference" OR "model partition*"
+    OR "knowledge distillation" OR "neural architecture search"
+    OR "hardware accelerat*" OR "energy efficien*" OR "power consumption"
+    OR latency OR bandwidth OR battery OR "memory footprint"
+    OR "image quality" OR "quality assessment" OR "quality control"
+    OR "hair removal" OR artifact* OR artefact* OR "lesion localization"
+    OR "lesion localisation" OR segmentation OR "computer aided diagnos*"
+    OR "computer-aided diagnos*" OR "clinical decision support"
+    OR robustness OR uncertainty OR calibration OR "out-of-distribution"
+    OR "out of distribution" OR "selective prediction" OR abstention
+    OR explainab* OR interpretab* OR fairness OR bias OR "skin tone*"
+    OR "clinical validation" OR "external validation" OR "prospective validation"
+    OR "patient safety" OR "AI safety" OR "risk assessment" OR "risk management"
+    OR "human oversight" OR "human-in-the-loop" OR usability OR "automation bias"
+    OR cybersecurity OR "cyber security" OR "data security" OR privacy
+    OR "adversarial attack*" OR "adversarial robustness" OR "model poisoning"
+    OR "data poisoning" OR "model inversion" OR "membership inference"
+    OR "differential privacy" OR encryption OR "access control"
+    OR interoperability OR "data governance" OR "model monitoring"
+    OR "model drift" OR "concept drift" OR "model update*" OR MLOps
+    OR "network failure*" OR "network connectivity" OR "offline inference"
+    OR "fault tolerance" OR "service availability" OR "quality of service"
+  )
+)
+AND PUBYEAR AFT 2016
+AND PUBYEAR BEF 2026
+AND LANGUAGE(english)
+AND SUBJAREA(COMP)
+AND (DOCTYPE(ar) OR DOCTYPE(cp) OR DOCTYPE(re))

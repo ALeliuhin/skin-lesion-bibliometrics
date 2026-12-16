@@ -1,0 +1,2 @@
+# 07_openalex_check.py uses only the standard library; openrefine_api.py needs requests.
+requests==2.32.3
